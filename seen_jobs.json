@@ -49701,7 +49701,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-28T18:54:01+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50211,13 +50214,19 @@
       "zero_since": null
     },
     "workday/hpe": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-28T18:54:01+00:00",
+      "last_error": "HTTP 429 from hpe.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/intel": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-28T18:54:01+00:00",
+      "last_error": "HTTP 429 from intel.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50764,7 +50773,7 @@
       }
     },
     "auto_sources_checked": "2026-11-28T03:53:38+00:00",
-    "dashboard_built_at": "2026-11-28T17:53:56+00:00",
+    "dashboard_built_at": "2026-11-28T18:54:01+00:00",
     "discovery": {
       "candidates": {
         "ashby/aescape": {
@@ -67477,11 +67486,6 @@
         "id": "workday:ngc:R10257161",
         "last": "2026-10-21T19:06:59+00:00"
       },
-      "northrop grumman|ceramics matrix composite materials & process engineer level 2 or level 3": {
-        "first": "2026-09-29T18:44:12+00:00",
-        "id": "workday:ngc:R10253479",
-        "last": "2026-09-29T18:44:12+00:00"
-      },
       "northrop grumman|college technical intern": {
         "first": "2026-10-02T16:04:50+00:00",
         "id": "github:SimplifyJobs/Summer2026-Internships:11487bbd-b590-4b02-a2f1-0d88df7fbbd2",
@@ -67834,11 +67838,6 @@
         "first": "2026-10-01T23:43:24+00:00",
         "id": "workday:ngc:R10253822",
         "last": "2026-10-01T23:43:24+00:00"
-      },
-      "northrop grumman|systems engineer (skillbridge) annapolis md": {
-        "first": "2026-09-29T18:44:12+00:00",
-        "id": "workday:ngc:R10253543",
-        "last": "2026-09-29T18:44:12+00:00"
       },
       "northrop grumman|systems engineer - level 3 or 4": {
         "first": "2026-10-01T06:53:47+00:00",
@@ -107492,9 +107491,6 @@
     "eightfold:microsoft:1970393556994771": {
       "seen_at": "2026-09-30T16:23:52+00:00"
     },
-    "eightfold:microsoft:1970393556994788": {
-      "seen_at": "2026-09-29T18:48:08+00:00"
-    },
     "eightfold:microsoft:1970393556994904": {
       "seen_at": "2026-11-12T00:15:50+00:00"
     },
@@ -138050,7 +138046,7 @@
       "seen_at": "2026-09-30T01:37:56+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:87a9cd09-aa80-4a38-b349-50fc6e8c491c": {
-      "missing": "2026-11-28T12:43:44+00:00",
+      "closed": "2026-11-28",
       "seen_at": "2026-11-23T03:14:08+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:87af3741-b7cb-43fd-b696-2903c7914802": {
@@ -196657,9 +196653,6 @@
     "greenhouse:anthropic:5434559008": {
       "seen_at": "2026-11-28T16:23:36+00:00"
     },
-    "greenhouse:anthropic:5434691008": {
-      "seen_at": "2026-09-29T18:44:12+00:00"
-    },
     "greenhouse:anthropic:5434795008": {
       "seen_at": "2026-11-24T22:54:16+00:00"
     },
@@ -208901,6 +208894,9 @@
     },
     "greenhouse:datadog:8237428": {
       "seen_at": "2026-09-30T19:23:59+00:00"
+    },
+    "greenhouse:datadog:8237641": {
+      "seen_at": "2026-11-28T18:54:01+00:00"
     },
     "greenhouse:datadog:8237942": {
       "closed": "2026-10-02",
@@ -264642,9 +264638,6 @@
     },
     "oracle:oracle:346382": {
       "seen_at": "2026-09-29T20:34:26+00:00"
-    },
-    "oracle:oracle:346383": {
-      "seen_at": "2026-09-29T18:48:08+00:00"
     },
     "oracle:oracle:346385": {
       "seen_at": "2026-10-01T20:34:43+00:00"
@@ -358960,9 +358953,6 @@
     "workday:hpe:1215894": {
       "seen_at": "2026-10-19T18:06:20+00:00"
     },
-    "workday:hpe:1215895": {
-      "seen_at": "2026-09-29T18:44:12+00:00"
-    },
     "workday:hpe:1215897": {
       "seen_at": "2026-10-21T14:07:05+00:00"
     },
@@ -373692,9 +373682,6 @@
     "workday:ngc:R10222023": {
       "seen_at": "2026-10-08T11:35:55+00:00"
     },
-    "workday:ngc:R10223988": {
-      "seen_at": "2026-09-29T18:44:12+00:00"
-    },
     "workday:ngc:R10224507": {
       "seen_at": "2026-11-12T23:46:05+00:00"
     },
@@ -375928,9 +375915,6 @@
     "workday:ngc:R10253476": {
       "seen_at": "2026-10-02T21:14:35+00:00"
     },
-    "workday:ngc:R10253479": {
-      "seen_at": "2026-09-29T18:44:11+00:00"
-    },
     "workday:ngc:R10253480": {
       "seen_at": "2026-10-05T16:13:59+00:00"
     },
@@ -375979,14 +375963,8 @@
     "workday:ngc:R10253540": {
       "seen_at": "2026-09-29T19:14:24+00:00"
     },
-    "workday:ngc:R10253543": {
-      "seen_at": "2026-09-29T18:44:12+00:00"
-    },
     "workday:ngc:R10253547": {
       "seen_at": "2026-10-04T04:03:22+00:00"
-    },
-    "workday:ngc:R10253549": {
-      "seen_at": "2026-09-29T18:44:12+00:00"
     },
     "workday:ngc:R10253554": {
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -401438,9 +401416,6 @@
     "workday:salesforce:JR340414": {
       "seen_at": "2026-11-17T08:46:23+00:00"
     },
-    "workday:salesforce:JR340462": {
-      "seen_at": "2026-09-29T18:48:08+00:00"
-    },
     "workday:salesforce:JR340479": {
       "seen_at": "2026-10-02T22:33:45+00:00"
     },
@@ -409684,9 +409659,6 @@
     "workday:td:R_1498767": {
       "seen_at": "2026-10-19T11:55:38+00:00"
     },
-    "workday:td:R_1498854": {
-      "seen_at": "2026-09-29T18:44:12+00:00"
-    },
     "workday:td:R_1498866": {
       "seen_at": "2026-11-12T17:36:27+00:00"
     },
@@ -409731,9 +409703,6 @@
     },
     "workday:td:R_1499624": {
       "seen_at": "2026-10-20T17:49:12+00:00"
-    },
-    "workday:td:R_1499642": {
-      "seen_at": "2026-09-29T18:44:12+00:00"
     },
     "workday:td:R_1499653": {
       "seen_at": "2026-09-29T22:14:21+00:00"
@@ -423871,8 +423840,8 @@
     "workday/ebay": "2026-11-27T17:50:25+00:00",
     "workday/expedia-group": "2026-11-20T08:30:32+00:00",
     "workday/hp": "2026-11-28T18:40:25+00:00",
-    "workday/hpe": "2026-11-28T17:20:25+00:00",
-    "workday/intel": "2026-11-28T17:20:25+00:00",
+    "workday/hpe": "2026-11-28T18:50:28+00:00",
+    "workday/intel": "2026-11-28T18:50:28+00:00",
     "workday/micron": "2026-11-28T17:30:31+00:00",
     "workday/northrop-grumman": "2026-11-28T17:30:31+00:00",
     "workday/nvidia": "2026-11-28T18:40:25+00:00",
