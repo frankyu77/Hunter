@@ -49701,7 +49701,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-11-28T18:54:01+00:00",
       "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
       "throttled": true,
@@ -50232,13 +50232,16 @@
       "zero_since": null
     },
     "workday/micron": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-28T19:03:50+00:00",
+      "last_error": "HTTP 429 from micron.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/northrop-grumman": {
-      "consecutive_failures": 8,
+      "consecutive_failures": 9,
       "failing_since": "2026-11-28T06:13:53+00:00",
       "last_error": "HTTP 429 from ngc.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -63428,11 +63431,6 @@
         "id": "workday:hpe:1214294",
         "last": "2026-10-22T01:36:51+00:00"
       },
-      "hpe|software engineer, networking & c/c++": {
-        "first": "2026-09-29T18:54:30+00:00",
-        "id": "workday:hpe:1193121",
-        "last": "2026-09-29T18:54:30+00:00"
-      },
       "hpe|software engineering intern": {
         "direct": [
           "us"
@@ -69708,11 +69706,6 @@
         "first": "2026-11-18T19:46:44+00:00",
         "id": "greenhouse:roblox:8386080",
         "last": "2026-11-18T19:46:44+00:00"
-      },
-      "roblox|design engineer": {
-        "first": "2026-09-29T18:54:30+00:00",
-        "id": "greenhouse:roblox:8221835",
-        "last": "2026-09-29T18:54:30+00:00"
       },
       "roblox|software engineer intern - engine": {
         "first": "2026-11-19T00:07:25+00:00",
@@ -87006,6 +86999,9 @@
     },
     "amazon:amazon:10616082": {
       "seen_at": "2026-11-28T07:04:34+00:00"
+    },
+    "amazon:amazon:10616112": {
+      "seen_at": "2026-11-28T19:03:51+00:00"
     },
     "ashby:brainco:01260568-d527-4fa7-a1e8-ce842f8d720d": {
       "seen_at": "2026-10-26T04:06:13+00:00"
@@ -196653,6 +196649,9 @@
     "greenhouse:anthropic:5434559008": {
       "seen_at": "2026-11-28T16:23:36+00:00"
     },
+    "greenhouse:anthropic:5434691008": {
+      "seen_at": "2026-11-28T19:03:51+00:00"
+    },
     "greenhouse:anthropic:5434795008": {
       "seen_at": "2026-11-24T22:54:16+00:00"
     },
@@ -229465,10 +229464,6 @@
     },
     "greenhouse:roblox:8221568": {
       "seen_at": "2026-11-04T18:56:52+00:00"
-    },
-    "greenhouse:roblox:8221835": {
-      "closed": "2026-10-14",
-      "seen_at": "2026-09-29T18:54:29+00:00"
     },
     "greenhouse:roblox:8221890": {
       "closed": "2026-11-19",
@@ -355805,9 +355800,6 @@
     "workday:hpe:1192987": {
       "seen_at": "2026-11-06T06:55:44+00:00"
     },
-    "workday:hpe:1193121": {
-      "seen_at": "2026-09-29T18:54:30+00:00"
-    },
     "workday:hpe:1193585": {
       "seen_at": "2026-10-23T02:06:27+00:00"
     },
@@ -356032,9 +356024,6 @@
     },
     "workday:hpe:1205815": {
       "seen_at": "2026-10-15T11:16:17+00:00"
-    },
-    "workday:hpe:1205835": {
-      "seen_at": "2026-09-29T18:54:30+00:00"
     },
     "workday:hpe:1205889": {
       "seen_at": "2026-10-23T06:07:29+00:00"
@@ -375579,9 +375568,6 @@
     "workday:ngc:R10252655": {
       "seen_at": "2026-10-06T14:13:42+00:00"
     },
-    "workday:ngc:R10252663": {
-      "seen_at": "2026-09-29T18:54:30+00:00"
-    },
     "workday:ngc:R10252682": {
       "seen_at": "2026-09-29T20:34:26+00:00"
     },
@@ -375638,9 +375624,6 @@
     },
     "workday:ngc:R10252828": {
       "seen_at": "2026-10-01T12:33:45+00:00"
-    },
-    "workday:ngc:R10252850": {
-      "seen_at": "2026-09-29T18:54:30+00:00"
     },
     "workday:ngc:R10252856": {
       "seen_at": "2026-10-04T07:03:26+00:00"
@@ -375908,9 +375891,6 @@
     },
     "workday:ngc:R10253470": {
       "seen_at": "2026-10-01T23:43:24+00:00"
-    },
-    "workday:ngc:R10253471": {
-      "seen_at": "2026-09-29T18:54:30+00:00"
     },
     "workday:ngc:R10253476": {
       "seen_at": "2026-10-02T21:14:35+00:00"
@@ -423842,8 +423822,8 @@
     "workday/hp": "2026-11-28T18:40:25+00:00",
     "workday/hpe": "2026-11-28T18:50:28+00:00",
     "workday/intel": "2026-11-28T18:50:28+00:00",
-    "workday/micron": "2026-11-28T17:30:31+00:00",
-    "workday/northrop-grumman": "2026-11-28T17:30:31+00:00",
+    "workday/micron": "2026-11-28T19:00:40+00:00",
+    "workday/northrop-grumman": "2026-11-28T19:00:40+00:00",
     "workday/nvidia": "2026-11-28T18:40:25+00:00",
     "workday/paypal": "2026-11-28T18:10:31+00:00",
     "workday/rbc": "2026-11-28T18:30:35+00:00",
