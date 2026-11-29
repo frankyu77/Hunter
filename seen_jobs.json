@@ -49700,7 +49700,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T17:08:16+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50165,7 +50168,7 @@
       "zero_since": null
     },
     "workday/cibc": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "failing_since": "2026-11-29T10:23:26+00:00",
       "last_error": "HTTP 429 from cibc.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -50294,7 +50297,7 @@
       "zero_since": null
     },
     "workday/td": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "failing_since": "2026-11-29T12:53:24+00:00",
       "last_error": "HTTP 429 from td.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -67686,11 +67689,6 @@
         "first": "2026-11-25T03:53:52+00:00",
         "id": "workday:nvidia:JR2029531",
         "last": "2026-11-25T03:53:52+00:00"
-      },
-      "nvidia|system design engineer - new college grad 2026": {
-        "first": "2026-09-30T17:03:50+00:00",
-        "id": "workday:nvidia:JR2011879",
-        "last": "2026-09-30T17:03:50+00:00"
       },
       "nvidia|system software engineer - robotics simulation": {
         "first": "2026-09-30T21:54:11+00:00",
@@ -100833,6 +100831,9 @@
     "ashby:snowflake:6299b7c5-2068-4fe5-8231-bee8d1a15a22": {
       "seen_at": "2026-11-20T03:23:45+00:00"
     },
+    "ashby:snowflake:631f5d58-a2e7-4717-9892-3e0fa8c3b464": {
+      "seen_at": "2026-11-29T17:08:17+00:00"
+    },
     "ashby:snowflake:6331647a-2cd4-416a-81c2-0c8d6711c8e4": {
       "seen_at": "2026-11-11T02:07:02+00:00"
     },
@@ -106037,9 +106038,6 @@
     "eightfold:microsoft:1970393556982720": {
       "seen_at": "2026-10-14T20:46:52+00:00"
     },
-    "eightfold:microsoft:1970393556982731": {
-      "seen_at": "2026-09-30T17:03:50+00:00"
-    },
     "eightfold:microsoft:1970393556982778": {
       "seen_at": "2026-10-16T19:36:20+00:00"
     },
@@ -106819,9 +106817,6 @@
     },
     "eightfold:microsoft:1970393556999181": {
       "seen_at": "2026-11-11T17:25:53+00:00"
-    },
-    "eightfold:microsoft:1970393556999189": {
-      "seen_at": "2026-09-30T17:03:50+00:00"
     },
     "eightfold:microsoft:1970393556999212": {
       "seen_at": "2026-11-02T19:56:32+00:00"
@@ -120062,7 +120057,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318497409": {
-      "missing": "2026-11-29T16:53:45+00:00",
       "seen_at": "2026-10-23T19:36:42+00:00"
     },
     "eightfold:netflix:790318497575": {
@@ -190752,6 +190746,9 @@
     "greenhouse:adyen:8399834": {
       "seen_at": "2026-11-20T21:29:08+00:00"
     },
+    "greenhouse:adyen:8402905": {
+      "seen_at": "2026-11-29T17:08:17+00:00"
+    },
     "greenhouse:adyen:8405650": {
       "seen_at": "2026-11-23T16:14:36+00:00"
     },
@@ -201664,6 +201661,9 @@
     "greenhouse:coinbase:8242207": {
       "closed": "2026-10-16",
       "seen_at": "2026-10-02T00:43:56+00:00"
+    },
+    "greenhouse:coinbase:8243517": {
+      "seen_at": "2026-11-29T17:08:17+00:00"
     },
     "greenhouse:coinbase:8243520": {
       "closed": "2026-11-19",
@@ -218623,6 +218623,9 @@
     },
     "greenhouse:lyft:8853037002": {
       "seen_at": "2026-11-28T15:33:50+00:00"
+    },
+    "greenhouse:lyft:8856440002": {
+      "seen_at": "2026-11-29T17:08:17+00:00"
     },
     "greenhouse:lyft:8856443002": {
       "seen_at": "2026-10-01T18:34:46+00:00"
@@ -250752,9 +250755,6 @@
     },
     "oracle:dell:298914": {
       "seen_at": "2026-10-14T03:26:27+00:00"
-    },
-    "oracle:dell:298916": {
-      "seen_at": "2026-09-30T17:03:50+00:00"
     },
     "oracle:dell:298922": {
       "closed": "2026-10-14",
@@ -363212,9 +363212,6 @@
     "workday:micron:JR102736": {
       "seen_at": "2026-10-26T16:46:46+00:00"
     },
-    "workday:micron:JR102758": {
-      "seen_at": "2026-09-30T17:03:50+00:00"
-    },
     "workday:micron:JR102760": {
       "closed": "2026-10-14",
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -371823,9 +371820,6 @@
     },
     "workday:ngc:R10249961": {
       "seen_at": "2026-11-09T19:57:15+00:00"
-    },
-    "workday:ngc:R10250004": {
-      "seen_at": "2026-09-30T17:03:50+00:00"
     },
     "workday:ngc:R10250046": {
       "seen_at": "2026-10-06T08:13:44+00:00"
@@ -386220,9 +386214,6 @@
     "workday:nvidia:JR2011865": {
       "seen_at": "2026-10-30T23:46:21+00:00"
     },
-    "workday:nvidia:JR2011879": {
-      "seen_at": "2026-09-30T17:03:50+00:00"
-    },
     "workday:nvidia:JR2011885": {
       "seen_at": "2026-10-30T23:46:21+00:00"
     },
@@ -393083,9 +393074,6 @@
     },
     "workday:onehealthineers:R-30720": {
       "seen_at": "2026-10-16T12:25:54+00:00"
-    },
-    "workday:onehealthineers:R-30724": {
-      "seen_at": "2026-09-30T17:03:50+00:00"
     },
     "workday:onehealthineers:R-30729": {
       "seen_at": "2026-11-23T00:34:15+00:00"
@@ -419656,7 +419644,7 @@
     "workday/autodesk": "2026-11-29T16:50:26+00:00",
     "workday/becton-dickinson": "2026-11-29T16:00:42+00:00",
     "workday/boeing": "2026-11-29T15:40:34+00:00",
-    "workday/cibc": "2026-11-29T14:30:28+00:00",
+    "workday/cibc": "2026-11-29T17:00:46+00:00",
     "workday/cisco": "2026-11-29T16:50:26+00:00",
     "workday/clio": "2026-11-29T16:30:33+00:00",
     "workday/crowdstrike": "2026-11-27T17:50:25+00:00",
@@ -419673,7 +419661,7 @@
     "workday/salesforce": "2026-11-29T16:20:30+00:00",
     "workday/siemens-healthineers": "2026-11-29T16:10:28+00:00",
     "workday/snap": "2026-11-29T16:50:26+00:00",
-    "workday/td": "2026-11-29T14:20:36+00:00",
+    "workday/td": "2026-11-29T17:00:46+00:00",
     "workday/workday": "2026-11-29T14:10:27+00:00",
     "workday/zillow": "2026-11-27T17:50:25+00:00",
     "workday/zoom": "2026-11-29T16:50:26+00:00"
