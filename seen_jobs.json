@@ -50285,7 +50285,10 @@
       "zero_since": null
     },
     "workday/siemens-healthineers": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T16:13:14+00:00",
+      "last_error": "HTTP 429 from onehealthineers.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50778,7 +50781,7 @@
       }
     },
     "auto_sources_checked": "2026-11-29T04:03:49+00:00",
-    "dashboard_built_at": "2026-11-29T15:13:07+00:00",
+    "dashboard_built_at": "2026-11-29T16:13:15+00:00",
     "discovery": {
       "candidates": {
         "ashby/aescape": {
@@ -107357,9 +107360,6 @@
     },
     "eightfold:microsoft:1970393557004820": {
       "seen_at": "2026-10-23T13:26:31+00:00"
-    },
-    "eightfold:microsoft:1970393557004821": {
-      "seen_at": "2026-09-30T16:04:11+00:00"
     },
     "eightfold:microsoft:1970393557004822": {
       "seen_at": "2026-10-07T22:43:59+00:00"
@@ -197840,9 +197840,6 @@
     "greenhouse:brex:8504608002": {
       "seen_at": "2026-10-05T15:53:37+00:00"
     },
-    "greenhouse:brex:8504609002": {
-      "seen_at": "2026-09-30T16:04:11+00:00"
-    },
     "greenhouse:brex:8523806002": {
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
@@ -231940,6 +231937,9 @@
       "closed": "2026-10-15",
       "seen_at": "2026-10-05T14:53:35+00:00"
     },
+    "greenhouse:stripe:8175656": {
+      "seen_at": "2026-11-29T16:13:15+00:00"
+    },
     "greenhouse:stripe:8175661": {
       "seen_at": "2026-11-23T23:04:32+00:00"
     },
@@ -260831,10 +260831,6 @@
     },
     "oracle:oracle:340572": {
       "seen_at": "2026-10-25T13:25:39+00:00"
-    },
-    "oracle:oracle:340576": {
-      "closed": "2026-09-30",
-      "seen_at": "2026-09-30T16:04:11+00:00"
     },
     "oracle:oracle:340590": {
       "seen_at": "2026-10-15T17:46:57+00:00"
@@ -348227,9 +348223,6 @@
     "workday:hp:3160429": {
       "seen_at": "2026-10-05T12:33:47+00:00"
     },
-    "workday:hp:3160467": {
-      "seen_at": "2026-09-30T16:04:11+00:00"
-    },
     "workday:hp:3160646": {
       "seen_at": "2026-11-19T14:04:38+00:00"
     },
@@ -349819,9 +349812,6 @@
     },
     "workday:hp:3169065": {
       "seen_at": "2026-09-30T16:15:04+00:00"
-    },
-    "workday:hp:3169067": {
-      "seen_at": "2026-09-30T16:04:11+00:00"
     },
     "workday:hp:3169071": {
       "seen_at": "2026-10-26T16:56:49+00:00"
@@ -365237,9 +365227,6 @@
     "workday:micron:JR112993": {
       "seen_at": "2026-10-05T16:23:42+00:00"
     },
-    "workday:micron:JR112995": {
-      "seen_at": "2026-09-30T16:04:11+00:00"
-    },
     "workday:micron:JR112997": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
@@ -372812,9 +372799,6 @@
     },
     "workday:ngc:R10253717": {
       "seen_at": "2026-10-02T18:53:54+00:00"
-    },
-    "workday:ngc:R10253718": {
-      "seen_at": "2026-09-30T16:04:11+00:00"
     },
     "workday:ngc:R10253726": {
       "seen_at": "2026-09-30T16:15:04+00:00"
@@ -389393,9 +389377,6 @@
     "workday:nvidia:JR2026286": {
       "seen_at": "2026-10-08T23:16:27+00:00"
     },
-    "workday:nvidia:JR2026287": {
-      "seen_at": "2026-09-30T16:04:11+00:00"
-    },
     "workday:nvidia:JR2026303": {
       "seen_at": "2026-10-20T21:26:37+00:00"
     },
@@ -389711,9 +389692,6 @@
     },
     "workday:nvidia:JR2026884": {
       "seen_at": "2026-10-07T11:23:35+00:00"
-    },
-    "workday:nvidia:JR2026886": {
-      "seen_at": "2026-09-30T16:04:11+00:00"
     },
     "workday:nvidia:JR2026887": {
       "seen_at": "2026-10-05T08:03:36+00:00"
@@ -407198,9 +407176,6 @@
     "workday:td:R_1512285": {
       "seen_at": "2026-10-20T19:36:19+00:00"
     },
-    "workday:td:R_1512289": {
-      "seen_at": "2026-09-30T16:04:11+00:00"
-    },
     "workday:td:R_1512291": {
       "seen_at": "2026-10-02T21:33:54+00:00"
     },
@@ -419871,7 +419846,7 @@
     "workday/paypal": "2026-11-29T14:10:27+00:00",
     "workday/rbc": "2026-11-29T14:40:25+00:00",
     "workday/salesforce": "2026-11-29T13:50:35+00:00",
-    "workday/siemens-healthineers": "2026-11-29T13:40:27+00:00",
+    "workday/siemens-healthineers": "2026-11-29T16:10:28+00:00",
     "workday/snap": "2026-11-29T12:40:57+00:00",
     "workday/td": "2026-11-29T14:20:36+00:00",
     "workday/workday": "2026-11-29T14:10:27+00:00",
