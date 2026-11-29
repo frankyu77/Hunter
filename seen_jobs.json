@@ -49712,10 +49712,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-11-29T01:04:22+00:00",
-      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50141,7 +50138,7 @@
       "zero_since": null
     },
     "workday/autodesk": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "failing_since": "2026-11-28T22:24:07+00:00",
       "last_error": "HTTP 429 from autodesk.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -50174,7 +50171,10 @@
       "zero_since": null
     },
     "workday/cisco": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T01:13:22+00:00",
+      "last_error": "HTTP 429 from cisco.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -121278,11 +121278,9 @@
       "seen_at": "2026-11-09T18:46:24+00:00"
     },
     "eightfold:netflix:790319418868": {
-      "missing": "2026-11-29T00:54:07+00:00",
       "seen_at": "2026-11-09T18:56:08+00:00"
     },
     "eightfold:netflix:790319420361": {
-      "missing": "2026-11-29T00:54:07+00:00",
       "seen_at": "2026-11-19T18:13:37+00:00"
     },
     "eightfold:netflix:790319422052": {
@@ -121290,7 +121288,6 @@
       "seen_at": "2026-11-09T18:56:08+00:00"
     },
     "eightfold:netflix:790319425212": {
-      "missing": "2026-11-29T00:54:07+00:00",
       "seen_at": "2026-11-10T01:46:05+00:00"
     },
     "eightfold:netflix:790319425242": {
@@ -207684,6 +207681,9 @@
     "greenhouse:datadog:8231877": {
       "closed": "2026-11-23",
       "seen_at": "2026-10-01T20:14:23+00:00"
+    },
+    "greenhouse:datadog:8233540": {
+      "seen_at": "2026-11-29T01:13:22+00:00"
     },
     "greenhouse:datadog:8234190": {
       "seen_at": "2026-11-24T22:54:16+00:00"
@@ -421678,11 +421678,11 @@
   },
   "polling": {
     "workday/adobe": "2026-11-29T00:20:29+00:00",
-    "workday/autodesk": "2026-11-28T23:50:48+00:00",
+    "workday/autodesk": "2026-11-29T01:10:27+00:00",
     "workday/becton-dickinson": "2026-11-29T00:50:25+00:00",
     "workday/boeing": "2026-11-29T00:40:27+00:00",
     "workday/cibc": "2026-11-29T00:10:27+00:00",
-    "workday/cisco": "2026-11-29T00:00:39+00:00",
+    "workday/cisco": "2026-11-29T01:10:27+00:00",
     "workday/clio": "2026-11-29T01:00:38+00:00",
     "workday/crowdstrike": "2026-11-27T17:50:25+00:00",
     "workday/ebay": "2026-11-27T17:50:25+00:00",
