@@ -50138,7 +50138,10 @@
       "zero_since": null
     },
     "workday/autodesk": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T05:23:14+00:00",
+      "last_error": "HTTP 429 from autodesk.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50276,7 +50279,7 @@
       "zero_since": null
     },
     "workday/snap": {
-      "consecutive_failures": 4,
+      "consecutive_failures": 5,
       "failing_since": "2026-11-28T18:13:49+00:00",
       "last_error": "HTTP 429 from snapchat.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -53248,7 +53251,7 @@
             "Noblis",
             "Analog Devices"
           ],
-          "jobs": 181,
+          "jobs": 182,
           "matched": 165
         },
         "iCIMS portals": {
@@ -106484,9 +106487,6 @@
     },
     "eightfold:microsoft:1970393556988914": {
       "seen_at": "2026-10-22T16:47:15+00:00"
-    },
-    "eightfold:microsoft:1970393556988915": {
-      "seen_at": "2026-09-30T05:13:39+00:00"
     },
     "eightfold:microsoft:1970393556988944": {
       "seen_at": "2026-11-12T20:56:01+00:00"
@@ -177439,6 +177439,9 @@
     "github:vanshb03/Summer2027-Internships:1972b917-cf41-4664-a8d2-8cc4ab859d93": {
       "seen_at": "2026-11-01T10:05:33+00:00"
     },
+    "github:vanshb03/Summer2027-Internships:1975f7bf-caa7-46af-b957-b7584f5a08bf": {
+      "seen_at": "2026-11-29T05:23:15+00:00"
+    },
     "github:vanshb03/Summer2027-Internships:1992424c-7cba-4459-b6fe-e5f065523c76": {
       "closed": "2026-11-06",
       "seen_at": "2026-11-04T06:16:13+00:00"
@@ -198878,6 +198881,7 @@
       "seen_at": "2026-10-08T18:36:50+00:00"
     },
     "greenhouse:brex:8882037002": {
+      "missing": "2026-11-29T05:23:14+00:00",
       "seen_at": "2026-10-16T18:37:12+00:00"
     },
     "greenhouse:brex:8882391002": {
@@ -198893,12 +198897,15 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "greenhouse:brex:8895333002": {
+      "missing": "2026-11-29T05:23:14+00:00",
       "seen_at": "2026-10-16T18:37:12+00:00"
     },
     "greenhouse:brex:8895340002": {
+      "missing": "2026-11-29T05:23:14+00:00",
       "seen_at": "2026-10-16T18:37:12+00:00"
     },
     "greenhouse:brex:8895350002": {
+      "missing": "2026-11-29T05:23:14+00:00",
       "seen_at": "2026-10-16T18:37:12+00:00"
     },
     "greenhouse:brex:8895839002": {
@@ -204957,10 +204964,6 @@
       "closed": "2026-10-23",
       "seen_at": "2026-10-19T16:33:30+00:00"
     },
-    "greenhouse:databricks:8731998002": {
-      "closed": "2026-10-27",
-      "seen_at": "2026-09-30T05:13:39+00:00"
-    },
     "greenhouse:databricks:8732052002": {
       "seen_at": "2026-10-19T19:16:21+00:00"
     },
@@ -205459,9 +205462,6 @@
     },
     "greenhouse:databricks:8826668002": {
       "seen_at": "2026-11-22T07:04:42+00:00"
-    },
-    "greenhouse:databricks:8829029002": {
-      "seen_at": "2026-09-30T05:13:39+00:00"
     },
     "greenhouse:databricks:8829033002": {
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -269764,6 +269764,9 @@
     },
     "oracle:oracle:351746": {
       "seen_at": "2026-11-27T09:33:32+00:00"
+    },
+    "oracle:oracle:351749": {
+      "seen_at": "2026-11-29T05:23:15+00:00"
     },
     "oracle:oracle:351751": {
       "seen_at": "2026-11-29T02:23:21+00:00"
@@ -366625,9 +366628,6 @@
     "workday:micron:JR113611": {
       "seen_at": "2026-10-08T01:24:03+00:00"
     },
-    "workday:micron:JR113612": {
-      "seen_at": "2026-09-30T05:13:39+00:00"
-    },
     "workday:micron:JR113614": {
       "seen_at": "2026-11-04T05:06:19+00:00"
     },
@@ -421171,7 +421171,7 @@
   },
   "polling": {
     "workday/adobe": "2026-11-29T03:30:34+00:00",
-    "workday/autodesk": "2026-11-29T02:50:26+00:00",
+    "workday/autodesk": "2026-11-29T05:20:27+00:00",
     "workday/becton-dickinson": "2026-11-29T04:30:40+00:00",
     "workday/boeing": "2026-11-29T04:20:27+00:00",
     "workday/cibc": "2026-11-29T03:10:33+00:00",
@@ -421190,7 +421190,7 @@
     "workday/rbc": "2026-11-29T03:20:28+00:00",
     "workday/salesforce": "2026-11-29T04:50:25+00:00",
     "workday/siemens-healthineers": "2026-11-29T04:40:28+00:00",
-    "workday/snap": "2026-11-29T01:20:27+00:00",
+    "workday/snap": "2026-11-29T05:20:27+00:00",
     "workday/td": "2026-11-29T03:00:42+00:00",
     "workday/workday": "2026-11-29T02:50:26+00:00",
     "workday/zillow": "2026-11-27T17:50:25+00:00",
