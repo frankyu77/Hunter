@@ -50042,9 +50042,7 @@
       "zero_since": null
     },
     "oracle/dell": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-11-29T06:46:54+00:00",
-      "last_error": "ReadTimeout: HTTPSConnectionPool(host='iawmqy.fa.ocs.oraclecloud.com', port=443): Read timed out. (read timeout=30)",
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50143,7 +50141,7 @@
       "zero_since": null
     },
     "workday/autodesk": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-11-29T05:23:14+00:00",
       "last_error": "HTTP 429 from autodesk.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -50176,7 +50174,10 @@
       "zero_since": null
     },
     "workday/cisco": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T06:53:43+00:00",
+      "last_error": "HTTP 429 from cisco.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51162,9 +51163,9 @@
         },
         "greenhouse/amca": {
           "boards": {
-            "{\"company\": \"amca\", \"type\": \"greenhouse\"}": 1
+            "{\"company\": \"amca\", \"type\": \"greenhouse\"}": 2
           },
-          "jobs": 1,
+          "jobs": 2,
           "matched": 0,
           "name": "AMCA"
         },
@@ -118918,7 +118919,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790300350307": {
-      "missing": "2026-11-29T06:46:54+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790300762468": {
@@ -119174,6 +119174,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790315764701": {
+      "missing": "2026-11-29T06:53:43+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790315764775": {
@@ -120058,7 +120059,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318041617": {
-      "missing": "2026-11-29T06:46:54+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318043838": {
@@ -120331,6 +120331,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318491546": {
+      "missing": "2026-11-29T06:53:43+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318493298": {
@@ -120338,6 +120339,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318497041": {
+      "missing": "2026-11-29T06:53:43+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318497409": {
@@ -164199,6 +164201,9 @@
     },
     "github:SimplifyJobs/Summer2026-Internships:9cb6b50a-7e6d-4b91-8ef9-070a5fd9004f": {
       "seen_at": "2026-10-22T01:36:51+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:9cb9b3d0-14d5-47cb-bd55-ce2ce7c5213e": {
+      "seen_at": "2026-11-29T06:53:44+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:9cbd92a5-bad6-41d7-b1ee-fb170ceb8a49": {
       "seen_at": "2026-11-10T00:32:14+00:00"
@@ -269375,6 +269380,7 @@
       "seen_at": "2026-11-25T05:23:23+00:00"
     },
     "oracle:oracle:351449": {
+      "missing": "2026-11-29T06:53:43+00:00",
       "seen_at": "2026-11-28T17:24:02+00:00"
     },
     "oracle:oracle:351467": {
@@ -421037,11 +421043,11 @@
   },
   "polling": {
     "workday/adobe": "2026-11-29T05:50:25+00:00",
-    "workday/autodesk": "2026-11-29T05:20:27+00:00",
+    "workday/autodesk": "2026-11-29T06:50:26+00:00",
     "workday/becton-dickinson": "2026-11-29T06:20:26+00:00",
     "workday/boeing": "2026-11-29T06:20:26+00:00",
     "workday/cibc": "2026-11-29T05:40:28+00:00",
-    "workday/cisco": "2026-11-29T05:30:31+00:00",
+    "workday/cisco": "2026-11-29T06:50:26+00:00",
     "workday/clio": "2026-11-29T06:40:28+00:00",
     "workday/crowdstrike": "2026-11-27T17:50:25+00:00",
     "workday/ebay": "2026-11-27T17:50:25+00:00",
