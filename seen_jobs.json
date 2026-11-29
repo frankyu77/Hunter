@@ -49712,7 +49712,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T22:04:03+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50132,7 +50135,7 @@
       "zero_since": null
     },
     "workday/adobe": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "failing_since": "2026-11-29T18:53:52+00:00",
       "last_error": "HTTP 429 from adobe.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -50243,7 +50246,10 @@
       "zero_since": null
     },
     "workday/northrop-grumman": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T22:04:03+00:00",
+      "last_error": "HTTP 429 from ngc.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -56284,7 +56290,6 @@
         18
       ],
       "oracle/dell": [
-        0,
         3,
         3,
         3,
@@ -56333,6 +56338,7 @@
         0,
         1,
         7,
+        5,
         5
       ],
       "oracle/honeywell": [
@@ -60133,16 +60139,6 @@
         "id": "workday:boeing:JR2026525757",
         "last": "2026-10-02T19:24:22+00:00"
       },
-      "boeing|x-37b industrial engineer, associate or mid-career": {
-        "first": "2026-09-30T21:54:11+00:00",
-        "id": "workday:boeing:JR2026523999",
-        "last": "2026-09-30T21:54:11+00:00"
-      },
-      "boeing|x-37b product review, liaison engineer - associate or mid-career \u2013 2nd shift": {
-        "first": "2026-09-30T22:04:03+00:00",
-        "id": "workday:boeing:JR2026524006",
-        "last": "2026-09-30T22:04:03+00:00"
-      },
       "bombardier|developer intern": {
         "first": "2026-10-26T17:07:13+00:00",
         "id": "github:vanshb03/Summer2027-Internships:e5f73601-c1a4-418f-b0ff-832d8ef423fb",
@@ -63459,11 +63455,6 @@
         "first": "2026-10-27T18:47:20+00:00",
         "id": "workday:hp:UNI4799",
         "last": "2026-10-27T18:47:20+00:00"
-      },
-      "hp|large format printer -field service engineer": {
-        "first": "2026-09-30T22:04:03+00:00",
-        "id": "workday:hp:3164884",
-        "last": "2026-09-30T22:04:03+00:00"
       },
       "hp|mechanical/hardware engineer": {
         "first": "2026-10-01T21:23:40+00:00",
@@ -67549,11 +67540,6 @@
         "first": "2026-11-25T03:53:52+00:00",
         "id": "workday:nvidia:JR2029531",
         "last": "2026-11-25T03:53:52+00:00"
-      },
-      "nvidia|system software engineer - robotics simulation": {
-        "first": "2026-09-30T21:54:11+00:00",
-        "id": "workday:nvidia:JR2026819",
-        "last": "2026-09-30T21:54:11+00:00"
       },
       "nvidia|systems software engineer - new college grad 2026": {
         "first": "2026-10-02T23:43:50+00:00",
@@ -251878,7 +251864,7 @@
       "seen_at": "2026-11-23T18:34:38+00:00"
     },
     "oracle:dell:301724": {
-      "missing": "2026-11-29T16:03:15+00:00",
+      "closed": "2026-11-29",
       "seen_at": "2026-11-24T03:34:17+00:00"
     },
     "oracle:dell:301733": {
@@ -253120,9 +253106,6 @@
     "oracle:honeywell:157843": {
       "seen_at": "2026-10-02T15:24:05+00:00"
     },
-    "oracle:honeywell:157880": {
-      "seen_at": "2026-09-30T22:04:03+00:00"
-    },
     "oracle:honeywell:157888": {
       "seen_at": "2026-10-15T21:38:02+00:00"
     },
@@ -253153,9 +253136,6 @@
     },
     "oracle:honeywell:158030": {
       "seen_at": "2026-10-01T13:34:49+00:00"
-    },
-    "oracle:honeywell:158031": {
-      "seen_at": "2026-09-30T22:04:03+00:00"
     },
     "oracle:honeywell:158036": {
       "seen_at": "2026-10-01T20:53:42+00:00"
@@ -260292,9 +260272,6 @@
     },
     "oracle:oracle:340396": {
       "seen_at": "2026-11-16T16:56:56+00:00"
-    },
-    "oracle:oracle:340462": {
-      "seen_at": "2026-09-30T22:04:03+00:00"
     },
     "oracle:oracle:340481": {
       "seen_at": "2026-10-23T03:26:35+00:00"
@@ -316872,9 +316849,6 @@
     "workday:boeing:JR2026523668": {
       "seen_at": "2026-11-03T19:46:16+00:00"
     },
-    "workday:boeing:JR2026523721": {
-      "seen_at": "2026-09-30T22:04:03+00:00"
-    },
     "workday:boeing:JR2026523725": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
@@ -316959,12 +316933,6 @@
     },
     "workday:boeing:JR2026523973": {
       "seen_at": "2026-11-11T21:03:48+00:00"
-    },
-    "workday:boeing:JR2026523999": {
-      "seen_at": "2026-09-30T21:54:10+00:00"
-    },
-    "workday:boeing:JR2026524006": {
-      "seen_at": "2026-09-30T22:04:02+00:00"
     },
     "workday:boeing:JR2026524007": {
       "seen_at": "2026-11-13T21:55:20+00:00"
@@ -317269,9 +317237,6 @@
     },
     "workday:boeing:JR2026524660": {
       "seen_at": "2026-10-14T00:15:59+00:00"
-    },
-    "workday:boeing:JR2026524662": {
-      "seen_at": "2026-09-30T22:04:03+00:00"
     },
     "workday:boeing:JR2026524665": {
       "seen_at": "2026-10-22T19:07:34+00:00"
@@ -317586,9 +317551,6 @@
       "missing": "2026-10-14T15:47:43+00:00",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
-    "workday:boeing:JR2026525455": {
-      "seen_at": "2026-09-30T21:54:11+00:00"
-    },
     "workday:boeing:JR2026525471": {
       "seen_at": "2026-11-03T20:06:30+00:00"
     },
@@ -317816,9 +317778,6 @@
     },
     "workday:boeing:JR2026525753": {
       "seen_at": "2026-11-13T17:16:45+00:00"
-    },
-    "workday:boeing:JR2026525754": {
-      "seen_at": "2026-09-30T22:04:03+00:00"
     },
     "workday:boeing:JR2026525755": {
       "seen_at": "2026-11-04T19:40:57+00:00"
@@ -333802,10 +333761,6 @@
     "workday:clio:REQ-4667": {
       "seen_at": "2026-11-03T15:45:57+00:00"
     },
-    "workday:clio:REQ-4668": {
-      "closed": "2026-10-14",
-      "seen_at": "2026-09-30T22:04:03+00:00"
-    },
     "workday:clio:REQ-4673": {
       "seen_at": "2026-11-05T09:36:13+00:00"
     },
@@ -347893,9 +347848,6 @@
     "workday:hp:3164833": {
       "seen_at": "2026-10-01T23:36:07+00:00"
     },
-    "workday:hp:3164884": {
-      "seen_at": "2026-09-30T22:04:03+00:00"
-    },
     "workday:hp:3164889": {
       "seen_at": "2026-11-25T22:34:14+00:00"
     },
@@ -349494,9 +349446,6 @@
     },
     "workday:hp:3169343": {
       "seen_at": "2026-10-14T00:15:59+00:00"
-    },
-    "workday:hp:3169344": {
-      "seen_at": "2026-09-30T21:54:11+00:00"
     },
     "workday:hp:3169345": {
       "seen_at": "2026-11-20T16:44:14+00:00"
@@ -371795,9 +371744,6 @@
     "workday:ngc:R10253506": {
       "seen_at": "2026-10-16T19:47:02+00:00"
     },
-    "workday:ngc:R10253527": {
-      "seen_at": "2026-09-30T22:04:03+00:00"
-    },
     "workday:ngc:R10253535": {
       "seen_at": "2026-11-09T08:05:45+00:00"
     },
@@ -371953,9 +371899,6 @@
     },
     "workday:ngc:R10253802": {
       "seen_at": "2026-10-01T15:53:47+00:00"
-    },
-    "workday:ngc:R10253804": {
-      "seen_at": "2026-09-30T22:04:03+00:00"
     },
     "workday:ngc:R10253814": {
       "seen_at": "2026-10-08T14:26:45+00:00"
@@ -388354,9 +388297,6 @@
     "workday:nvidia:JR2026347": {
       "seen_at": "2026-10-23T01:45:41+00:00"
     },
-    "workday:nvidia:JR2026351": {
-      "seen_at": "2026-09-30T21:54:11+00:00"
-    },
     "workday:nvidia:JR2026365": {
       "seen_at": "2026-10-01T23:13:34+00:00"
     },
@@ -388600,9 +388540,6 @@
     },
     "workday:nvidia:JR2026807": {
       "seen_at": "2026-10-06T10:33:37+00:00"
-    },
-    "workday:nvidia:JR2026819": {
-      "seen_at": "2026-09-30T21:54:11+00:00"
     },
     "workday:nvidia:JR2026836": {
       "seen_at": "2026-10-05T17:24:00+00:00"
@@ -397131,9 +397068,6 @@
     },
     "workday:salesforce:JR349984": {
       "seen_at": "2026-11-17T16:38:53+00:00"
-    },
-    "workday:salesforce:JR350054": {
-      "seen_at": "2026-09-30T21:54:11+00:00"
     },
     "workday:salesforce:JR350067": {
       "seen_at": "2026-11-12T16:18:33+00:00"
@@ -406262,9 +406196,6 @@
     "workday:td:R_1512941": {
       "seen_at": "2026-10-02T03:23:36+00:00"
     },
-    "workday:td:R_1512953": {
-      "seen_at": "2026-09-30T22:04:03+00:00"
-    },
     "workday:td:R_1512954": {
       "seen_at": "2026-10-05T19:04:40+00:00"
     },
@@ -406801,9 +406732,6 @@
     },
     "workday:td:R_1514090": {
       "seen_at": "2026-10-02T17:04:11+00:00"
-    },
-    "workday:td:R_1514091": {
-      "seen_at": "2026-09-30T21:54:11+00:00"
     },
     "workday:td:R_1514092": {
       "seen_at": "2026-10-14T15:37:53+00:00"
@@ -418725,7 +418653,7 @@
     }
   },
   "polling": {
-    "workday/adobe": "2026-11-29T20:30:39+00:00",
+    "workday/adobe": "2026-11-29T22:00:38+00:00",
     "workday/autodesk": "2026-11-29T21:30:33+00:00",
     "workday/becton-dickinson": "2026-11-29T20:54:35+00:00",
     "workday/boeing": "2026-11-29T20:50:26+00:00",
@@ -418739,7 +418667,7 @@
     "workday/hpe": "2026-11-29T20:54:35+00:00",
     "workday/intel": "2026-11-29T21:10:33+00:00",
     "workday/micron": "2026-11-29T21:20:29+00:00",
-    "workday/northrop-grumman": "2026-11-29T20:40:28+00:00",
+    "workday/northrop-grumman": "2026-11-29T22:00:38+00:00",
     "workday/nvidia": "2026-11-29T20:40:28+00:00",
     "workday/paypal": "2026-11-29T21:40:26+00:00",
     "workday/rbc": "2026-11-29T21:50:37+00:00",
