@@ -50126,10 +50126,7 @@
       "zero_since": null
     },
     "workable/bask-health-1": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-11-29T03:03:46+00:00",
-      "last_error": "HTTP 429 from apply.workable.com: Too many requests. Access is temporarily blocked. Please try again later.",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50165,7 +50162,10 @@
       "zero_since": null
     },
     "workday/cibc": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T03:13:10+00:00",
+      "last_error": "HTTP 429 from cibc.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52982,6 +52982,14 @@
           "jobs": 2,
           "matched": 2,
           "name": "Toyota"
+        },
+        "workday/travelhrportal": {
+          "boards": {
+            "{\"company\": \"american-express-global-business-travel\", \"host\": \"wd1\", \"site\": \"jobs\", \"tenant\": \"travelhrportal\", \"type\": \"workday\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "American Express Global Business Travel"
         },
         "workday/trimble": {
           "boards": {
@@ -136795,6 +136803,9 @@
       "closed": "2026-11-02",
       "seen_at": "2026-10-31T19:46:00+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:83a7d2f8-a424-4128-a111-85fe46f531b8": {
+      "seen_at": "2026-11-29T03:13:10+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:83a81125-8501-43a2-b0c7-82b520ae9102": {
       "seen_at": "2026-10-04T14:43:43+00:00"
     },
@@ -171124,7 +171135,6 @@
       "seen_at": "2026-11-03T05:06:00+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:d6c24595-0dd3-449f-b0ae-d13e256fc740": {
-      "missing": "2026-11-28T23:44:10+00:00",
       "seen_at": "2026-11-21T06:04:42+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:d6cc7924-5545-46c3-8847-89f485a17231": {
@@ -195404,10 +195414,6 @@
     "greenhouse:anthropic:5439355008": {
       "closed": "2026-11-18",
       "seen_at": "2026-09-30T03:53:31+00:00"
-    },
-    "greenhouse:anthropic:5439369008": {
-      "closed": "2026-10-29",
-      "seen_at": "2026-09-30T03:03:57+00:00"
     },
     "greenhouse:anthropic:5439391008": {
       "seen_at": "2026-10-02T02:23:32+00:00"
@@ -233250,10 +233256,6 @@
       "closed": "2026-10-30",
       "seen_at": "2026-09-30T18:34:18+00:00"
     },
-    "greenhouse:stripe:8238747": {
-      "closed": "2026-10-28",
-      "seen_at": "2026-09-30T03:03:57+00:00"
-    },
     "greenhouse:stripe:8239006": {
       "seen_at": "2026-11-28T05:43:52+00:00"
     },
@@ -254299,9 +254301,6 @@
     "oracle:honeywell:157639": {
       "seen_at": "2026-09-30T19:23:59+00:00"
     },
-    "oracle:honeywell:157664": {
-      "seen_at": "2026-09-30T03:03:57+00:00"
-    },
     "oracle:honeywell:157665": {
       "seen_at": "2026-10-08T07:56:03+00:00"
     },
@@ -270723,10 +270722,6 @@
     },
     "oracle:texas-instruments:25008739": {
       "seen_at": "2026-10-27T19:56:41+00:00"
-    },
-    "oracle:texas-instruments:25009156": {
-      "missing": "2026-11-09T07:36:03+00:00",
-      "seen_at": "2026-09-30T03:03:57+00:00"
     },
     "oracle:texas-instruments:25009540": {
       "seen_at": "2026-11-04T17:07:18+00:00"
@@ -421360,7 +421355,7 @@
     "workday/autodesk": "2026-11-29T02:50:26+00:00",
     "workday/becton-dickinson": "2026-11-29T02:20:30+00:00",
     "workday/boeing": "2026-11-29T02:10:31+00:00",
-    "workday/cibc": "2026-11-29T01:30:32+00:00",
+    "workday/cibc": "2026-11-29T03:10:33+00:00",
     "workday/cisco": "2026-11-29T02:50:26+00:00",
     "workday/clio": "2026-11-29T02:40:28+00:00",
     "workday/crowdstrike": "2026-11-27T17:50:25+00:00",
