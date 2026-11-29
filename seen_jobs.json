@@ -50126,13 +50126,16 @@
       "zero_since": null
     },
     "workable/bask-health-1": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T20:34:05+00:00",
+      "last_error": "HTTP 429 from apply.workable.com: Too many requests. Access is temporarily blocked. Please try again later.",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/adobe": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-11-29T18:53:52+00:00",
       "last_error": "HTTP 429 from adobe.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -50276,7 +50279,10 @@
       "zero_since": null
     },
     "workday/rbc": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T20:34:05+00:00",
+      "last_error": "HTTP 429 from rbc.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -63253,11 +63259,6 @@
         "first": "2026-09-30T12:43:23+00:00",
         "id": "oracle:honeywell:159090",
         "last": "2026-10-02T20:53:33+00:00"
-      },
-      "honeywell|quality engineering technician": {
-        "first": "2026-09-30T20:24:41+00:00",
-        "id": "oracle:honeywell:157347",
-        "last": "2026-09-30T20:24:41+00:00"
       },
       "honeywell|r&d engineer/scientist i": {
         "first": "2026-10-01T20:34:43+00:00",
@@ -101124,9 +101125,6 @@
     "ashby:snowflake:9d29d7a3-e42b-4a47-adc7-896eb60ffbc7": {
       "seen_at": "2026-10-15T15:38:06+00:00"
     },
-    "ashby:snowflake:9da775b9-2bdf-4ef2-a59a-ffc49381459d": {
-      "seen_at": "2026-09-30T20:24:41+00:00"
-    },
     "ashby:snowflake:9ddf62ba-c9ba-4964-a736-6599a19913df": {
       "seen_at": "2026-10-22T04:26:11+00:00"
     },
@@ -119830,7 +119828,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318497409": {
-      "missing": "2026-11-29T20:23:30+00:00",
       "seen_at": "2026-10-23T19:36:42+00:00"
     },
     "eightfold:netflix:790318497575": {
@@ -194375,10 +194372,6 @@
     "greenhouse:anthropic:5427893008": {
       "seen_at": "2026-11-17T01:46:23+00:00"
     },
-    "greenhouse:anthropic:5427938008": {
-      "closed": "2026-11-20",
-      "seen_at": "2026-09-30T20:24:41+00:00"
-    },
     "greenhouse:anthropic:5428014008": {
       "seen_at": "2026-11-24T15:44:08+00:00"
     },
@@ -196829,10 +196822,6 @@
     "greenhouse:block:5417953008": {
       "seen_at": "2026-11-08T11:24:57+00:00"
     },
-    "greenhouse:block:5417985008": {
-      "closed": "2026-11-09",
-      "seen_at": "2026-09-30T20:24:41+00:00"
-    },
     "greenhouse:block:5418586008": {
       "seen_at": "2026-11-22T20:33:47+00:00"
     },
@@ -196972,6 +196961,9 @@
       "closed": "2026-11-25",
       "seen_at": "2026-10-22T13:56:25+00:00"
     },
+    "greenhouse:block:5438117008": {
+      "seen_at": "2026-11-29T20:34:05+00:00"
+    },
     "greenhouse:block:5438233008": {
       "closed": "2026-11-25",
       "seen_at": "2026-10-06T04:13:32+00:00"
@@ -196993,6 +196985,9 @@
     },
     "greenhouse:block:5440263008": {
       "seen_at": "2026-10-20T13:36:56+00:00"
+    },
+    "greenhouse:block:5440325008": {
+      "seen_at": "2026-11-29T20:34:05+00:00"
     },
     "greenhouse:block:5440719008": {
       "seen_at": "2026-11-02T18:37:55+00:00"
@@ -253140,9 +253135,6 @@
     "oracle:honeywell:157333": {
       "seen_at": "2026-10-28T16:27:53+00:00"
     },
-    "oracle:honeywell:157347": {
-      "seen_at": "2026-09-30T20:24:41+00:00"
-    },
     "oracle:honeywell:157349": {
       "seen_at": "2026-10-07T20:14:00+00:00"
     },
@@ -261779,14 +261771,8 @@
       "closed": "2026-10-02",
       "seen_at": "2026-10-02T17:23:32+00:00"
     },
-    "oracle:oracle:346325": {
-      "seen_at": "2026-09-30T20:24:41+00:00"
-    },
     "oracle:oracle:346331": {
       "seen_at": "2026-10-27T09:26:19+00:00"
-    },
-    "oracle:oracle:346341": {
-      "seen_at": "2026-09-30T20:24:41+00:00"
     },
     "oracle:oracle:346344": {
       "seen_at": "2026-11-21T16:35:03+00:00"
@@ -261920,9 +261906,6 @@
     "oracle:oracle:346474": {
       "seen_at": "2026-10-01T05:23:22+00:00"
     },
-    "oracle:oracle:346482": {
-      "seen_at": "2026-09-30T20:24:41+00:00"
-    },
     "oracle:oracle:346484": {
       "seen_at": "2026-10-26T04:36:03+00:00"
     },
@@ -261953,9 +261936,6 @@
     },
     "oracle:oracle:346502": {
       "seen_at": "2026-10-01T02:23:33+00:00"
-    },
-    "oracle:oracle:346503": {
-      "seen_at": "2026-09-30T20:24:41+00:00"
     },
     "oracle:oracle:346505": {
       "seen_at": "2026-09-30T20:34:30+00:00"
@@ -286143,9 +286123,11 @@
       "seen_at": "2026-11-20T15:43:50+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000162788814": {
+      "missing": "2026-11-29T20:34:05+00:00",
       "seen_at": "2026-11-20T17:43:42+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000162789439": {
+      "missing": "2026-11-29T20:34:05+00:00",
       "seen_at": "2026-11-20T17:43:42+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000162791299": {
@@ -286472,6 +286454,9 @@
     },
     "smartrecruiters:NBCUniversal3:744000164087549": {
       "seen_at": "2026-11-27T19:24:17+00:00"
+    },
+    "smartrecruiters:NBCUniversal3:744000164187249": {
+      "seen_at": "2026-11-29T20:34:05+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000118870517": {
       "closed": "2026-11-20",
@@ -316102,9 +316087,6 @@
     },
     "workday:boeing:JR2026519263": {
       "seen_at": "2026-10-07T16:25:49+00:00"
-    },
-    "workday:boeing:JR2026519301": {
-      "seen_at": "2026-09-30T20:24:41+00:00"
     },
     "workday:boeing:JR2026519380": {
       "closed": "2026-10-02",
@@ -371804,9 +371786,6 @@
     "workday:ngc:R10252964": {
       "seen_at": "2026-10-05T20:58:57+00:00"
     },
-    "workday:ngc:R10253023": {
-      "seen_at": "2026-09-30T20:24:41+00:00"
-    },
     "workday:ngc:R10253041": {
       "seen_at": "2026-10-07T18:34:34+00:00"
     },
@@ -372199,9 +372178,6 @@
     },
     "workday:ngc:R10253822": {
       "seen_at": "2026-10-01T23:43:22+00:00"
-    },
-    "workday:ngc:R10253830": {
-      "seen_at": "2026-09-30T20:24:41+00:00"
     },
     "workday:ngc:R10253832": {
       "seen_at": "2026-09-30T20:53:50+00:00"
@@ -418995,7 +418971,7 @@
     }
   },
   "polling": {
-    "workday/adobe": "2026-11-29T18:50:26+00:00",
+    "workday/adobe": "2026-11-29T20:30:39+00:00",
     "workday/autodesk": "2026-11-29T20:00:38+00:00",
     "workday/becton-dickinson": "2026-11-29T19:20:29+00:00",
     "workday/boeing": "2026-11-29T19:10:29+00:00",
@@ -419012,7 +418988,7 @@
     "workday/northrop-grumman": "2026-11-29T19:00:39+00:00",
     "workday/nvidia": "2026-11-29T19:00:39+00:00",
     "workday/paypal": "2026-11-29T20:10:26+00:00",
-    "workday/rbc": "2026-11-29T18:50:26+00:00",
+    "workday/rbc": "2026-11-29T20:30:39+00:00",
     "workday/salesforce": "2026-11-29T19:30:34+00:00",
     "workday/siemens-healthineers": "2026-11-29T19:30:34+00:00",
     "workday/snap": "2026-11-29T20:10:26+00:00",
