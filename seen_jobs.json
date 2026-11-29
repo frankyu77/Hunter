@@ -49700,7 +49700,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T19:23:55+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -49712,7 +49715,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "failing_since": "2026-11-29T19:04:03+00:00",
       "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
       "throttled": true,
@@ -50153,7 +50156,7 @@
       "zero_since": null
     },
     "workday/becton-dickinson": {
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "failing_since": "2026-11-29T08:03:47+00:00",
       "last_error": "HTTP 429 from bdx.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -50225,7 +50228,7 @@
       "zero_since": null
     },
     "workday/hpe": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "failing_since": "2026-11-29T13:23:52+00:00",
       "last_error": "HTTP 429 from hpe.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -67715,11 +67718,6 @@
         "first": "2026-10-01T14:53:51+00:00",
         "id": "ashby:openai:c25fd30e-056e-4a26-af80-7ea1074fc56e",
         "last": "2026-10-01T14:53:51+00:00"
-      },
-      "openai|engineering technician, actuators": {
-        "first": "2026-09-30T19:14:16+00:00",
-        "id": "ashby:openai:2986efa0-6d1c-4a1f-a629-13ad86559e24",
-        "last": "2026-09-30T19:14:16+00:00"
       },
       "openai|frontend software engineer, codex app": {
         "first": "2026-10-01T19:05:44+00:00",
@@ -91852,9 +91850,6 @@
     "ashby:openai:295464f1-7d48-468f-afe2-87f9075b7a20": {
       "seen_at": "2026-11-24T19:46:40+00:00"
     },
-    "ashby:openai:2986efa0-6d1c-4a1f-a629-13ad86559e24": {
-      "seen_at": "2026-09-30T19:14:16+00:00"
-    },
     "ashby:openai:29c2c171-fb63-4985-9ac5-229b2ff5ced6": {
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
@@ -96076,6 +96071,9 @@
     },
     "ashby:ramp:b18f851e-8784-452f-9eb1-43b57e8c2871": {
       "seen_at": "2026-11-20T21:34:37+00:00"
+    },
+    "ashby:ramp:b39ceb08-a0a7-4f8b-a760-2fb88e209956": {
+      "seen_at": "2026-11-29T19:23:55+00:00"
     },
     "ashby:ramp:b4366e7a-d1e7-498b-8630-4dfea67caca0": {
       "seen_at": "2026-10-16T21:06:34+00:00"
@@ -107070,9 +107068,6 @@
     },
     "eightfold:microsoft:1970393557002362": {
       "seen_at": "2026-10-05T11:04:01+00:00"
-    },
-    "eightfold:microsoft:1970393557002376": {
-      "seen_at": "2026-09-30T19:14:16+00:00"
     },
     "eightfold:microsoft:1970393557002381": {
       "seen_at": "2026-11-24T22:44:05+00:00"
@@ -253356,9 +253351,6 @@
     "oracle:honeywell:158031": {
       "seen_at": "2026-09-30T22:04:03+00:00"
     },
-    "oracle:honeywell:158034": {
-      "seen_at": "2026-09-30T19:14:16+00:00"
-    },
     "oracle:honeywell:158036": {
       "seen_at": "2026-10-01T20:53:42+00:00"
     },
@@ -268584,6 +268576,9 @@
     },
     "oracle:oracle:351699": {
       "seen_at": "2026-11-26T20:24:00+00:00"
+    },
+    "oracle:oracle:351700": {
+      "seen_at": "2026-11-29T19:23:55+00:00"
     },
     "oracle:oracle:351704": {
       "seen_at": "2026-11-27T17:34:12+00:00"
@@ -318132,9 +318127,6 @@
     },
     "workday:boeing:JR2026525755": {
       "seen_at": "2026-11-04T19:40:57+00:00"
-    },
-    "workday:boeing:JR2026525756": {
-      "seen_at": "2026-09-30T19:14:16+00:00"
     },
     "workday:boeing:JR2026525757": {
       "seen_at": "2026-10-02T19:24:22+00:00"
@@ -372360,9 +372352,6 @@
     "workday:ngc:R10253793": {
       "seen_at": "2026-10-22T16:56:46+00:00"
     },
-    "workday:ngc:R10253794": {
-      "seen_at": "2026-09-30T19:14:16+00:00"
-    },
     "workday:ngc:R10253796": {
       "seen_at": "2026-10-02T20:33:50+00:00"
     },
@@ -406333,9 +406322,6 @@
     "workday:td:R_1510058": {
       "seen_at": "2026-10-23T17:07:31+00:00"
     },
-    "workday:td:R_1510095": {
-      "seen_at": "2026-09-30T19:14:16+00:00"
-    },
     "workday:td:R_1510224": {
       "seen_at": "2026-10-06T16:53:54+00:00"
     },
@@ -419232,7 +419218,7 @@
   "polling": {
     "workday/adobe": "2026-11-29T18:50:26+00:00",
     "workday/autodesk": "2026-11-29T18:20:25+00:00",
-    "workday/becton-dickinson": "2026-11-29T17:40:26+00:00",
+    "workday/becton-dickinson": "2026-11-29T19:20:29+00:00",
     "workday/boeing": "2026-11-29T19:10:29+00:00",
     "workday/cibc": "2026-11-29T18:40:36+00:00",
     "workday/cisco": "2026-11-29T18:20:25+00:00",
@@ -419241,7 +419227,7 @@
     "workday/ebay": "2026-11-29T16:50:26+00:00",
     "workday/expedia-group": "2026-11-20T08:30:32+00:00",
     "workday/hp": "2026-11-29T19:10:29+00:00",
-    "workday/hpe": "2026-11-29T17:40:26+00:00",
+    "workday/hpe": "2026-11-29T19:20:29+00:00",
     "workday/intel": "2026-11-29T18:00:34+00:00",
     "workday/micron": "2026-11-29T18:10:26+00:00",
     "workday/northrop-grumman": "2026-11-29T19:00:39+00:00",
