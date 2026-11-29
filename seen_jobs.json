@@ -49712,7 +49712,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T21:04:03+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50282,16 +50285,13 @@
       "zero_since": null
     },
     "workday/salesforce": {
-      "consecutive_failures": 2,
-      "failing_since": "2026-11-29T17:54:18+00:00",
-      "last_error": "HTTP 429 from salesforce.wd12.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/siemens-healthineers": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "failing_since": "2026-11-29T16:13:14+00:00",
       "last_error": "HTTP 429 from onehealthineers.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -56268,7 +56268,6 @@
       ],
       "oracle/dell": [
         0,
-        0,
         3,
         3,
         3,
@@ -56316,7 +56315,8 @@
         0,
         0,
         1,
-        7
+        7,
+        5
       ],
       "oracle/honeywell": [
         2,
@@ -250249,7 +250249,7 @@
       "seen_at": "2026-11-05T01:55:52+00:00"
     },
     "oracle:dell:297895": {
-      "missing": "2026-11-29T15:04:03+00:00",
+      "closed": "2026-11-29",
       "seen_at": "2026-11-24T09:23:51+00:00"
     },
     "oracle:dell:297940": {
@@ -358355,9 +358355,6 @@
     "workday:intel:JR0286924": {
       "seen_at": "2026-10-07T22:14:36+00:00"
     },
-    "workday:intel:JR0287017": {
-      "seen_at": "2026-09-30T21:04:04+00:00"
-    },
     "workday:intel:JR0287018": {
       "seen_at": "2026-09-30T21:04:05+00:00"
     },
@@ -371810,9 +371807,6 @@
     },
     "workday:ngc:R10253449": {
       "seen_at": "2026-10-01T22:53:27+00:00"
-    },
-    "workday:ngc:R10253454": {
-      "seen_at": "2026-09-30T21:04:03+00:00"
     },
     "workday:ngc:R10253455": {
       "seen_at": "2026-10-01T18:54:28+00:00"
@@ -402461,6 +402455,9 @@
     "workday:salesforce:JR368438": {
       "seen_at": "2026-11-18T18:26:54+00:00"
     },
+    "workday:salesforce:JR368439": {
+      "seen_at": "2026-11-29T21:04:04+00:00"
+    },
     "workday:salesforce:JR368441": {
       "seen_at": "2026-11-15T10:15:26+00:00"
     },
@@ -418837,8 +418834,8 @@
     "workday/nvidia": "2026-11-29T20:40:28+00:00",
     "workday/paypal": "2026-11-29T20:10:26+00:00",
     "workday/rbc": "2026-11-29T20:30:39+00:00",
-    "workday/salesforce": "2026-11-29T19:30:34+00:00",
-    "workday/siemens-healthineers": "2026-11-29T19:30:34+00:00",
+    "workday/salesforce": "2026-11-29T21:00:36+00:00",
+    "workday/siemens-healthineers": "2026-11-29T21:00:36+00:00",
     "workday/snap": "2026-11-29T20:10:26+00:00",
     "workday/td": "2026-11-29T20:20:26+00:00",
     "workday/workday": "2026-11-29T14:10:27+00:00",
