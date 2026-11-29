@@ -49700,7 +49700,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-29T11:33:48+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50156,10 +50159,7 @@
       "zero_since": null
     },
     "workday/boeing": {
-      "consecutive_failures": 3,
-      "failing_since": "2026-11-29T06:23:36+00:00",
-      "last_error": "HTTP 429 from boeing.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -54449,10 +54449,6 @@
         49
       ],
       "greenhouse/brex": [
-        14,
-        14,
-        14,
-        14,
         9,
         9,
         9,
@@ -54498,7 +54494,11 @@
         16,
         16,
         16,
-        16
+        16,
+        43,
+        43,
+        43,
+        43
       ],
       "greenhouse/chime": [
         15,
@@ -86475,11 +86475,53 @@
     "amazon:amazon:10616082": {
       "seen_at": "2026-11-28T07:04:34+00:00"
     },
+    "amazon:amazon:10616091": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
+    "amazon:amazon:10616092": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
+    "amazon:amazon:10616093": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
+    "amazon:amazon:10616094": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
     "amazon:amazon:10616095": {
       "seen_at": "2026-11-29T11:22:26+00:00"
     },
+    "amazon:amazon:10616096": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
+    "amazon:amazon:10616097": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
+    "amazon:amazon:10616098": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
     "amazon:amazon:10616099": {
       "seen_at": "2026-11-29T11:22:26+00:00"
+    },
+    "amazon:amazon:10616100": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
+    "amazon:amazon:10616101": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
+    "amazon:amazon:10616102": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
+    "amazon:amazon:10616103": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
+    "amazon:amazon:10616104": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
+    "amazon:amazon:10616105": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
+    },
+    "amazon:amazon:10616106": {
+      "seen_at": "2026-11-29T11:33:48+00:00"
     },
     "amazon:amazon:10616112": {
       "seen_at": "2026-11-28T19:03:51+00:00"
@@ -198789,7 +198831,7 @@
       "seen_at": "2026-10-08T18:36:50+00:00"
     },
     "greenhouse:brex:8882037002": {
-      "missing": "2026-11-29T05:23:14+00:00",
+      "closed": "2026-11-29",
       "seen_at": "2026-10-16T18:37:12+00:00"
     },
     "greenhouse:brex:8882391002": {
@@ -198805,15 +198847,15 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "greenhouse:brex:8895333002": {
-      "missing": "2026-11-29T05:23:14+00:00",
+      "closed": "2026-11-29",
       "seen_at": "2026-10-16T18:37:12+00:00"
     },
     "greenhouse:brex:8895340002": {
-      "missing": "2026-11-29T05:23:14+00:00",
+      "closed": "2026-11-29",
       "seen_at": "2026-10-16T18:37:12+00:00"
     },
     "greenhouse:brex:8895350002": {
-      "missing": "2026-11-29T05:23:14+00:00",
+      "closed": "2026-11-29",
       "seen_at": "2026-10-16T18:37:12+00:00"
     },
     "greenhouse:brex:8895839002": {
@@ -254649,9 +254691,6 @@
     "oracle:honeywell:158878": {
       "seen_at": "2026-10-07T05:53:58+00:00"
     },
-    "oracle:honeywell:158879": {
-      "seen_at": "2026-09-30T11:23:21+00:00"
-    },
     "oracle:honeywell:158882": {
       "seen_at": "2026-10-08T16:17:09+00:00"
     },
@@ -262555,18 +262594,6 @@
     "oracle:oracle:346165": {
       "seen_at": "2026-11-24T10:34:39+00:00"
     },
-    "oracle:oracle:346168": {
-      "closed": "2026-09-30",
-      "seen_at": "2026-09-30T11:23:21+00:00"
-    },
-    "oracle:oracle:346170": {
-      "closed": "2026-09-30",
-      "seen_at": "2026-09-30T11:23:21+00:00"
-    },
-    "oracle:oracle:346172": {
-      "closed": "2026-09-30",
-      "seen_at": "2026-09-30T11:23:21+00:00"
-    },
     "oracle:oracle:346181": {
       "seen_at": "2026-10-25T14:06:12+00:00"
     },
@@ -262700,9 +262727,6 @@
     },
     "oracle:oracle:346311": {
       "seen_at": "2026-10-24T05:55:27+00:00"
-    },
-    "oracle:oracle:346313": {
-      "seen_at": "2026-09-30T11:23:21+00:00"
     },
     "oracle:oracle:346314": {
       "seen_at": "2026-09-30T20:34:30+00:00"
@@ -400244,9 +400268,6 @@
     "workday:salesforce:JR361795": {
       "seen_at": "2026-11-25T20:23:59+00:00"
     },
-    "workday:salesforce:JR361801": {
-      "seen_at": "2026-09-30T11:23:21+00:00"
-    },
     "workday:salesforce:JR361862": {
       "seen_at": "2026-11-05T17:45:56+00:00"
     },
@@ -400411,9 +400432,6 @@
     },
     "workday:salesforce:JR362247": {
       "seen_at": "2026-10-29T17:36:34+00:00"
-    },
-    "workday:salesforce:JR362249": {
-      "seen_at": "2026-09-30T11:23:21+00:00"
     },
     "workday:salesforce:JR362250": {
       "seen_at": "2026-10-02T15:04:15+00:00"
@@ -420790,7 +420808,7 @@
     "workday/adobe": "2026-11-29T10:40:29+00:00",
     "workday/autodesk": "2026-11-29T10:00:37+00:00",
     "workday/becton-dickinson": "2026-11-29T09:30:32+00:00",
-    "workday/boeing": "2026-11-29T09:20:26+00:00",
+    "workday/boeing": "2026-11-29T11:30:31+00:00",
     "workday/cibc": "2026-11-29T10:20:26+00:00",
     "workday/cisco": "2026-11-29T10:00:37+00:00",
     "workday/clio": "2026-11-29T09:40:34+00:00",
