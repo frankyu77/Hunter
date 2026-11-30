@@ -49712,7 +49712,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-30T00:33:50+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50204,7 +50207,7 @@
       "zero_since": null
     },
     "workday/hp": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-11-29T22:23:56+00:00",
       "last_error": "HTTP 429 from hp.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -56399,10 +56402,6 @@
       ],
       "oracle/dell": [
         3,
-        3,
-        3,
-        2,
-        3,
         0,
         0,
         0,
@@ -56447,6 +56446,10 @@
         1,
         7,
         5,
+        5,
+        9,
+        6,
+        10,
         5
       ],
       "oracle/honeywell": [
@@ -56606,7 +56609,6 @@
         3
       ],
       "oracle/texas-instruments": [
-        19,
         20,
         20,
         19,
@@ -56655,7 +56657,8 @@
         0,
         3,
         1,
-        0
+        0,
+        3
       ],
       "rippling/rippling": [
         0,
@@ -67004,11 +67007,6 @@
         "first": "2026-10-02T19:24:22+00:00",
         "id": "workday:ngc:R10243411",
         "last": "2026-10-02T19:24:22+00:00"
-      },
-      "northrop grumman|safety chief engineer level 4": {
-        "first": "2026-10-01T00:33:47+00:00",
-        "id": "workday:ngc:R10253879",
-        "last": "2026-10-01T00:33:47+00:00"
       },
       "northrop grumman|sentinel - associate mechanical engineer / mechanical engineer 19522": {
         "first": "2026-10-02T13:04:51+00:00",
@@ -93158,6 +93156,9 @@
     },
     "ashby:openai:9eabe3b6-7d42-4bd6-85f5-919117ad8056": {
       "seen_at": "2026-11-15T07:15:56+00:00"
+    },
+    "ashby:openai:9eb3a6a6-adff-4e82-83b6-97df514ba9bd": {
+      "seen_at": "2026-11-30T00:33:50+00:00"
     },
     "ashby:openai:9efcef02-0515-4672-bace-81329944b38b": {
       "closed": "2026-11-16",
@@ -194817,6 +194818,9 @@
     "greenhouse:asana:7587002": {
       "seen_at": "2026-11-05T09:36:13+00:00"
     },
+    "greenhouse:asana:7594694": {
+      "seen_at": "2026-11-30T00:33:50+00:00"
+    },
     "greenhouse:asana:7629129": {
       "seen_at": "2026-11-05T09:36:13+00:00"
     },
@@ -203628,9 +203632,6 @@
     },
     "greenhouse:databricks:8788176002": {
       "seen_at": "2026-10-28T16:08:10+00:00"
-    },
-    "greenhouse:databricks:8788190002": {
-      "seen_at": "2026-10-01T00:33:47+00:00"
     },
     "greenhouse:databricks:8789428002": {
       "seen_at": "2026-11-08T15:25:19+00:00"
@@ -251270,7 +251271,7 @@
       "seen_at": "2026-11-11T07:16:10+00:00"
     },
     "oracle:dell:301757": {
-      "missing": "2026-11-29T18:33:35+00:00",
+      "closed": "2026-11-29",
       "seen_at": "2026-11-20T08:14:30+00:00"
     },
     "oracle:dell:301759": {
@@ -251499,7 +251500,7 @@
       "seen_at": "2026-11-12T06:55:49+00:00"
     },
     "oracle:dell:301949": {
-      "missing": "2026-11-29T18:33:35+00:00",
+      "closed": "2026-11-29",
       "seen_at": "2026-11-23T06:04:43+00:00"
     },
     "oracle:dell:301953": {
@@ -251714,7 +251715,7 @@
       "seen_at": "2026-11-17T08:07:06+00:00"
     },
     "oracle:dell:302409": {
-      "missing": "2026-11-29T18:33:35+00:00",
+      "closed": "2026-11-29",
       "seen_at": "2026-11-19T13:34:00+00:00"
     },
     "oracle:dell:302435": {
@@ -251781,7 +251782,7 @@
       "seen_at": "2026-11-21T05:43:44+00:00"
     },
     "oracle:dell:302849": {
-      "missing": "2026-11-29T18:33:35+00:00",
+      "closed": "2026-11-29",
       "seen_at": "2026-11-24T05:04:53+00:00"
     },
     "oracle:dell:302850": {
@@ -269740,7 +269741,7 @@
       "seen_at": "2026-10-21T06:35:55+00:00"
     },
     "oracle:texas-instruments:25018760": {
-      "missing": "2026-11-29T18:33:35+00:00",
+      "closed": "2026-11-29",
       "seen_at": "2026-11-26T05:33:36+00:00"
     },
     "oracle:texas-instruments:25018763": {
@@ -317159,9 +317160,6 @@
     },
     "workday:boeing:JR2026525799": {
       "seen_at": "2026-10-28T19:36:38+00:00"
-    },
-    "workday:boeing:JR2026525801": {
-      "seen_at": "2026-10-01T00:33:47+00:00"
     },
     "workday:boeing:JR2026525803": {
       "seen_at": "2026-10-26T21:26:26+00:00"
@@ -371233,15 +371231,6 @@
     "workday:ngc:R10253873": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
-    "workday:ngc:R10253877": {
-      "seen_at": "2026-10-01T00:33:47+00:00"
-    },
-    "workday:ngc:R10253878": {
-      "seen_at": "2026-10-01T00:33:47+00:00"
-    },
-    "workday:ngc:R10253879": {
-      "seen_at": "2026-10-01T00:33:47+00:00"
-    },
     "workday:ngc:R10253883": {
       "seen_at": "2026-10-01T20:24:11+00:00"
     },
@@ -397573,9 +397562,6 @@
     "workday:salesforce:JR362083": {
       "seen_at": "2026-11-29T12:12:49+00:00"
     },
-    "workday:salesforce:JR362087": {
-      "seen_at": "2026-10-01T00:33:47+00:00"
-    },
     "workday:salesforce:JR362101": {
       "seen_at": "2026-10-26T20:36:22+00:00"
     },
@@ -417900,7 +417886,7 @@
     "workday/crowdstrike": "2026-11-27T17:50:25+00:00",
     "workday/ebay": "2026-11-29T16:50:26+00:00",
     "workday/expedia-group": "2026-11-20T08:30:32+00:00",
-    "workday/hp": "2026-11-29T22:20:37+00:00",
+    "workday/hp": "2026-11-30T00:30:33+00:00",
     "workday/hpe": "2026-11-29T22:30:34+00:00",
     "workday/intel": "2026-11-29T22:40:24+00:00",
     "workday/micron": "2026-11-29T22:50:33+00:00",
