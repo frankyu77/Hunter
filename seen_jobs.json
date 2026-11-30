@@ -49756,10 +49756,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-11-30T08:23:52+00:00",
-      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50254,7 +50251,10 @@
       "zero_since": null
     },
     "workday/hpe": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-30T08:33:37+00:00",
+      "last_error": "HTTP 429 from hpe.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50305,10 +50305,7 @@
       "zero_since": null
     },
     "workday/salesforce": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-11-30T06:43:33+00:00",
-      "last_error": "HTTP 429 from salesforce.wd12.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50807,7 +50804,7 @@
       }
     },
     "auto_sources_checked": "2026-11-30T04:03:57+00:00",
-    "dashboard_built_at": "2026-11-30T07:24:21+00:00",
+    "dashboard_built_at": "2026-11-30T08:33:38+00:00",
     "discovery": {
       "candidates": {
         "ashby/aescape": {
@@ -116919,7 +116916,6 @@
       "seen_at": "2026-11-19T17:23:31+00:00"
     },
     "eightfold:microsoft:1970393557075191": {
-      "missing": "2026-11-30T08:23:53+00:00",
       "seen_at": "2026-11-30T00:53:25+00:00"
     },
     "eightfold:microsoft:1970393557075206": {
@@ -117601,6 +117597,7 @@
       "seen_at": "2026-11-27T15:33:52+00:00"
     },
     "eightfold:microsoft:1970393557079120": {
+      "missing": "2026-11-30T08:33:37+00:00",
       "seen_at": "2026-11-30T03:03:57+00:00"
     },
     "eightfold:microsoft:1970393557079141": {
@@ -203472,6 +203469,9 @@
     "greenhouse:databricks:8785057002": {
       "seen_at": "2026-11-09T10:25:59+00:00"
     },
+    "greenhouse:databricks:8785059002": {
+      "seen_at": "2026-11-30T08:33:38+00:00"
+    },
     "greenhouse:databricks:8785061002": {
       "seen_at": "2026-11-09T10:25:59+00:00"
     },
@@ -280468,6 +280468,12 @@
     },
     "smartrecruiters:BoschGroup:744000164240640": {
       "seen_at": "2026-11-30T08:23:54+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000164241046": {
+      "seen_at": "2026-11-30T08:33:38+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000164242470": {
+      "seen_at": "2026-11-30T08:33:38+00:00"
     },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
@@ -397583,6 +397589,7 @@
       "seen_at": "2026-10-05T05:13:33+00:00"
     },
     "workday:salesforce:JR362083": {
+      "missing": "2026-11-30T08:33:37+00:00",
       "seen_at": "2026-11-29T12:12:49+00:00"
     },
     "workday:salesforce:JR362101": {
@@ -397704,6 +397711,9 @@
     },
     "workday:salesforce:JR362331": {
       "seen_at": "2026-10-05T16:23:42+00:00"
+    },
+    "workday:salesforce:JR362333": {
+      "seen_at": "2026-11-30T08:33:38+00:00"
     },
     "workday:salesforce:JR362334": {
       "seen_at": "2026-10-27T16:27:37+00:00"
@@ -401976,6 +401986,12 @@
     "workday:salesforce:JR369219": {
       "seen_at": "2026-11-23T05:43:55+00:00"
     },
+    "workday:salesforce:JR369226": {
+      "seen_at": "2026-11-30T08:33:38+00:00"
+    },
+    "workday:salesforce:JR369227": {
+      "seen_at": "2026-11-30T08:33:38+00:00"
+    },
     "workday:salesforce:JR369230": {
       "seen_at": "2026-11-24T19:05:00+00:00"
     },
@@ -402185,6 +402201,9 @@
     },
     "workday:salesforce:JR369751": {
       "seen_at": "2026-11-27T18:09:57+00:00"
+    },
+    "workday:salesforce:JR369762": {
+      "seen_at": "2026-11-30T08:33:38+00:00"
     },
     "workday:snapchat:H126SWEE3": {
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -418001,14 +418020,14 @@
     "workday/ebay": "2026-11-29T16:50:26+00:00",
     "workday/expedia-group": "2026-11-20T08:30:32+00:00",
     "workday/hp": "2026-11-30T08:20:44+00:00",
-    "workday/hpe": "2026-11-30T06:50:24+00:00",
+    "workday/hpe": "2026-11-30T08:30:34+00:00",
     "workday/intel": "2026-11-30T07:10:26+00:00",
     "workday/micron": "2026-11-30T07:20:36+00:00",
     "workday/northrop-grumman": "2026-11-30T07:50:26+00:00",
     "workday/nvidia": "2026-11-30T08:10:31+00:00",
     "workday/paypal": "2026-11-30T04:50:26+00:00",
     "workday/rbc": "2026-11-30T07:50:26+00:00",
-    "workday/salesforce": "2026-11-30T06:40:32+00:00",
+    "workday/salesforce": "2026-11-30T08:30:34+00:00",
     "workday/siemens-healthineers": "2026-11-30T08:20:44+00:00",
     "workday/snap": "2026-11-30T07:30:35+00:00",
     "workday/td": "2026-11-30T07:40:30+00:00",
