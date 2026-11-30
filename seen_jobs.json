@@ -49750,19 +49750,13 @@
       "zero_since": null
     },
     "eightfold/qualcomm": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-11-30T10:04:28+00:00",
-      "last_error": "HTTP 429 from qualcomm.eightfold.ai: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-11-30T10:04:28+00:00",
-      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50194,7 +50188,10 @@
       "zero_since": null
     },
     "workday/becton-dickinson": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-30T10:13:30+00:00",
+      "last_error": "HTTP 429 from bdx.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50814,6 +50811,14 @@
           "jobs": 1,
           "matched": 0,
           "name": "Aescape"
+        },
+        "ashby/afterquery": {
+          "boards": {
+            "{\"company\": \"AfterQuery\", \"type\": \"ashby\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "AfterQuery"
         },
         "ashby/algo1": {
           "boards": {
@@ -51630,6 +51635,14 @@
           "jobs": 4,
           "matched": 0,
           "name": "Keysight Technologies"
+        },
+        "jibe/jobs.zs.com": {
+          "boards": {
+            "{\"company\": \"zs\", \"host\": \"jobs.zs.com\", \"type\": \"jibe\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "ZS"
         },
         "lever/artera-2": {
           "boards": {
@@ -103264,6 +103277,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "atlassian:atlassian:27508": {
+      "missing": "2026-11-30T10:13:31+00:00",
       "seen_at": "2026-10-15T08:45:57+00:00"
     },
     "atlassian:atlassian:27513": {
@@ -129472,6 +129486,9 @@
     "github:SimplifyJobs/New-Grad-Positions:38bfa52f-a27c-4720-83bc-a784421b3807": {
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:38c76de4-70f2-4574-8eec-c61c26f0b76b": {
+      "seen_at": "2026-11-30T10:13:31+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:38c7bca8-a829-421a-bb98-bfde7521a0d8": {
       "seen_at": "2026-11-24T16:43:40+00:00"
     },
@@ -146444,6 +146461,9 @@
     "github:SimplifyJobs/Summer2026-Internships:0dc73f06-ff58-4c88-a5ba-6e29d70a5dfe": {
       "closed": "2026-10-30",
       "seen_at": "2026-10-30T06:26:05+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:0dd2a24d-6ed2-46e0-ad44-2b1f11989d18": {
+      "seen_at": "2026-11-30T10:13:31+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:0de47efa-a533-4274-81c4-2a570d4489ce": {
       "closed": "2026-11-14",
@@ -205076,6 +205096,7 @@
       "seen_at": "2026-11-23T01:33:15+00:00"
     },
     "greenhouse:datadog:7785319": {
+      "missing": "2026-11-30T10:13:31+00:00",
       "seen_at": "2026-11-23T01:33:15+00:00"
     },
     "greenhouse:datadog:7792997": {
@@ -248561,10 +248582,6 @@
     "lever:spotify:ced2c220-6b5c-4e74-8e06-37d50985097c": {
       "seen_at": "2026-11-19T16:34:36+00:00"
     },
-    "lever:spotify:cefcda32-523e-418b-a327-383104741153": {
-      "closed": "2026-10-14",
-      "seen_at": "2026-10-01T10:13:26+00:00"
-    },
     "lever:spotify:cf13d272-92ac-407d-89bf-7f20d20f7961": {
       "seen_at": "2026-10-23T15:57:26+00:00"
     },
@@ -280484,6 +280501,15 @@
     },
     "smartrecruiters:BoschGroup:744000164258749": {
       "seen_at": "2026-11-30T09:53:38+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000164260893": {
+      "seen_at": "2026-11-30T10:13:31+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000164260964": {
+      "seen_at": "2026-11-30T10:13:31+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000164262449": {
+      "seen_at": "2026-11-30T10:13:31+00:00"
     },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
@@ -418024,7 +418050,7 @@
   "polling": {
     "workday/adobe": "2026-11-30T10:00:40+00:00",
     "workday/autodesk": "2026-11-30T09:00:39+00:00",
-    "workday/becton-dickinson": "2026-11-30T08:10:31+00:00",
+    "workday/becton-dickinson": "2026-11-30T10:10:30+00:00",
     "workday/boeing": "2026-11-30T09:50:38+00:00",
     "workday/cibc": "2026-11-30T09:20:28+00:00",
     "workday/cisco": "2026-11-30T09:00:39+00:00",
