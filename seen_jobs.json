@@ -49744,7 +49744,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-30T12:16:42+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -49756,7 +49759,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-30T12:16:42+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50176,7 +50182,10 @@
       "zero_since": null
     },
     "workday/adobe": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-30T12:16:42+00:00",
+      "last_error": "HTTP 429 from adobe.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -66910,11 +66919,6 @@
         "first": "2026-10-02T19:43:36+00:00",
         "id": "workday:ngc:R10240619",
         "last": "2026-10-02T19:43:36+00:00"
-      },
-      "northrop grumman|engineer aeronautical - system test": {
-        "first": "2026-10-01T12:14:11+00:00",
-        "id": "workday:ngc:R10253894",
-        "last": "2026-10-01T12:14:11+00:00"
       },
       "northrop grumman|engineer electrical level 2 - command & data handling - dulles": {
         "first": "2026-10-02T14:43:55+00:00",
@@ -101716,6 +101720,7 @@
       "seen_at": "2026-11-10T13:16:25+00:00"
     },
     "atlassian:atlassian:25258": {
+      "missing": "2026-11-30T12:16:42+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "atlassian:atlassian:25264": {
@@ -348201,12 +348206,6 @@
     "workday:hp:3168450": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
-    "workday:hp:3168451": {
-      "seen_at": "2026-10-01T12:14:11+00:00"
-    },
-    "workday:hp:3168452": {
-      "seen_at": "2026-10-01T12:14:11+00:00"
-    },
     "workday:hp:3168453": {
       "seen_at": "2026-10-20T16:26:06+00:00"
     },
@@ -371411,9 +371410,6 @@
     },
     "workday:ngc:R10253888": {
       "seen_at": "2026-10-08T01:04:26+00:00"
-    },
-    "workday:ngc:R10253894": {
-      "seen_at": "2026-10-01T12:14:11+00:00"
     },
     "workday:ngc:R10253895": {
       "seen_at": "2026-10-01T12:33:45+00:00"
@@ -418197,7 +418193,7 @@
     }
   },
   "polling": {
-    "workday/adobe": "2026-11-30T10:00:40+00:00",
+    "workday/adobe": "2026-11-30T12:13:20+00:00",
     "workday/autodesk": "2026-11-30T11:20:27+00:00",
     "workday/becton-dickinson": "2026-11-30T10:10:30+00:00",
     "workday/boeing": "2026-11-30T12:10:27+00:00",
