@@ -50137,7 +50137,10 @@
       "zero_since": null
     },
     "workable/bask-health-1": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-30T07:24:21+00:00",
+      "last_error": "HTTP 429 from apply.workable.com: Too many requests. Access is temporarily blocked. Please try again later.",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50242,7 +50245,7 @@
       "zero_since": null
     },
     "workday/micron": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-11-30T04:43:24+00:00",
       "last_error": "HTTP 429 from micron.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -50783,7 +50786,7 @@
       }
     },
     "auto_sources_checked": "2026-11-30T04:03:57+00:00",
-    "dashboard_built_at": "2026-11-30T06:24:03+00:00",
+    "dashboard_built_at": "2026-11-30T07:24:21+00:00",
     "discovery": {
       "candidates": {
         "ashby/aescape": {
@@ -54793,7 +54796,6 @@
         44
       ],
       "greenhouse/cloudflare": [
-        8,
         20,
         50,
         35,
@@ -54842,7 +54844,8 @@
         2,
         36,
         13,
-        31
+        31,
+        27
       ],
       "greenhouse/coinbase": [
         5,
@@ -55149,7 +55152,6 @@
       ],
       "greenhouse/elastic": [
         43,
-        43,
         40,
         40,
         40,
@@ -55197,7 +55199,8 @@
         50,
         50,
         50,
-        32
+        32,
+        52
       ],
       "greenhouse/figma": [
         2,
@@ -55527,7 +55530,6 @@
         38
       ],
       "greenhouse/okta": [
-        37,
         43,
         24,
         43,
@@ -55576,7 +55578,8 @@
         50,
         44,
         37,
-        51
+        51,
+        32
       ],
       "greenhouse/pinterest": [
         19,
@@ -56076,7 +56079,6 @@
         40,
         40,
         40,
-        40,
         41,
         41,
         8,
@@ -56122,7 +56124,8 @@
         16,
         52,
         36,
-        52
+        52,
+        16
       ],
       "greenhouse/xai": [
         32,
@@ -65478,11 +65481,6 @@
         "id": "eightfold:microsoft:1970393556925816",
         "last": "2026-10-01T23:43:24+00:00"
       },
-      "microsoft|financial analyst intern: finance rotation program (frp)": {
-        "first": "2026-10-01T07:13:53+00:00",
-        "id": "eightfold:microsoft:1970393556944773",
-        "last": "2026-10-01T07:13:53+00:00"
-      },
       "microsoft|penetration tester: internship opportunities": {
         "first": "2026-10-02T01:04:01+00:00",
         "id": "eightfold:microsoft:1970393556999327",
@@ -65615,36 +65613,6 @@
         "id": "eightfold:microsoft:1970393557037859",
         "last": "2026-11-03T19:26:21+00:00"
       },
-      "microsoft|software engineer- coreai": {
-        "first": "2026-10-01T07:13:53+00:00",
-        "id": "eightfold:microsoft:1970393556989020",
-        "last": "2026-10-01T07:13:53+00:00"
-      },
-      "microsoft|software engineer: ai/ml & llm intern opportunities for university students, redmond": {
-        "first": "2026-10-01T07:13:53+00:00",
-        "id": "eightfold:microsoft:1970393556922929",
-        "last": "2026-10-01T07:13:53+00:00"
-      },
-      "microsoft|software engineer: cloud & distributed backend intern opportunities for university students, redmond": {
-        "first": "2026-10-01T07:13:53+00:00",
-        "id": "eightfold:microsoft:1970393556922923",
-        "last": "2026-10-01T07:13:53+00:00"
-      },
-      "microsoft|software engineer: data platform/analytics intern opportunities for university students, redmond": {
-        "first": "2026-10-01T07:13:53+00:00",
-        "id": "eightfold:microsoft:1970393556922931",
-        "last": "2026-10-01T07:13:53+00:00"
-      },
-      "microsoft|software engineer: fullstack product (web + services) intern opportunities for university students,": {
-        "first": "2026-10-01T07:13:53+00:00",
-        "id": "eightfold:microsoft:1970393556922922",
-        "last": "2026-10-01T07:13:53+00:00"
-      },
-      "microsoft|software engineer: intern opportunities for university students - coreai - redmond, wa": {
-        "first": "2026-10-01T07:13:53+00:00",
-        "id": "eightfold:microsoft:1970393556951950",
-        "last": "2026-10-01T07:13:53+00:00"
-      },
       "microsoft|software engineer: internship opportunities": {
         "direct": [
           "us"
@@ -65652,11 +65620,6 @@
         "first": "2026-11-02T17:57:14+00:00",
         "id": "eightfold:microsoft:1970393557044764",
         "last": "2026-11-02T17:57:14+00:00"
-      },
-      "microsoft|software engineer: intership opportunities, azure databases": {
-        "first": "2026-10-01T07:13:53+00:00",
-        "id": "eightfold:microsoft:1970393557002476",
-        "last": "2026-10-01T07:13:53+00:00"
       },
       "microsoft|software engineer: security & identity intern opportunities for university students, cambridge": {
         "direct": [
@@ -104050,20 +104013,8 @@
     "eightfold:microsoft:1970393556922732": {
       "seen_at": "2026-10-05T20:58:57+00:00"
     },
-    "eightfold:microsoft:1970393556922922": {
-      "seen_at": "2026-10-01T07:13:47+00:00"
-    },
-    "eightfold:microsoft:1970393556922923": {
-      "seen_at": "2026-10-01T07:13:50+00:00"
-    },
-    "eightfold:microsoft:1970393556922929": {
-      "seen_at": "2026-10-01T07:13:48+00:00"
-    },
     "eightfold:microsoft:1970393556922930": {
       "seen_at": "2026-10-01T15:43:52+00:00"
-    },
-    "eightfold:microsoft:1970393556922931": {
-      "seen_at": "2026-10-01T07:13:49+00:00"
     },
     "eightfold:microsoft:1970393556923390": {
       "seen_at": "2026-10-22T17:37:02+00:00"
@@ -104238,9 +104189,6 @@
     },
     "eightfold:microsoft:1970393556939306": {
       "seen_at": "2026-10-16T12:16:36+00:00"
-    },
-    "eightfold:microsoft:1970393556939481": {
-      "seen_at": "2026-10-01T07:23:31+00:00"
     },
     "eightfold:microsoft:1970393556939482": {
       "seen_at": "2026-10-21T23:55:24+00:00"
@@ -104476,9 +104424,6 @@
     "eightfold:microsoft:1970393556944765": {
       "seen_at": "2026-11-19T22:33:54+00:00"
     },
-    "eightfold:microsoft:1970393556944773": {
-      "seen_at": "2026-10-01T07:13:46+00:00"
-    },
     "eightfold:microsoft:1970393556944777": {
       "seen_at": "2026-10-19T22:45:50+00:00"
     },
@@ -104589,9 +104534,6 @@
     },
     "eightfold:microsoft:1970393556950907": {
       "seen_at": "2026-10-30T15:46:07+00:00"
-    },
-    "eightfold:microsoft:1970393556951950": {
-      "seen_at": "2026-10-01T07:13:51+00:00"
     },
     "eightfold:microsoft:1970393556952129": {
       "seen_at": "2026-10-01T23:23:35+00:00"
@@ -105226,9 +105168,6 @@
     "eightfold:microsoft:1970393556979478": {
       "seen_at": "2026-10-02T10:23:25+00:00"
     },
-    "eightfold:microsoft:1970393556979482": {
-      "seen_at": "2026-10-01T07:23:31+00:00"
-    },
     "eightfold:microsoft:1970393556979565": {
       "seen_at": "2026-11-04T11:35:37+00:00"
     },
@@ -105678,9 +105617,6 @@
     },
     "eightfold:microsoft:1970393556988944": {
       "seen_at": "2026-11-12T20:56:01+00:00"
-    },
-    "eightfold:microsoft:1970393556989020": {
-      "seen_at": "2026-10-01T07:13:52+00:00"
     },
     "eightfold:microsoft:1970393556989079": {
       "seen_at": "2026-10-28T16:08:10+00:00"
@@ -106486,9 +106422,6 @@
     "eightfold:microsoft:1970393557002231": {
       "seen_at": "2026-10-22T09:16:04+00:00"
     },
-    "eightfold:microsoft:1970393557002235": {
-      "seen_at": "2026-10-01T07:13:53+00:00"
-    },
     "eightfold:microsoft:1970393557002254": {
       "seen_at": "2026-11-16T08:46:23+00:00"
     },
@@ -106506,9 +106439,6 @@
     },
     "eightfold:microsoft:1970393557002474": {
       "seen_at": "2026-10-14T09:06:13+00:00"
-    },
-    "eightfold:microsoft:1970393557002476": {
-      "seen_at": "2026-10-01T07:13:53+00:00"
     },
     "eightfold:microsoft:1970393557002595": {
       "seen_at": "2026-10-08T18:48:14+00:00"
@@ -106713,9 +106643,6 @@
     },
     "eightfold:microsoft:1970393557006817": {
       "seen_at": "2026-10-21T01:36:09+00:00"
-    },
-    "eightfold:microsoft:1970393557006841": {
-      "seen_at": "2026-10-01T07:13:53+00:00"
     },
     "eightfold:microsoft:1970393557006846": {
       "seen_at": "2026-11-17T17:36:56+00:00"
@@ -140889,10 +140816,6 @@
       "closed": "2026-10-28",
       "seen_at": "2026-10-20T22:36:56+00:00"
     },
-    "github:SimplifyJobs/New-Grad-Positions:ca87499f-3b59-4c0c-b128-796a93a500ac": {
-      "closed": "2026-11-23",
-      "seen_at": "2026-10-01T07:23:31+00:00"
-    },
     "github:SimplifyJobs/New-Grad-Positions:ca8d4e99-7c1a-43f6-9730-cb0083351686": {
       "seen_at": "2026-11-12T07:36:25+00:00"
     },
@@ -142401,9 +142324,6 @@
     "github:SimplifyJobs/New-Grad-Positions:ddbc3338-08db-4c93-9c6d-d0a88e19b684": {
       "closed": "2026-10-27",
       "seen_at": "2026-10-14T00:37:37+00:00"
-    },
-    "github:SimplifyJobs/New-Grad-Positions:ddbdb2c2-0122-4e73-aa04-2639e357ce2d": {
-      "seen_at": "2026-10-01T07:23:31+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:ddd7e49f-0377-47e0-a9a3-f8ad31c777dc": {
       "seen_at": "2026-10-29T23:06:35+00:00"
@@ -185021,7 +184941,7 @@
       "seen_at": "2026-10-22T19:56:28+00:00"
     },
     "github:vanshb03/Summer2027-Internships:c33c75c4-d7d3-4508-8821-6ad386621c06": {
-      "missing": "2026-11-30T01:23:22+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-10-23T17:27:10+00:00"
     },
     "github:vanshb03/Summer2027-Internships:c3454050-f3f8-4cb9-add0-4009050f505d": {
@@ -199473,7 +199393,7 @@
       "seen_at": "2026-11-02T17:36:42+00:00"
     },
     "greenhouse:cloudflare:8345223": {
-      "missing": "2026-11-30T01:14:13+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-11-02T17:36:42+00:00"
     },
     "greenhouse:cloudflare:8346149": {
@@ -205650,10 +205570,6 @@
     "greenhouse:datadog:8234190": {
       "seen_at": "2026-11-24T22:54:16+00:00"
     },
-    "greenhouse:datadog:8236080": {
-      "closed": "2026-11-23",
-      "seen_at": "2026-10-01T07:13:53+00:00"
-    },
     "greenhouse:datadog:8237332": {
       "seen_at": "2026-10-27T15:57:37+00:00"
     },
@@ -210232,7 +210148,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "greenhouse:elastic:8156378": {
-      "missing": "2026-11-30T01:14:13+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "greenhouse:elastic:8157211": {
@@ -222183,7 +222099,7 @@
       "seen_at": "2026-11-13T18:37:03+00:00"
     },
     "greenhouse:okta:8331368": {
-      "missing": "2026-11-30T01:14:13+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-10-28T18:46:30+00:00"
     },
     "greenhouse:okta:8332521": {
@@ -232350,6 +232266,9 @@
     "greenhouse:stripe:8361184": {
       "seen_at": "2026-11-09T22:07:04+00:00"
     },
+    "greenhouse:stripe:8364864": {
+      "seen_at": "2026-11-30T07:24:21+00:00"
+    },
     "greenhouse:stripe:8364868": {
       "seen_at": "2026-11-11T12:55:39+00:00"
     },
@@ -236180,7 +236099,7 @@
       "seen_at": "2026-11-13T20:29:16+00:00"
     },
     "greenhouse:waymo:8386398": {
-      "missing": "2026-11-30T01:14:13+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-11-13T20:29:16+00:00"
     },
     "greenhouse:waymo:8386415": {
@@ -251856,6 +251775,9 @@
     "oracle:dell:R279293": {
       "closed": "2026-10-08",
       "seen_at": "2026-10-02T11:53:27+00:00"
+    },
+    "oracle:dell:R280972": {
+      "seen_at": "2026-11-30T07:24:21+00:00"
     },
     "oracle:dell:R281447": {
       "seen_at": "2026-10-30T22:57:12+00:00"
@@ -267976,6 +267898,7 @@
       "seen_at": "2026-11-20T03:23:43+00:00"
     },
     "oracle:ralliant:10921": {
+      "missing": "2026-11-30T07:24:21+00:00",
       "seen_at": "2026-11-20T03:23:43+00:00"
     },
     "oracle:ralliant:10923": {
@@ -268410,6 +268333,9 @@
     },
     "oracle:ralliant:11366": {
       "seen_at": "2026-11-25T17:44:14+00:00"
+    },
+    "oracle:ralliant:11372": {
+      "seen_at": "2026-11-30T07:24:21+00:00"
     },
     "oracle:ralliant:11376": {
       "seen_at": "2026-11-24T21:44:02+00:00"
@@ -280351,6 +280277,9 @@
     },
     "smartrecruiters:BoschGroup:744000164232519": {
       "seen_at": "2026-11-30T07:04:47+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000164234619": {
+      "seen_at": "2026-11-30T07:24:21+00:00"
     },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
@@ -294956,6 +294885,9 @@
     },
     "smartrecruiters:SAPITBusinessSysteme:744000164228439": {
       "seen_at": "2026-11-30T06:24:03+00:00"
+    },
+    "smartrecruiters:SAPITBusinessSysteme:744000164234358": {
+      "seen_at": "2026-11-30T07:24:21+00:00"
     },
     "smartrecruiters:ServiceNow:744000107369741": {
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -363375,9 +363307,6 @@
     "workday:micron:JR112128": {
       "seen_at": "2026-10-21T13:26:10+00:00"
     },
-    "workday:micron:JR112178": {
-      "seen_at": "2026-10-01T07:13:53+00:00"
-    },
     "workday:micron:JR112181": {
       "seen_at": "2026-10-03T05:13:38+00:00"
     },
@@ -368346,9 +368275,6 @@
     },
     "workday:micron:JR88668": {
       "seen_at": "2026-10-23T06:46:16+00:00"
-    },
-    "workday:micron:JR88692": {
-      "seen_at": "2026-10-01T07:23:31+00:00"
     },
     "workday:micron:JR88726": {
       "seen_at": "2026-10-23T16:08:08+00:00"
@@ -396567,9 +396493,6 @@
     "workday:salesforce:JR353933": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
-    "workday:salesforce:JR353944": {
-      "seen_at": "2026-10-01T07:13:53+00:00"
-    },
     "workday:salesforce:JR353962": {
       "seen_at": "2026-10-29T11:06:38+00:00"
     },
@@ -417807,7 +417730,7 @@
     "workday/hp": "2026-11-30T06:30:45+00:00",
     "workday/hpe": "2026-11-30T06:50:24+00:00",
     "workday/intel": "2026-11-30T07:10:26+00:00",
-    "workday/micron": "2026-11-30T04:40:35+00:00",
+    "workday/micron": "2026-11-30T07:20:36+00:00",
     "workday/northrop-grumman": "2026-11-30T05:20:27+00:00",
     "workday/nvidia": "2026-11-30T06:10:26+00:00",
     "workday/paypal": "2026-11-30T04:50:26+00:00",
