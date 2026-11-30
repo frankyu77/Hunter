@@ -49744,7 +49744,7 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "failing_since": "2026-11-30T11:23:43+00:00",
       "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
       "throttled": true,
@@ -50281,7 +50281,10 @@
       "zero_since": null
     },
     "workday/northrop-grumman": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-11-30T11:53:56+00:00",
+      "last_error": "HTTP 429 from ngc.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -54415,7 +54418,6 @@
         0
       ],
       "eightfold_v2/netflix": [
-        0,
         40,
         40,
         40,
@@ -54464,7 +54466,8 @@
         51,
         22,
         47,
-        47
+        47,
+        52
       ],
       "greenhouse/adyen": [
         0,
@@ -55059,7 +55062,6 @@
         33
       ],
       "greenhouse/datadog": [
-        5,
         35,
         29,
         42,
@@ -55108,7 +55110,8 @@
         3,
         3,
         51,
-        0
+        0,
+        34
       ],
       "greenhouse/discord": [
         0,
@@ -104370,9 +104373,6 @@
     "eightfold:microsoft:1970393556941613": {
       "seen_at": "2026-11-06T20:16:14+00:00"
     },
-    "eightfold:microsoft:1970393556941673": {
-      "seen_at": "2026-10-01T11:53:47+00:00"
-    },
     "eightfold:microsoft:1970393556941965": {
       "seen_at": "2026-10-08T23:26:43+00:00"
     },
@@ -118598,6 +118598,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790317630104": {
+      "missing": "2026-11-30T11:53:57+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790317630105": {
@@ -118620,7 +118621,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790317633935": {
-      "missing": "2026-11-30T11:44:16+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790317639495": {
@@ -118723,7 +118723,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790317761054": {
-      "missing": "2026-11-30T11:44:16+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790317761805": {
@@ -118927,7 +118926,6 @@
       "seen_at": "2026-10-08T18:36:50+00:00"
     },
     "eightfold:netflix:790318040862": {
-      "missing": "2026-11-30T11:44:16+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318041034": {
@@ -118949,7 +118947,7 @@
       "seen_at": "2026-10-20T23:26:44+00:00"
     },
     "eightfold:netflix:790318090410": {
-      "missing": "2026-11-30T05:53:11+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318105221": {
@@ -119214,7 +119212,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318497041": {
-      "missing": "2026-11-30T11:44:16+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318497409": {
@@ -193431,6 +193428,7 @@
       "seen_at": "2026-11-24T15:44:08+00:00"
     },
     "greenhouse:anthropic:5428030008": {
+      "missing": "2026-11-30T11:53:57+00:00",
       "seen_at": "2026-11-17T12:00:06+00:00"
     },
     "greenhouse:anthropic:5428124008": {
@@ -206021,7 +206019,7 @@
       "seen_at": "2026-10-29T18:46:52+00:00"
     },
     "greenhouse:datadog:8326311": {
-      "missing": "2026-11-30T05:53:11+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-10-27T05:06:01+00:00"
     },
     "greenhouse:datadog:8328266": {
@@ -251299,7 +251297,6 @@
       "seen_at": "2026-11-10T05:35:42+00:00"
     },
     "oracle:dell:301815": {
-      "missing": "2026-11-17T00:57:40+00:00",
       "seen_at": "2026-11-10T05:35:42+00:00"
     },
     "oracle:dell:301818": {
@@ -280547,6 +280544,9 @@
     },
     "smartrecruiters:BoschGroup:744000164278488": {
       "seen_at": "2026-11-30T11:33:44+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000164282019": {
+      "seen_at": "2026-11-30T11:53:57+00:00"
     },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
@@ -418180,7 +418180,7 @@
     "workday/hpe": "2026-11-30T11:00:49+00:00",
     "workday/intel": "2026-11-30T11:10:29+00:00",
     "workday/micron": "2026-11-30T11:10:29+00:00",
-    "workday/northrop-grumman": "2026-11-30T09:30:37+00:00",
+    "workday/northrop-grumman": "2026-11-30T11:50:36+00:00",
     "workday/nvidia": "2026-11-30T10:20:34+00:00",
     "workday/paypal": "2026-11-30T09:00:39+00:00",
     "workday/rbc": "2026-11-30T09:40:28+00:00",
