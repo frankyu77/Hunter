@@ -50293,7 +50293,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 13,
+      "consecutive_failures": 14,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -50373,7 +50373,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-01T01:53:41+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50655,10 +50658,10 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 4,
+      "consecutive_failures": 5,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
-      "warned_failures": false,
+      "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
@@ -50801,10 +50804,7 @@
       "zero_since": null
     },
     "workable/bask-health-1": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-01T01:44:17+00:00",
-      "last_error": "HTTP 429 from apply.workable.com: Too many requests. Access is temporarily blocked. Please try again later.",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50825,7 +50825,7 @@
       "zero_since": null
     },
     "workday/becton-dickinson": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-12-01T00:35:07+00:00",
       "last_error": "HTTP 429 from bdx.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -50981,7 +50981,7 @@
       "zero_since": null
     },
     "workday/td": {
-      "consecutive_failures": 7,
+      "consecutive_failures": 8,
       "failing_since": "2026-11-30T11:33:44+00:00",
       "last_error": "HTTP 429 from td.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -51744,6 +51744,14 @@
           "matched": 0,
           "name": "Quora"
         },
+        "ashby/range": {
+          "boards": {
+            "{\"company\": \"range\", \"type\": \"ashby\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "Range"
+        },
         "ashby/realmalliance": {
           "boards": {
             "{\"company\": \"realmalliance\", \"type\": \"ashby\"}": 1
@@ -52234,9 +52242,9 @@
         },
         "greenhouse/muonspace": {
           "boards": {
-            "{\"company\": \"muonspace\", \"type\": \"greenhouse\"}": 1
+            "{\"company\": \"muonspace\", \"type\": \"greenhouse\"}": 2
           },
-          "jobs": 1,
+          "jobs": 2,
           "matched": 0,
           "name": "Muon Space"
         },
@@ -53341,6 +53349,14 @@
           "jobs": 1,
           "matched": 0,
           "name": "Danaher"
+        },
+        "workday/datarobot": {
+          "boards": {
+            "{\"company\": \"datarobot\", \"host\": \"wd1\", \"site\": \"DataRobot_External_Careers\", \"tenant\": \"datarobot\", \"type\": \"workday\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "DataRobot"
         },
         "workday/dfwairport": {
           "boards": {
@@ -118445,9 +118461,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790301728220": {
+      "missing": "2026-12-01T01:53:41+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790301977513": {
+      "missing": "2026-12-01T01:53:41+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790302428788": {
@@ -118679,7 +118697,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790315764701": {
-      "missing": "2026-12-01T01:44:17+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790315764775": {
@@ -118966,7 +118983,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790316855311": {
-      "missing": "2026-12-01T01:44:17+00:00",
       "seen_at": "2026-11-20T11:14:22+00:00"
     },
     "eightfold:netflix:790316855872": {
@@ -119605,6 +119621,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318157691": {
+      "missing": "2026-12-01T01:53:41+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318161607": {
@@ -119623,6 +119640,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318192983": {
+      "missing": "2026-12-01T01:53:41+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318193455": {
@@ -119864,6 +119882,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318509436": {
+      "missing": "2026-12-01T01:53:41+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318509514": {
@@ -119894,6 +119913,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318527356": {
+      "missing": "2026-12-01T01:53:41+00:00",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "eightfold:netflix:790318528070": {
@@ -120026,8 +120046,14 @@
       "closed": "2026-11-02",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
+    "eightfold:netflix:790318706848": {
+      "seen_at": "2026-12-01T01:53:41+00:00"
+    },
     "eightfold:netflix:790318706851": {
       "seen_at": "2026-12-01T01:44:17+00:00"
+    },
+    "eightfold:netflix:790318707028": {
+      "seen_at": "2026-12-01T01:53:41+00:00"
     },
     "eightfold:netflix:790318714520": {
       "closed": "2026-11-09",
@@ -121556,7 +121582,6 @@
       "seen_at": "2026-11-14T01:31:24+00:00"
     },
     "eightfold:qualcomm:446719176816": {
-      "missing": "2026-12-01T01:44:17+00:00",
       "seen_at": "2026-11-30T13:54:20+00:00"
     },
     "eightfold:qualcomm:446719178051": {
@@ -158033,6 +158058,9 @@
     "github:SimplifyJobs/Summer2026-Internships:6cfd3697-1e39-4d1d-985d-16cd2ed62d45": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
+    "github:SimplifyJobs/Summer2026-Internships:6d096fd6-91d6-425b-9d76-fdb3eea54dd1": {
+      "seen_at": "2026-12-01T01:53:41+00:00"
+    },
     "github:SimplifyJobs/Summer2026-Internships:6d124577-37f3-43dc-9f09-4adaf82dbdae": {
       "seen_at": "2026-11-03T05:06:00+00:00"
     },
@@ -162560,6 +162588,9 @@
     "github:SimplifyJobs/Summer2026-Internships:9478b30a-7606-4b7b-bc4b-69c90ce9d0ea": {
       "closed": "2026-11-05",
       "seen_at": "2026-11-01T15:25:04+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:947e0edf-c842-4a59-b67c-747847abf090": {
+      "seen_at": "2026-12-01T01:53:41+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:947e4dcb-1124-4048-a1f3-ae39c39fa2cb": {
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -172704,6 +172735,9 @@
     },
     "github:SimplifyJobs/Summer2026-Internships:eb663740-7b4e-4506-93c7-909a72769328": {
       "seen_at": "2026-11-10T00:06:11+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:eb685228-591f-46a4-a736-408c01575fef": {
+      "seen_at": "2026-12-01T01:53:41+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:eb72a87e-f9d7-457b-8448-ae0bcdd0872b": {
       "seen_at": "2026-10-23T15:37:17+00:00"
@@ -205505,6 +205539,9 @@
     "greenhouse:databricks:8922730002": {
       "closed": "2026-11-12",
       "seen_at": "2026-10-30T02:46:09+00:00"
+    },
+    "greenhouse:databricks:8922732002": {
+      "seen_at": "2026-12-01T01:53:41+00:00"
     },
     "greenhouse:databricks:8922941002": {
       "seen_at": "2026-11-01T14:55:29+00:00"
@@ -260317,6 +260354,9 @@
     },
     "oracle:honeywell:163124": {
       "seen_at": "2026-11-27T05:33:23+00:00"
+    },
+    "oracle:honeywell:163133": {
+      "seen_at": "2026-12-01T01:53:41+00:00"
     },
     "oracle:honeywell:163135": {
       "seen_at": "2026-11-30T16:53:44+00:00"
@@ -323655,9 +323695,6 @@
     },
     "workday:cibc:2620338": {
       "seen_at": "2026-10-06T17:04:57+00:00"
-    },
-    "workday:cibc:2620343": {
-      "seen_at": "2026-10-02T01:53:36+00:00"
     },
     "workday:cibc:2620345": {
       "seen_at": "2026-10-02T11:43:54+00:00"
@@ -419259,7 +419296,7 @@
   "polling": {
     "workday/adobe": "2026-12-01T00:40:28+00:00",
     "workday/autodesk": "2026-12-01T01:30:36+00:00",
-    "workday/becton-dickinson": "2026-12-01T00:30:33+00:00",
+    "workday/becton-dickinson": "2026-12-01T01:50:28+00:00",
     "workday/boeing": "2026-12-01T01:40:35+00:00",
     "workday/cibc": "2026-12-01T00:20:29+00:00",
     "workday/cisco": "2026-12-01T00:00:42+00:00",
@@ -419278,7 +419315,7 @@
     "workday/salesforce": "2026-12-01T00:50:28+00:00",
     "workday/siemens-healthineers": "2026-12-01T00:40:28+00:00",
     "workday/snap": "2026-12-01T00:00:42+00:00",
-    "workday/td": "2026-12-01T00:20:29+00:00",
+    "workday/td": "2026-12-01T01:50:28+00:00",
     "workday/workday": "2026-12-01T01:30:36+00:00",
     "workday/zillow": "2026-12-01T01:30:36+00:00",
     "workday/zoom": "2026-12-01T01:30:36+00:00"
