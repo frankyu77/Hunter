@@ -50491,7 +50491,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 75,
+      "consecutive_failures": 76,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -50583,7 +50583,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-01T12:05:05+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50853,7 +50856,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 66,
+      "consecutive_failures": 67,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -51005,7 +51008,10 @@
       "zero_since": null
     },
     "workday/adobe": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-01T12:05:05+00:00",
+      "last_error": "HTTP 429 from adobe.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51113,7 +51119,10 @@
       "zero_since": null
     },
     "workday/nvidia": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-01T12:05:05+00:00",
+      "last_error": "HTTP 429 from nvidia.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52236,6 +52245,14 @@
           "jobs": 1,
           "matched": 1,
           "name": "IXL Learning"
+        },
+        "greenhouse/@www.janestreet.com": {
+          "boards": {
+            "{\"gh_jid\": \"8589868002\", \"type\": \"greenhouse\", \"via\": \"www.janestreet.com\"}": 3
+          },
+          "jobs": 3,
+          "matched": 0,
+          "name": "Jane Street"
         },
         "greenhouse/@www.pinterestcareers.com": {
           "boards": {
@@ -55101,7 +55118,7 @@
             "Black Cape",
             "Prospect Equities"
           ],
-          "jobs": 29,
+          "jobs": 30,
           "matched": 6
         },
         "Jobvite": {
@@ -55321,7 +55338,7 @@
           "companies": [
             "ByteDance"
           ],
-          "jobs": 6,
+          "jobs": 32,
           "matched": 2
         },
         "jobs.ea.com": {
@@ -55629,7 +55646,6 @@
         55
       ],
       "ashby/openai": [
-        32,
         26,
         20,
         39,
@@ -55678,7 +55694,8 @@
         26,
         11,
         10,
-        34
+        34,
+        48
       ],
       "ashby/plaid": [
         8,
@@ -57053,7 +57070,6 @@
         27
       ],
       "greenhouse/gitlab": [
-        13,
         34,
         26,
         35,
@@ -57102,7 +57118,8 @@
         47,
         27,
         46,
-        47
+        47,
+        23
       ],
       "greenhouse/hootsuite": [
         3,
@@ -57182,6 +57199,7 @@
         12,
         11,
         27,
+        25,
         25,
         25
       ],
@@ -58287,7 +58305,6 @@
         20
       ],
       "oracle/dell": [
-        0,
         2,
         2,
         1,
@@ -58336,7 +58353,8 @@
         0,
         0,
         6,
-        6
+        6,
+        5
       ],
       "oracle/honeywell": [
         2,
@@ -58957,56 +58975,56 @@
         9
       ],
       "tiktok/tiktok": [
-        40,
-        41,
-        41,
-        39,
-        40,
-        40,
-        38,
-        40,
-        39,
-        39,
-        38,
-        35,
-        35,
-        35,
-        31,
-        31,
-        33,
-        33,
-        32,
-        28,
-        31,
-        28,
-        26,
-        27,
-        28,
-        27,
-        27,
-        26,
-        25,
-        25,
-        19,
-        21,
-        24,
-        21,
-        21,
-        21,
-        20,
-        19,
-        19,
-        18,
-        18,
-        18,
-        11,
-        11,
-        12,
-        7,
-        10,
-        10,
-        6,
-        5
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        48,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        53,
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        46
       ],
       "workable/bask-health-1": [
         4,
@@ -93980,7 +93998,7 @@
       "seen_at": "2026-10-03T05:33:55+00:00"
     },
     "ashby:openai:8842f4d5-dabb-4b15-a339-36ab13a6db11": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-14T03:16:27+00:00"
     },
     "ashby:openai:88654e7f-4e23-4e75-8e54-18c10d09b093": {
@@ -122145,7 +122163,6 @@
       "seen_at": "2026-10-15T10:36:27+00:00"
     },
     "eightfold:qualcomm:446719429244": {
-      "missing": "2026-12-01T11:53:29+00:00",
       "seen_at": "2026-11-30T06:04:14+00:00"
     },
     "eightfold:qualcomm:446719430772": {
@@ -122745,7 +122762,6 @@
       "seen_at": "2026-10-15T18:07:01+00:00"
     },
     "eightfold:qualcomm:446720751091": {
-      "missing": "2026-12-01T11:53:29+00:00",
       "seen_at": "2026-12-01T04:43:09+00:00"
     },
     "eightfold:qualcomm:446720760412": {
@@ -126282,7 +126298,6 @@
       "seen_at": "2026-11-27T20:43:09+00:00"
     },
     "eightfold:qualcomm:446722415914": {
-      "missing": "2026-12-01T11:53:29+00:00",
       "seen_at": "2026-12-01T07:03:46+00:00"
     },
     "eightfold:qualcomm:446722417103": {
@@ -126652,6 +126667,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:03f8a56e-38a4-4745-b22d-c05e504cbd5f": {
       "seen_at": "2026-10-29T23:06:35+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:03ff98d0-9bb1-4b91-a11f-1ed8b3777519": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:0405cce9-0d25-4dd2-b6ef-9cfe7bb03f89": {
       "seen_at": "2026-10-30T22:36:20+00:00"
@@ -128259,6 +128277,9 @@
       "closed": "2026-10-22",
       "seen_at": "2026-10-15T06:36:28+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:191c8efe-2180-4233-88f6-7be916d9f4cf": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:1935c5df-770d-45f2-bbde-4d4a462ad5cb": {
       "closed": "2026-11-09",
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -128407,6 +128428,9 @@
     "github:SimplifyJobs/New-Grad-Positions:1b670e5e-9edc-4255-93f8-5fdac2fb70ac": {
       "closed": "2026-11-25",
       "seen_at": "2026-11-24T09:33:54+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:1b859931-1544-478a-bc10-f4d7d0521089": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:1b94db6b-dd0f-4ed4-8bcb-426f4736c007": {
       "seen_at": "2026-11-18T10:07:36+00:00"
@@ -130605,6 +130629,9 @@
     "github:SimplifyJobs/New-Grad-Positions:369a8b35-263a-4979-8279-8365e68f1dc8": {
       "seen_at": "2026-11-29T16:43:41+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:369c0634-aaf9-46d8-b511-63b4e92cba0a": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:36b570ad-1769-44fd-89ed-0db2028bc57b": {
       "closed": "2026-11-10",
       "seen_at": "2026-11-07T00:58:32+00:00"
@@ -130949,6 +130976,9 @@
     "github:SimplifyJobs/New-Grad-Positions:3b44169c-ba6c-47f8-8693-6dee8ef6bb65": {
       "closed": "2026-11-30",
       "seen_at": "2026-11-16T00:55:46+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:3b526ad3-6e20-4a4a-8cba-275f04112f47": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:3b52ce27-3ece-4e90-b494-f22fbd2b1263": {
       "closed": "2026-11-25",
@@ -131882,6 +131912,9 @@
     "github:SimplifyJobs/New-Grad-Positions:476b3885-29d1-46c2-9639-18d818a66d49": {
       "seen_at": "2026-11-13T23:39:16+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:476e726d-bfa3-4da0-bdb9-b2bd233304dc": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:477ae29f-1236-4865-bf0e-34b0477567a2": {
       "seen_at": "2026-11-23T15:43:57+00:00"
     },
@@ -132129,6 +132162,9 @@
     "github:SimplifyJobs/New-Grad-Positions:4ae0b156-0dee-4cd8-9586-be6ccba61655": {
       "closed": "2026-10-30",
       "seen_at": "2026-10-28T02:06:01+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:4ae93ef5-d293-43c9-8bb7-53f4c2e97749": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:4aee94bd-d68e-4a74-8abf-ff47974b009f": {
       "seen_at": "2026-11-18T08:07:17+00:00"
@@ -136107,6 +136143,9 @@
       "closed": "2026-10-14",
       "seen_at": "2026-10-08T23:06:14+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:7c78b644-a242-4bdb-b125-4624e558f892": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:7c806c99-c744-4e3b-a4ed-1d082c153f4d": {
       "seen_at": "2026-10-14T23:06:28+00:00"
     },
@@ -136885,6 +136924,9 @@
     "github:SimplifyJobs/New-Grad-Positions:85dead42-3a0f-4fce-9c5d-2fbf16a36e75": {
       "seen_at": "2026-11-01T00:06:48+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:85fa984a-bc83-4a85-867c-8fec70ac00f1": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:861c3eea-4602-4f17-8d82-542a456c841a": {
       "closed": "2026-10-19",
       "seen_at": "2026-10-14T00:37:37+00:00"
@@ -137444,6 +137486,9 @@
       "closed": "2026-10-26",
       "seen_at": "2026-10-14T00:37:37+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:8cad0fcf-e891-4637-91ed-259c291121f3": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:8caf8a32-6383-404c-8f0e-49c55ec304a7": {
       "closed": "2026-11-30",
       "seen_at": "2026-10-07T10:13:42+00:00"
@@ -137688,6 +137733,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:9062eccf-6245-4626-8992-9976dcbd82a0": {
       "seen_at": "2026-11-28T01:14:04+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:906a54ba-479e-4593-8fae-3ac47867717b": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:90767c2b-3a0c-4ba9-9f58-da9bd55c74ef": {
       "closed": "2026-11-17",
@@ -140481,6 +140529,9 @@
     "github:SimplifyJobs/New-Grad-Positions:b2e656b6-1af2-450c-92b5-d767bbca6f1b": {
       "seen_at": "2026-11-10T19:56:07+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:b2ed4463-96d0-44cd-b1c5-604bcce870ad": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:b2f27b97-8005-4635-9891-d7ba929f9640": {
       "closed": "2026-11-16",
       "seen_at": "2026-10-23T10:06:38+00:00"
@@ -140845,6 +140896,9 @@
     "github:SimplifyJobs/New-Grad-Positions:b86bf1a1-7527-477a-80d3-a9a1cbf29c78": {
       "closed": "2026-10-23",
       "seen_at": "2026-10-07T12:33:55+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:b88a3852-64cb-44cf-ad65-71ede8a595e4": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:b88b4d25-8905-40c6-8911-eeb59632c125": {
       "closed": "2026-10-25",
@@ -141537,6 +141591,9 @@
     "github:SimplifyJobs/New-Grad-Positions:c1e61779-111b-4ecd-9669-2ec4ed62789a": {
       "closed": "2026-10-06",
       "seen_at": "2026-10-04T12:03:24+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:c1f8fe81-6b8b-4d12-b133-c8b19cbe336d": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:c1ff6cc7-a1ca-4fa9-8175-f705039e837f": {
       "closed": "2026-11-18",
@@ -144761,6 +144818,9 @@
       "closed": "2026-10-24",
       "seen_at": "2026-10-20T18:15:52+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:eb8b9ba6-d180-4ed1-9bcc-b814710b5758": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:eb9b2d2e-3c96-4060-80d9-7281b0e9ad15": {
       "seen_at": "2026-11-03T16:09:11+00:00"
     },
@@ -145004,6 +145064,9 @@
     "github:SimplifyJobs/New-Grad-Positions:ee9c6075-0a08-4dbf-83ca-218f932bd79e": {
       "closed": "2026-11-17",
       "seen_at": "2026-11-02T16:07:03+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:eeae9e48-e67c-41d3-9962-8fc290fdc2a8": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:eeb61a55-e885-45c8-a56f-8a173d4848d6": {
       "seen_at": "2026-10-06T02:43:25+00:00"
@@ -147384,6 +147447,9 @@
     "github:SimplifyJobs/Summer2026-Internships:09939e91-4c36-4e3b-ace2-9d0117e05b68": {
       "closed": "2026-11-08",
       "seen_at": "2026-11-02T08:06:01+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:09941b8a-df5a-4b38-83d0-d44aca79128c": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:099ef7b6-a38d-4765-8a08-01ca372fb0e3": {
       "seen_at": "2026-11-12T00:06:52+00:00"
@@ -150574,6 +150640,9 @@
     },
     "github:SimplifyJobs/Summer2026-Internships:254cb863-1383-47c0-a1eb-ccbc4dbd7899": {
       "seen_at": "2026-11-02T18:16:15+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:254d1c36-2e43-4f3a-86fc-ec06b7e8a725": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:2550c060-9118-4f3e-9d5f-4654e2b82b0a": {
       "closed": "2026-11-03",
@@ -155892,6 +155961,9 @@
     "github:SimplifyJobs/Summer2026-Internships:551b27cd-0375-45c3-8b66-039b365faebc": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
+    "github:SimplifyJobs/Summer2026-Internships:55344ac6-f4ad-4c84-b434-97f4ca155ae2": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/Summer2026-Internships:55375d9b-dcc7-4e1f-8553-a78100902593": {
       "closed": "2026-10-14",
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -159101,6 +159173,9 @@
       "closed": "2026-11-11",
       "seen_at": "2026-11-03T00:06:44+00:00"
     },
+    "github:SimplifyJobs/Summer2026-Internships:7125ebf4-f7ce-4863-8495-30a7f8d59f7d": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/Summer2026-Internships:712b2630-73fb-450b-a8c8-955e1d5180dd": {
       "closed": "2026-11-20",
       "seen_at": "2026-11-12T11:06:32+00:00"
@@ -160184,6 +160259,9 @@
     "github:SimplifyJobs/Summer2026-Internships:7a312bde-0d90-40b2-a5f6-afdd500d25d4": {
       "closed": "2026-10-28",
       "seen_at": "2026-10-23T22:36:45+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:7a3479e6-fa2c-40d9-b917-c42922bfeaf1": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:7a4c54a2-858e-4678-90f3-93bba7644c52": {
       "seen_at": "2026-11-28T07:04:34+00:00"
@@ -162965,6 +163043,9 @@
       "closed": "2026-10-27",
       "seen_at": "2026-10-14T22:37:05+00:00"
     },
+    "github:SimplifyJobs/Summer2026-Internships:92df8e09-9c84-4019-9087-e8a497375754": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/Summer2026-Internships:92e0027e-a9c8-4956-82d7-791d98c9d21b": {
       "closed": "2026-11-16",
       "seen_at": "2026-11-15T12:26:12+00:00"
@@ -163641,6 +163722,9 @@
     "github:SimplifyJobs/Summer2026-Internships:988292e2-9865-480d-8599-0279ef142eb3": {
       "closed": "2026-11-19",
       "seen_at": "2026-11-10T10:36:01+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:98829ac8-5a3d-440d-9370-077b910866f2": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:9882c730-e43c-4583-a51f-8030dea79044": {
       "seen_at": "2026-11-28T02:04:07+00:00"
@@ -165315,6 +165399,9 @@
     "github:SimplifyJobs/Summer2026-Internships:a72f908f-55c1-401b-81f9-3c73db8f10b6": {
       "seen_at": "2026-10-21T22:36:20+00:00"
     },
+    "github:SimplifyJobs/Summer2026-Internships:a7327377-6839-4afe-a0e7-a1e99135d7b4": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/Summer2026-Internships:a7373af1-154a-4460-accf-0f684091471b": {
       "seen_at": "2026-11-29T15:33:27+00:00"
     },
@@ -166192,6 +166279,9 @@
     "github:SimplifyJobs/Summer2026-Internships:aecfefcb-c6a4-4161-ac54-0464570e82a9": {
       "closed": "2026-11-06",
       "seen_at": "2026-10-27T15:08:21+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:aedd360d-23ce-4970-aa0b-45302887e26f": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:aee0379e-2573-4cfb-b9b3-e212ca032e4a": {
       "seen_at": "2026-11-30T01:53:23+00:00"
@@ -167495,6 +167585,9 @@
       "closed": "2026-11-09",
       "seen_at": "2026-10-30T23:07:11+00:00"
     },
+    "github:SimplifyJobs/Summer2026-Internships:b947f29d-d045-476f-8e18-ffab71e754ee": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/Summer2026-Internships:b94cf7ed-2647-428d-9383-72fe99c67ec8": {
       "seen_at": "2026-10-06T06:43:35+00:00"
     },
@@ -167534,6 +167627,9 @@
     "github:SimplifyJobs/Summer2026-Internships:b9ad0512-97d4-418a-bfab-854fbc68596a": {
       "closed": "2026-11-03",
       "seen_at": "2026-11-03T17:17:18+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:b9b419b0-d028-4baf-bd91-fc550d093bae": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:b9b52922-5041-4125-b7c7-84b0dd7df700": {
       "closed": "2026-11-13",
@@ -171127,6 +171223,9 @@
       "closed": "2026-11-27",
       "seen_at": "2026-11-24T01:14:34+00:00"
     },
+    "github:SimplifyJobs/Summer2026-Internships:d96b68e1-8512-4890-8276-eac5392e1f2d": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "github:SimplifyJobs/Summer2026-Internships:d96c7046-d27a-4556-802b-4ae6a576f5e4": {
       "seen_at": "2026-11-18T01:26:39+00:00"
     },
@@ -172265,6 +172364,9 @@
     "github:SimplifyJobs/Summer2026-Internships:e301b1e5-66aa-4f93-8177-1b576a717a50": {
       "closed": "2026-10-28",
       "seen_at": "2026-10-26T22:36:15+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:e3086785-c94b-4a66-82a8-52a73cc4b994": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:e309c30e-cbaa-46b5-9168-aab10b6460f7": {
       "seen_at": "2026-11-10T00:32:14+00:00"
@@ -174782,6 +174884,9 @@
     },
     "github:SimplifyJobs/Summer2026-Internships:f84657de-2b3a-491a-b7f8-d95bf1c942fd": {
       "seen_at": "2026-11-20T11:34:11+00:00"
+    },
+    "github:SimplifyJobs/Summer2026-Internships:f85329a1-e142-4cd0-addc-48436e7b29be": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:f856d645-fee3-4ce9-a3ca-7610daf558ca": {
       "seen_at": "2026-11-13T00:07:02+00:00"
@@ -206804,6 +206909,9 @@
       "closed": "2026-11-27",
       "seen_at": "2026-11-23T01:33:15+00:00"
     },
+    "greenhouse:datadog:7442122": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "greenhouse:datadog:7452669": {
       "seen_at": "2026-11-24T15:54:08+00:00"
     },
@@ -214831,7 +214939,7 @@
       "seen_at": "2026-11-08T06:15:34+00:00"
     },
     "greenhouse:gitlab:8784056002": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-11-07T14:55:48+00:00"
     },
     "greenhouse:gitlab:8784185002": {
@@ -216610,7 +216718,7 @@
       "seen_at": "2026-11-05T09:36:13+00:00"
     },
     "greenhouse:janestreet:8377639002": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-11-05T09:36:13+00:00"
     },
     "greenhouse:janestreet:8384490002": {
@@ -216649,6 +216757,12 @@
     },
     "greenhouse:janestreet:8469230002": {
       "seen_at": "2026-11-05T09:36:13+00:00"
+    },
+    "greenhouse:janestreet:8474407002": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
+    "greenhouse:janestreet:8474416002": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "greenhouse:janestreet:8480752002": {
       "seen_at": "2026-11-05T09:36:13+00:00"
@@ -216695,6 +216809,9 @@
     "greenhouse:janestreet:8573726002": {
       "seen_at": "2026-11-05T09:36:13+00:00"
     },
+    "greenhouse:janestreet:8576270002": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "greenhouse:janestreet:8576928002": {
       "seen_at": "2026-11-05T09:36:13+00:00"
     },
@@ -216725,8 +216842,14 @@
     "greenhouse:janestreet:8589762002": {
       "seen_at": "2026-11-05T09:36:13+00:00"
     },
+    "greenhouse:janestreet:8589868002": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "greenhouse:janestreet:8594336002": {
       "seen_at": "2026-11-05T09:36:13+00:00"
+    },
+    "greenhouse:janestreet:8594416002": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "greenhouse:janestreet:8594541002": {
       "seen_at": "2026-11-05T09:36:13+00:00"
@@ -216742,6 +216865,9 @@
     },
     "greenhouse:janestreet:8599644002": {
       "seen_at": "2026-11-05T09:36:13+00:00"
+    },
+    "greenhouse:janestreet:8600948002": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "greenhouse:janestreet:8611307002": {
       "seen_at": "2026-11-05T09:36:13+00:00"
@@ -216834,8 +216960,23 @@
     "greenhouse:janestreet:8647730002": {
       "seen_at": "2026-11-21T01:12:58+00:00"
     },
+    "greenhouse:janestreet:8648474002": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "greenhouse:janestreet:8648512002": {
       "seen_at": "2026-11-26T20:24:00+00:00"
+    },
+    "greenhouse:janestreet:8651274002": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
+    "greenhouse:janestreet:8651286002": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
+    "greenhouse:janestreet:8651323002": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
+    "greenhouse:janestreet:8651405002": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "greenhouse:janestreet:8675537002": {
       "seen_at": "2026-10-14T00:37:37+00:00"
@@ -221926,6 +222067,9 @@
     },
     "greenhouse:mongodb:8393584": {
       "seen_at": "2026-11-19T21:05:30+00:00"
+    },
+    "greenhouse:mongodb:8394208": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "greenhouse:mongodb:8395479": {
       "closed": "2026-11-23",
@@ -236153,6 +236297,9 @@
     },
     "greenhouse:twilio:8406763": {
       "seen_at": "2026-11-20T20:44:00+00:00"
+    },
+    "greenhouse:twilio:8406767": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "greenhouse:twilio:8407078": {
       "seen_at": "2026-11-23T21:14:45+00:00"
@@ -250833,6 +250980,9 @@
     "lever:spotify:d06fe312-4b91-4c40-a3da-64985b569075": {
       "seen_at": "2026-11-15T17:05:52+00:00"
     },
+    "lever:spotify:d174a24c-bf16-4661-9b9a-32396e883c25": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "lever:spotify:d1df9e53-27a1-4399-aa8b-7144cf634360": {
       "closed": "2026-11-09",
       "seen_at": "2026-11-01T15:25:04+00:00"
@@ -253985,7 +254135,7 @@
       "seen_at": "2026-11-26T02:34:08+00:00"
     },
     "oracle:dell:303283": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-11-25T17:54:00+00:00"
     },
     "oracle:dell:303365": {
@@ -283399,6 +283549,9 @@
     "smartrecruiters:BoschGroup:744000164535962": {
       "seen_at": "2026-12-01T11:53:30+00:00"
     },
+    "smartrecruiters:BoschGroup:744000164539069": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -298435,6 +298588,9 @@
     "smartrecruiters:SAPITBusinessSysteme:744000164533662": {
       "seen_at": "2026-12-01T11:33:47+00:00"
     },
+    "smartrecruiters:SAPITBusinessSysteme:744000164540089": {
+      "seen_at": "2026-12-01T12:05:05+00:00"
+    },
     "smartrecruiters:ServiceNow:744000107369741": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
@@ -304479,7 +304635,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7277959830378301754": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7309755424214452490": {
@@ -304495,7 +304651,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7432327302279661834": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7461813875965610258": {
@@ -304503,11 +304659,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7467873599120099591": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7470408781836323090": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7472342109998123272": {
@@ -304523,7 +304679,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7505621022328211719": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7508753885449701639": {
@@ -304574,7 +304730,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7517392765060172039": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7517442299329300754": {
@@ -304582,11 +304738,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7518967178726590727": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7519721555447892232": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7519766495683053832": {
@@ -304598,15 +304754,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7522236732256340231": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7522248066981054728": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7522747954311596295": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7523144222812408071": {
@@ -304614,7 +304770,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7524995353033246984": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7525650208522193159": {
@@ -304626,7 +304782,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7527896898063141127": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7528196025854380306": {
@@ -304634,11 +304790,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7530513185797359880": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7530646380378196242": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7530926044292401416": {
@@ -304646,11 +304802,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7530938809447270674": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7530942692562520328": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7530955214620346642": {
@@ -304678,7 +304834,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7531969822751361298": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7532071220980959495": {
@@ -304702,7 +304858,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7532905767717898504": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7533010433386809607": {
@@ -304718,7 +304874,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7533145462880127240": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7533150108277623048": {
@@ -304750,15 +304906,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7535042386088151304": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7535300661388331271": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7535313551314618632": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7535623435700766984": {
@@ -304766,23 +304922,23 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7537554142975002898": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7538033973291125010": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7538379338141485320": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7538703585607190792": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7540063663148747026": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7540212286516283655": {
@@ -304794,7 +304950,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7541147724641470728": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7543518580795017479": {
@@ -304806,11 +304962,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7547874598140021000": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7550578640771074322": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7550790814831511815": {
@@ -304825,23 +304981,23 @@
       "seen_at": "2026-11-25T08:13:56+00:00"
     },
     "tiktok:tiktok:7553590133640743176": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7553868774886705416": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7554093619062819080": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7555401384993310984": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7555408965947181330": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7555859892927088904": {
@@ -304849,7 +305005,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7555897524908067090": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7555903620249159944": {
@@ -304872,35 +305028,35 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7562148703776688389": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7563519140531915061": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7563738064222095669": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7564337316874848517": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7565722302072342789": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7566209849189943605": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7566216972465441029": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7567289549716769029": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7569912114610850101": {
@@ -304908,11 +305064,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7571424312043292933": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7571866764786272517": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7572142957554354437": {
@@ -304920,91 +305076,91 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7573670504096778501": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7573714479040170245": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7573766902322596149": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7573769508860873013": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7573890313770551557": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7573984180993444149": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7574313690909280565": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7574377969948084533": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7574456396314855733": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7574964270657587509": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7574976818442078517": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7576424308808780037": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7576532791099001093": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7576559103433132293": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7576673471802018053": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7576863376526838021": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7576871081483831605": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7576989991224953093": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7576993035981932853": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7576995778281228597": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7576997277623879941": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7577180519845398789": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7577181506348615989": {
@@ -305012,15 +305168,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7577213832914749701": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7577613936331032837": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7577693318730238261": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7577722154168781061": {
@@ -305028,11 +305184,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7579030544069314869": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7579237899205151029": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7579526413902055733": {
@@ -305044,15 +305200,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7579768811774757125": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7579930372225140997": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7580144277263796533": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7581986052134029573": {
@@ -305064,7 +305220,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7582758736105736501": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7582838875247233285": {
@@ -305072,22 +305228,22 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7583037883411138869": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7583141608302987525": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7584114297212242229": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7584179082162653445": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7584522934515714357": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7584749635924265221": {
@@ -305099,15 +305255,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7585226096343714101": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7586023715353004341": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7586614252579752197": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7586919482171148597": {
@@ -305115,19 +305271,19 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7587305262060374325": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7587652235816339765": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7589693125894768901": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7591813115424246069": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7591818099248367925": {
@@ -305139,15 +305295,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7592007689346107701": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7592014594232142085": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7592017265694132485": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7592115237932337413": {
@@ -305155,15 +305311,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7592487584895732021": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7592488119599384837": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7592508772818946309": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7592512975223769397": {
@@ -305171,15 +305327,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7592670688957040949": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7592918380360485173": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7593108760621779253": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7593109215750621445": {
@@ -305187,11 +305343,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7593315091499010309": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7593335258368936245": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7593336269709068549": {
@@ -305199,27 +305355,27 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594362449834281221": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594380503412394293": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594427113825061125": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594643787336419589": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594646816516852021": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594657243431160117": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594673408735349045": {
@@ -305229,23 +305385,23 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594723372153669941": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594750321508600117": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594750706635376901": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594750980381133061": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594751230367598901": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7594895259798325557": {
@@ -305253,15 +305409,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7595000545157433605": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7595065367732603189": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7595384596352698629": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7595425844165593349": {
@@ -305269,7 +305425,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7595507388230568245": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7595733632086591797": {
@@ -305277,15 +305433,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7595882041935055157": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7595897924346399029": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7596028007236913461": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7597037927245154565": {
@@ -305293,7 +305449,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7597433182660856117": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7597464440123967797": {
@@ -305301,23 +305457,23 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7597568499594840373": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7597568502488647989": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7598033999948155189": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7598050482313365765": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7598408632911317253": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7598849238706735365": {
@@ -305328,7 +305484,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7599569238936734005": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7599707532844468533": {
@@ -305336,35 +305492,35 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7599799921940220213": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7599997201440672053": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600207384746068277": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600295173989648693": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600333665218775349": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600335280782919941": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600338781145254197": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600371001831442741": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600443572572162357": {
@@ -305372,11 +305528,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600447272393263365": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600535181632457013": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600536394771564853": {
@@ -305384,11 +305540,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600668637653813557": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600691304357202181": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7600754933952743733": {
@@ -305408,15 +305564,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7602980110796572933": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7603170236103870773": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7603175790649903365": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7603368336004483381": {
@@ -305430,15 +305586,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7605197673387657477": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7605255923833997621": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7605320745299872005": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7605434949722540341": {
@@ -305448,15 +305604,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7605541570655226117": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7605821310347659525": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7605999776316459269": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7606220023371876613": {
@@ -305464,7 +305620,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7610277358394313013": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7610383943185352965": {
@@ -305472,14 +305628,14 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7610543185362372917": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7610618547452676357": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7610686172092582197": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7610825866690103557": {
@@ -305492,31 +305648,31 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7610975931093141765": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7610978665141438725": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7610980902533335301": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7610982620445657349": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7611053804788189493": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7611350406535203125": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7611409566349592837": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7611430346991814917": {
@@ -305536,27 +305692,27 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7611950589973186821": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7612483996315879685": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7612571680013273349": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7612867784582318389": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7613301688317315381": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7613349509985044789": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7613562053996005637": {
@@ -305566,11 +305722,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7614086085131913525": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7614196800707316021": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7615005577716730117": {
@@ -305581,7 +305737,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7615198043596867893": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7615206432589531445": {
@@ -305589,11 +305745,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7615376816711305525": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7615377414274713861": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7615923009924204853": {
@@ -305601,15 +305757,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7616515667621136693": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7616629793320732981": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7616659899507591477": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7616686192683665669": {
@@ -305625,19 +305781,19 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7618066031789541685": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7618101030349670709": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7618226719703583029": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-11-03T13:16:44+00:00"
     },
     "tiktok:tiktok:7618328711605864709": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7618971942713280773": {
@@ -305649,43 +305805,43 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7620464650548562181": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7620465010402396469": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7620522118765398325": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7620569902743406901": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-21T16:45:48+00:00"
     },
     "tiktok:tiktok:7620775575152462085": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7620881622469953797": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7620930696631781637": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7621299118434961669": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7621490019317221685": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7621586111619303685": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7621914432629377333": {
@@ -305700,19 +305856,19 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7623324390508448005": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7623935280261384501": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7623941412230727941": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7623946318901430581": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7624023985927555333": {
@@ -305720,15 +305876,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7624077284849109301": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7624196355343501573": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7624284785283746053": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7625110383231781125": {
@@ -305743,19 +305899,19 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7626248527555692853": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7626310023875660037": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7626773935677917445": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7626774649515821365": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7626788878411729157": {
@@ -305763,52 +305919,52 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7626820333459409157": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7626895406677707061": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7626899446869494021": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7626901708396595509": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628321017978767621": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628350902421522693": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628351108585425157": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628352960953207045": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628363726332102965": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628539028825098501": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628861017512184069": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628877597808527669": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628881518783793413": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628886874962037045": {
@@ -305821,26 +305977,26 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628910596339108149": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628915022276151557": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7628989441478215989": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7629053270422653237": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7629057512503839029": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7629120508902132021": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7629184028664563973": {
@@ -305889,39 +306045,39 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7629267599159560453": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7629500062003218741": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7629620636080048437": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7629646099741083957": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7629798426777307397": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7629816963196193077": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7630687386855655685": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7630761272251238709": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7630767896739154229": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7630836393478998277": {
@@ -305929,7 +306085,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7630939029082573061": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7630999744861718837": {
@@ -305955,15 +306111,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7631090573109496117": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7631289371915864373": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7631592324598417717": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7631663552831080757": {
@@ -305975,51 +306131,51 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7631793860810279173": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7631797612794431797": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7631839751344638213": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7632063217151674629": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7632080262139988229": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7632085581813827845": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7632146365742713093": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7632245868753750325": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7632329112707680565": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7633323482907248949": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7633352221492529461": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7633484603457571125": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7633597487467776309": {
@@ -306036,7 +306192,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7633641691475609909": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7633668061979543813": {
@@ -306049,11 +306205,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7633926875601553717": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7634027348048709941": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7634211896162617653": {
@@ -306061,15 +306217,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7634347340944148741": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7634362049033849093": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7634454359357016325": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7634480798029220101": {
@@ -306077,11 +306233,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7634691558399166773": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7634777874421549317": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7634960090461948165": {
@@ -306100,46 +306256,46 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7636104027887372549": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7636497116233926917": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7636620238267992325": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7636721092492708149": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7636976435994953989": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7637117951824644405": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7637301464801626421": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7637316048015280437": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7637408114380572981": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7637462393886411061": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7638451196337129781": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7638511888540600581": {
@@ -306147,7 +306303,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7638522039771777285": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7639015845482285317": {
@@ -306159,43 +306315,43 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7639375057281993013": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7639383420683618565": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7639384731773929733": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7639519490268088581": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7639521144522148149": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7639597942284830981": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7639600473397627189": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7640037518803110149": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7640245673271200053": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7640245675045144885": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7641536278669953285": {
@@ -306203,23 +306359,23 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7641552933810063669": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7641610618612828469": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7641877129096890677": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7641963889089087797": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7642122220927584565": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7642124685314607365": {
@@ -306227,70 +306383,70 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7642260378574932277": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7642504238279674165": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7642712635599636741": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7643389101202655541": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7643646693246159157": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7643671515153860917": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644052795867760901": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644074951385434421": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644309384872544565": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644548406927460613": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644716375342106933": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644719084681234741": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644795495618595077": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644868103078021381": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644869988717857029": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644905309433645317": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644910982968346885": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7644986569989032197": {
@@ -306298,11 +306454,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7645145225444215045": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7645427696181283125": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7646400003649587461": {
@@ -306314,7 +306470,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7646621925436131637": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7646627157311424773": {
@@ -306322,11 +306478,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7646655080938703157": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7646704292787800373": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7646728344431921413": {
@@ -306334,27 +306490,27 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7647023471420410165": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7647024728596039941": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7647027310487669045": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7647033914645006645": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7647251278616103221": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7647347653886150917": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7647347657793390853": {
@@ -306362,30 +306518,30 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7647355685358684421": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7647851862076803333": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7647853735868205365": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7648149142715779381": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7648165976007330053": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7648691973125228853": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7648962845480454405": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7649033317941905717": {
@@ -306404,19 +306560,19 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7649673091993454853": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7650021245065005317": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7650124303422490933": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7650128118558722309": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7651203183088650501": {
@@ -306427,11 +306583,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7651504846768245045": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7651784566504982837": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7651808104231471365": {
@@ -306439,18 +306595,18 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7651882478936197429": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7651989416722024709": {
       "seen_at": "2026-10-08T11:25:26+00:00"
     },
     "tiktok:tiktok:7651996425930557701": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7652452017592060213": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7652645191946553653": {
@@ -306462,7 +306618,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7652654041139202357": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7653018953153186101": {
@@ -306474,7 +306630,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7654142593559759157": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7654155570086643973": {
@@ -306482,11 +306638,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7654477081873172741": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7654529039269660933": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7654598944379849013": {
@@ -306497,7 +306653,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7654856985187731765": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7655279954988550453": {
@@ -306505,7 +306661,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7655410730217048373": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7655421207605889333": {
@@ -306513,23 +306669,23 @@
       "seen_at": "2026-10-22T01:25:53+00:00"
     },
     "tiktok:tiktok:7655539479436577077": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7655627039262148869": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7655631503241726213": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7655634470170741045": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7655712706892138805": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7655773523533433141": {
@@ -306537,19 +306693,19 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7656725324027873541": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7656778274891270453": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657020921307629829": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657036313713559813": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657064234822027525": {
@@ -306557,38 +306713,38 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657111428540762421": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657114927367424309": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657116602331023621": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657186358432221493": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657369607011387701": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657483716420585733": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657640284071954741": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657745869547292933": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657767734512437557": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657821105365027077": {
@@ -306598,7 +306754,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7657918973325723909": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7658100508675148085": {
@@ -306637,15 +306793,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7659666434523711797": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7659673980322515205": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7659788898486389045": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7659832460494358789": {
@@ -306659,7 +306815,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7660128640180914485": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7660152757735328005": {
@@ -306676,11 +306832,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7660392013409503541": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7660403300474652981": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7660411705382390069": {
@@ -306692,11 +306848,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7660641959426132277": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7660731586071038213": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7660767857640802565": {
@@ -306718,7 +306874,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7660803132230011189": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7660813794880604469": {
@@ -306726,11 +306882,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7661863793230498053": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7661871740453996805": {
-      "missing": "2026-12-01T06:04:17+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7661873663853349125": {
@@ -306740,34 +306896,34 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7661885895570688309": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7661940129289947397": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7661957712107964725": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7662167185435265333": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7662342270797695285": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7662343067223263541": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7662571592589199669": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7662594807715072261": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7662623341929630005": {
@@ -306782,7 +306938,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7662641265016113413": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7662653087863081221": {
@@ -306832,11 +306988,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7663000152511072517": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7663005455342111029": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7663028952600807733": {
@@ -306858,7 +307014,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7663253632234490117": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7663323544226761013": {
@@ -306868,14 +307024,14 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7663338256826714421": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7663362103877880069": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7663379225101076789": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7663381236060490037": {
@@ -306921,11 +307077,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7663478489194612997": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7663498123692689669": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664533229944178949": {
@@ -306935,7 +307091,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664538232974559493": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664563833226463541": {
@@ -306950,19 +307106,19 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664575710762125621": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664822624663193861": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664833114619545861": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664836218223741189": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664843924874004741": {
@@ -306972,7 +307128,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664881640251066677": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664884785422256389": {
@@ -306985,7 +307141,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664891090655512885": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7664894332742256901": {
@@ -307013,15 +307169,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7665080709191108917": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7665081919226284293": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7665181666126432565": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7665187257054398773": {
@@ -307090,7 +307246,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7665948969986361653": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7665973724622342453": {
@@ -307209,7 +307365,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667128732986280245": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667181366027749685": {
@@ -307219,7 +307375,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667232401201989941": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667236095164582197": {
@@ -307273,15 +307429,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667498993031170309": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667500608094832901": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667522667452320053": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667533658326747397": {
@@ -307308,7 +307464,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667557988207479045": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667558137884690741": {
@@ -307340,7 +307496,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667582748424833333": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7667589270047082805": {
@@ -307698,7 +307854,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7668183040829360437": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7668195809167182133": {
@@ -307721,7 +307877,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7668206390762162485": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7668206857737455877": {
@@ -307735,11 +307891,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7668311156826245429": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7668317460819167541": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7668321647956805893": {
@@ -307888,7 +308044,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7668593851939277109": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7668596412589934901": {
@@ -307927,7 +308083,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7668624669915384069": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7668626458416646405": {
@@ -308120,7 +308276,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7669294579375769909": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7669548631846455605": {
@@ -308174,7 +308330,7 @@
       "seen_at": "2026-11-18T08:07:17+00:00"
     },
     "tiktok:tiktok:7669656305992943877": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7669682935444900149": {
@@ -308301,7 +308457,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7669795291848050949": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7669824148794575109": {
@@ -308312,7 +308468,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7669826548379388213": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7669832848796141877": {
@@ -308407,25 +308563,25 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7669999474383358261": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7669999950226524421": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670010726514493749": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670035937425983797": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670043115004332341": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670045922857322805": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670046370150992133": {
@@ -308563,7 +308719,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670405638658918661": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670407868588345653": {
@@ -308583,14 +308739,14 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670518887450265861": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670529537944766773": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670553573676468533": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670558992960358661": {
@@ -308653,7 +308809,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670836216422910213": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670839727059339525": {
@@ -308666,7 +308822,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670846067237652741": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670874691332212997": {
@@ -308701,14 +308857,14 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7670946151105710389": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7671038093061572869": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7671154943353719045": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7671166321409050933": {
@@ -308738,7 +308894,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7671468391195773189": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7672243737704155445": {
@@ -308750,7 +308906,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7672272639048599813": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7672290717943433477": {
@@ -308762,7 +308918,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7672345290048817413": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7672395757573474565": {
@@ -308843,7 +308999,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7672904449035159861": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7672911151560296709": {
@@ -308874,11 +309030,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673073983383292165": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673120794853034245": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673137466134186245": {
@@ -308965,7 +309121,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673371620914710789": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673409179353139461": {
@@ -308976,7 +309132,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673465958943639813": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673467154910726453": {
@@ -309077,19 +309233,19 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673702129039477045": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673727940244392245": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673733654243117317": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673776361705654533": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7673798891330586933": {
@@ -309154,7 +309310,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7674119689543190837": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7674161938776656133": {
@@ -309165,15 +309321,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7674828362620094773": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7674880292247406901": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7674905601683704117": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7674936244493584645": {
@@ -309190,18 +309346,18 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7674985215840667957": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675010456463608069": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675011734806415669": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675012823701063941": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675014724917971205": {
@@ -309212,7 +309368,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675080308216154373": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675084972638046517": {
@@ -309231,7 +309387,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675208273054370101": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675224627606784309": {
@@ -309320,7 +309476,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675676648228882693": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675688298135767349": {
@@ -309330,7 +309486,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675723739723958533": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675725919617354037": {
@@ -309361,7 +309517,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675890206373218565": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7675910989136955701": {
@@ -309372,7 +309528,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7676000389753506101": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7676020671709088005": {
@@ -309403,15 +309559,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7676096800755042565": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7676130222364018949": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7676177514695919877": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7676250516494436661": {
@@ -309435,19 +309591,19 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7676326557673621813": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7676373670592530741": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7676383677698115893": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7676390236834138421": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7676409186784528645": {
@@ -309516,7 +309672,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677483498854205701": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677484880267610421": {
@@ -309534,11 +309690,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677521650593761541": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677522750321838341": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677530425484839221": {
@@ -309558,7 +309714,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677670535335627013": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677700479699355957": {
@@ -309583,11 +309739,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677828221800401157": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677828709466605877": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677848679684655413": {
@@ -309597,15 +309753,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677950258269653301": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677950276409673989": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7677953146677479733": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678027453169518853": {
@@ -309631,7 +309787,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678251359188027653": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678268304970664197": {
@@ -309642,11 +309798,11 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678323173137959173": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678549763079620869": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678572257770866949": {
@@ -309684,15 +309840,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678736836710500613": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678743060440598789": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678753749129529653": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678756173294864693": {
@@ -309700,26 +309856,26 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678758076472002869": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678758076473067829": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678759156266993925": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678772368059681029": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678816516549462325": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678894305516243253": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7678981675926243589": {
@@ -309733,23 +309889,23 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7679003648702171445": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7679004182221261109": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7679004254288939269": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7679005946444269829": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7679074416047835445": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7679156878833682693": {
@@ -309759,15 +309915,15 @@
       "seen_at": "2026-10-14T22:37:05+00:00"
     },
     "tiktok:tiktok:7679508153321261317": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7679527544579754293": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7679532639342414133": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7679829354705504517": {
@@ -309798,7 +309954,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7680075117159205125": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7680103826665343285": {
@@ -309819,15 +309975,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7680479017695430917": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7680483393780058421": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7680490283604216069": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7680502608248015157": {
@@ -309850,7 +310006,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7680838220801100037": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7680850518631172357": {
@@ -309913,7 +310069,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7681286373090658565": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7681315742148118789": {
@@ -309923,34 +310079,34 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7681516764756592949": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7681520925069838645": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7681569278282451253": {
       "seen_at": "2026-10-29T06:16:29+00:00"
     },
     "tiktok:tiktok:7681578753432029493": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T08:16:19+00:00"
     },
     "tiktok:tiktok:7681581089547274549": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7681587659333093685": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7681593713932306741": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7681633701767612677": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7681635922414373125": {
@@ -309992,7 +310148,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7682830876443035957": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7683008681418164485": {
@@ -310016,15 +310172,15 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7683168900708141317": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7683438222286162181": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7683441556897138997": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7683449694556309765": {
@@ -310040,7 +310196,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7683558555036109109": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7683559274358622469": {
@@ -310048,7 +310204,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7683566530078165253": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7683651421602433333": {
@@ -310093,7 +310249,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7684300911233583413": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7684403786263873797": {
@@ -310160,7 +310316,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7685689682915264821": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7685692226129250565": {
@@ -310170,22 +310326,22 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7685740979034507573": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7685769994391832837": {
       "seen_at": "2026-10-14T18:57:47+00:00"
     },
     "tiktok:tiktok:7685999933828942085": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7686071407391213877": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7686077355016227077": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7686130901525072181": {
@@ -310211,7 +310367,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7686388401063643445": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7686399218248173877": {
@@ -310227,6 +310383,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7686600875049928965": {
+      "missing": "2026-12-01T12:05:05+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7686663403063986437": {
@@ -310243,14 +310400,14 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7686729248849168645": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7686748922085558533": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7686804640568314117": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7686809483234298165": {
@@ -310285,7 +310442,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7688199764412188981": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7688251591569099061": {
@@ -310336,7 +310493,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7689010193607051525": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7689043128191469877": {
@@ -310359,7 +310516,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7690054132413761845": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7690421731300886789": {
@@ -310370,7 +310527,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7690790425913182517": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7690792271319943429": {
@@ -310383,14 +310540,14 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7690987957344651573": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7691089758729046277": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7691120962345011461": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7691156138366961925": {
@@ -310406,7 +310563,7 @@
       "seen_at": "2026-10-27T23:55:45+00:00"
     },
     "tiktok:tiktok:7691170805791328517": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7691173462141503749": {
@@ -310438,7 +310595,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7691182028179720453": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7691196520613267717": {
@@ -310472,7 +310629,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7691567961421728053": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7691594934701426997": {
@@ -310506,7 +310663,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7692249965936036101": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7692438535731136773": {
@@ -310528,7 +310685,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7693547506995956021": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7693569931690182965": {
@@ -310541,7 +310698,7 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7694026810673826053": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "tiktok:tiktok:7694040502082521397": {
@@ -310570,15 +310727,15 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7694266463914871045": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T13:29:51+00:00"
     },
     "tiktok:tiktok:7694281881915672837": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T13:16:01+00:00"
     },
     "tiktok:tiktok:7694297267138447669": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7694346612567214389": {
@@ -310629,15 +310786,15 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7694546642246879541": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7694549810766907701": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7694550491996653877": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7694581227973790005": {
@@ -310645,7 +310802,7 @@
       "seen_at": "2026-10-22T23:36:09+00:00"
     },
     "tiktok:tiktok:7694583116412832053": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-14T00:37:37+00:00"
     },
     "tiktok:tiktok:7694622521664014597": {
@@ -310713,7 +310870,7 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7696003097811028277": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "tiktok:tiktok:7696039484664219909": {
@@ -310725,7 +310882,7 @@
       "seen_at": "2026-10-14T00:37:37+00:00"
     },
     "tiktok:tiktok:7696048335073577221": {
-      "missing": "2026-12-01T05:54:30+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-16T04:46:07+00:00"
     },
     "tiktok:tiktok:7696128470346483973": {
@@ -388726,9 +388883,6 @@
     "workday:nvidia:JR2017288": {
       "seen_at": "2026-10-30T23:56:28+00:00"
     },
-    "workday:nvidia:JR2017340": {
-      "seen_at": "2026-10-02T12:04:30+00:00"
-    },
     "workday:nvidia:JR2017344": {
       "seen_at": "2026-10-25T11:15:50+00:00"
     },
@@ -401274,9 +401428,6 @@
     "workday:salesforce:JR362399": {
       "seen_at": "2026-11-04T04:06:48+00:00"
     },
-    "workday:salesforce:JR362415": {
-      "seen_at": "2026-10-02T12:04:30+00:00"
-    },
     "workday:salesforce:JR362420": {
       "seen_at": "2026-10-30T10:25:40+00:00"
     },
@@ -409181,9 +409332,6 @@
     },
     "workday:td:R_1513765": {
       "seen_at": "2026-11-28T13:44:08+00:00"
-    },
-    "workday:td:R_1513779": {
-      "seen_at": "2026-10-02T12:04:30+00:00"
     },
     "workday:td:R_1513780": {
       "seen_at": "2026-10-02T13:04:51+00:00"
@@ -421390,7 +421538,7 @@
     }
   },
   "polling": {
-    "workday/adobe": "2026-12-01T10:40:31+00:00",
+    "workday/adobe": "2026-12-01T12:00:36+00:00",
     "workday/autodesk": "2026-12-01T11:00:39+00:00",
     "workday/becton-dickinson": "2026-12-01T11:30:36+00:00",
     "workday/boeing": "2026-12-01T11:20:29+00:00",
@@ -421405,7 +421553,7 @@
     "workday/intel": "2026-12-01T10:50:25+00:00",
     "workday/micron": "2026-12-01T10:50:25+00:00",
     "workday/northrop-grumman": "2026-12-01T11:20:29+00:00",
-    "workday/nvidia": "2026-12-01T10:40:31+00:00",
+    "workday/nvidia": "2026-12-01T12:00:36+00:00",
     "workday/paypal": "2026-12-01T11:10:27+00:00",
     "workday/rbc": "2026-12-01T11:50:30+00:00",
     "workday/salesforce": "2026-12-01T11:30:36+00:00",
