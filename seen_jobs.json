@@ -50315,7 +50315,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 18,
+      "consecutive_failures": 19,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -50395,7 +50395,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-01T02:34:21+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -50677,7 +50680,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -50919,7 +50922,7 @@
       "zero_since": null
     },
     "workday/hpe": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 429 from hpe.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -50928,7 +50931,7 @@
       "zero_since": null
     },
     "workday/intel": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 429 from intel.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -52499,6 +52502,14 @@
           "matched": 0,
           "name": "Rivian"
         },
+        "jibe/careers.viasat.com": {
+          "boards": {
+            "{\"company\": \"viasat\", \"host\": \"careers.viasat.com\", \"type\": \"jibe\"}": 1
+          },
+          "jobs": 1,
+          "matched": 1,
+          "name": "ViaSat"
+        },
         "jibe/jobs.keysight.com": {
           "boards": {
             "{\"company\": \"keysight-technologies\", \"host\": \"jobs.keysight.com\", \"type\": \"jibe\"}": 10
@@ -53679,9 +53690,9 @@
         "workday/homedepot": {
           "boards": {
             "{\"company\": \"the-home-depot\", \"host\": \"wd5\", \"site\": \"CareerDepotCanada\", \"tenant\": \"homedepot\", \"type\": \"workday\"}": 1,
-            "{\"company\": \"the-home-depot\", \"host\": \"wd5\", \"site\": \"careerdepot\", \"tenant\": \"homedepot\", \"type\": \"workday\"}": 2
+            "{\"company\": \"the-home-depot\", \"host\": \"wd5\", \"site\": \"careerdepot\", \"tenant\": \"homedepot\", \"type\": \"workday\"}": 4
           },
-          "jobs": 3,
+          "jobs": 5,
           "matched": 1,
           "name": "The Home Depot"
         },
@@ -54950,7 +54961,7 @@
             "Change Grow Live",
             "Element Materials Technology"
           ],
-          "jobs": 33,
+          "jobs": 36,
           "matched": 15
         },
         "iren.careers.hibob.com": {
@@ -55275,7 +55286,6 @@
         0
       ],
       "ashby/openai": [
-        6,
         4,
         37,
         17,
@@ -55324,7 +55334,8 @@
         9,
         20,
         58,
-        16
+        16,
+        41
       ],
       "ashby/plaid": [
         8,
@@ -58015,11 +58026,6 @@
       ],
       "oracle/oracle": [
         1,
-        0,
-        1,
-        1,
-        1,
-        1,
         1,
         1,
         0,
@@ -58049,6 +58055,11 @@
         1,
         0,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -58066,8 +58077,6 @@
         0
       ],
       "oracle/ralliant": [
-        2,
-        2,
         3,
         3,
         3,
@@ -58111,6 +58120,8 @@
         5,
         10,
         7,
+        10,
+        10,
         10,
         10,
         10,
@@ -58374,7 +58385,6 @@
       "smartrecruiters/NBCUniversal3": [
         5,
         5,
-        5,
         1,
         5,
         5,
@@ -58421,6 +58431,7 @@
         4,
         0,
         0,
+        11,
         11
       ],
       "smartrecruiters/RenesasElectronics": [
@@ -86554,6 +86565,9 @@
     "amazon:amazon:10617407": {
       "seen_at": "2026-12-01T02:28:49+00:00"
     },
+    "amazon:amazon:10617408": {
+      "seen_at": "2026-12-01T02:34:22+00:00"
+    },
     "ashby:brainco:01260568-d527-4fa7-a1e8-ce842f8d720d": {
       "seen_at": "2026-10-26T04:06:13+00:00"
     },
@@ -94449,7 +94463,7 @@
       "seen_at": "2026-11-01T00:06:48+00:00"
     },
     "ashby:openai:c857b732-3556-4b65-8ae9-f64b92091729": {
-      "missing": "2026-11-30T20:34:19+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-10-19T22:06:56+00:00"
     },
     "ashby:openai:c8750f8c-0e56-49c0-b34a-251c1797d816": {
@@ -120707,6 +120721,7 @@
       "seen_at": "2026-11-10T05:25:58+00:00"
     },
     "eightfold:netflix:790319431097": {
+      "missing": "2026-12-01T02:34:21+00:00",
       "seen_at": "2026-11-10T07:36:18+00:00"
     },
     "eightfold:netflix:790319431251": {
@@ -130447,6 +130462,9 @@
       "closed": "2026-11-21",
       "seen_at": "2026-10-14T14:36:54+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:3b272b1f-b74a-4f84-a04c-1beb318cb081": {
+      "seen_at": "2026-12-01T02:34:22+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:3b40bb90-ae9c-4d47-ac95-d8dd6c416a99": {
       "closed": "2026-11-25",
       "seen_at": "2026-11-20T07:44:14+00:00"
@@ -132326,6 +132344,7 @@
       "seen_at": "2026-11-21T01:12:58+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:52e4a192-992e-4fcd-b89f-be956098e06b": {
+      "missing": "2026-12-01T02:34:21+00:00",
       "seen_at": "2026-10-21T11:06:35+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:52fd78c7-1550-4616-9097-1c380e47fb86": {
@@ -133996,6 +134015,9 @@
       "closed": "2026-11-24",
       "seen_at": "2026-11-23T23:43:18+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:68944e03-2d64-4a2a-ab34-984a4ce0d535": {
+      "seen_at": "2026-12-01T02:34:22+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:68a8db52-bc77-4d26-a755-f80315884f5f": {
       "closed": "2026-10-27",
       "seen_at": "2026-10-23T16:36:42+00:00"
@@ -134822,6 +134844,7 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:731706ec-a376-4475-9c04-ca9812810191": {
+      "missing": "2026-12-01T02:34:21+00:00",
       "seen_at": "2026-11-13T02:36:12+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:73292424-f766-4523-9adf-574b6dcc5a53": {
@@ -135001,6 +135024,7 @@
       "seen_at": "2026-10-19T23:06:25+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:74e33dd0-8efa-4031-85f9-1c1245d2b16a": {
+      "missing": "2026-12-01T02:34:21+00:00",
       "seen_at": "2026-11-21T00:14:35+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:74e63cee-7e63-4b47-9dcd-f6b3b72a68f7": {
@@ -135446,6 +135470,7 @@
       "seen_at": "2026-10-16T22:36:22+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:7a4c4359-4bc9-45ad-bf3d-a530294be35a": {
+      "missing": "2026-12-01T02:34:21+00:00",
       "seen_at": "2026-10-20T22:36:56+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:7a61173c-4b74-46ad-bf86-831048ae1170": {
@@ -135474,6 +135499,7 @@
       "seen_at": "2026-10-20T22:46:40+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:7aaac49e-1f3e-4bf1-bc5d-ab96593a7294": {
+      "missing": "2026-12-01T02:34:21+00:00",
       "seen_at": "2026-11-05T08:35:58+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:7aabe808-d12f-4399-b2f0-e348094fa171": {
@@ -136238,6 +136264,7 @@
       "seen_at": "2026-10-04T14:43:43+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:83ab4fcc-d246-4d39-999f-5bb6fbee8953": {
+      "missing": "2026-12-01T02:34:21+00:00",
       "seen_at": "2026-10-03T11:53:12+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:83c45a1c-bdf1-407e-a011-c344dc8b521c": {
@@ -136693,6 +136720,9 @@
     "github:SimplifyJobs/New-Grad-Positions:89717400-09b8-4fd3-b0c5-1bbb1df0f58b": {
       "closed": "2026-11-02",
       "seen_at": "2026-10-21T23:06:10+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:89764a12-d80e-4998-8eee-f43f08cf328b": {
+      "seen_at": "2026-12-01T02:34:22+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:8982c276-3471-4e45-b3d4-15d35b2c5de3": {
       "closed": "2026-10-26",
@@ -139707,6 +139737,9 @@
     "github:SimplifyJobs/New-Grad-Positions:af52521c-5483-4db1-958c-7dd4c6f19cd8": {
       "seen_at": "2026-10-05T04:33:07+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:af5e4287-c8ea-4afa-8bfb-ae0b8790b7ba": {
+      "seen_at": "2026-12-01T02:34:22+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:af62fb52-ee0e-4b3a-a867-510c76bde7bb": {
       "closed": "2026-11-18",
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -139934,7 +139967,6 @@
       "seen_at": "2026-11-30T23:43:59+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:b2559e32-0254-4afa-92a4-b739e3addfed": {
-      "missing": "2026-12-01T00:04:42+00:00",
       "seen_at": "2026-11-28T02:13:32+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:b2569f1e-a7db-491a-ad85-a3177c3b5213": {
@@ -140744,6 +140776,9 @@
     "github:SimplifyJobs/New-Grad-Positions:bcfcd071-d9ab-4eb3-90a9-68c0a0bcc4d8": {
       "closed": "2026-10-26",
       "seen_at": "2026-10-21T22:45:55+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:bcff5c92-90b4-4172-aef3-b62b98d2417a": {
+      "seen_at": "2026-12-01T02:34:22+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:bd0562cf-2a25-4636-9a47-6b4087a3ff1a": {
       "closed": "2026-10-23",
@@ -144584,6 +144619,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:ef913f60-7fb2-4a28-90b3-2aeb1155097e": {
       "seen_at": "2026-10-14T07:16:09+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:ef97a765-1fbc-480b-ba36-77cd4ce26007": {
+      "seen_at": "2026-12-01T02:34:22+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:efa1db1a-d7a2-4ae6-a61f-8f2d63fd7607": {
       "closed": "2026-11-11",
@@ -269186,23 +269224,23 @@
       "seen_at": "2026-11-30T08:23:54+00:00"
     },
     "oracle:oracle:351793": {
-      "missing": "2026-11-30T20:34:19+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-11-30T02:23:49+00:00"
     },
     "oracle:oracle:351794": {
-      "missing": "2026-11-30T20:34:19+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-11-30T08:23:54+00:00"
     },
     "oracle:oracle:351795": {
-      "missing": "2026-11-30T20:34:19+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-11-30T02:23:49+00:00"
     },
     "oracle:oracle:351796": {
-      "missing": "2026-11-30T20:34:19+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-11-30T05:33:59+00:00"
     },
     "oracle:oracle:351797": {
-      "missing": "2026-11-30T20:34:19+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-11-30T05:33:59+00:00"
     },
     "oracle:oracle:351799": {
@@ -269660,7 +269698,7 @@
       "seen_at": "2026-11-20T03:23:43+00:00"
     },
     "oracle:ralliant:10811": {
-      "missing": "2026-11-30T20:34:19+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-11-20T03:23:43+00:00"
     },
     "oracle:ralliant:10818": {
@@ -270088,7 +270126,7 @@
       "seen_at": "2026-12-01T01:04:48+00:00"
     },
     "oracle:ralliant:11273": {
-      "missing": "2026-11-30T20:34:19+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-11-20T03:23:43+00:00"
     },
     "oracle:ralliant:11274": {
@@ -286588,7 +286626,7 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000159712060": {
-      "missing": "2026-11-30T20:34:19+00:00",
+      "closed": "2026-11-30",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000159718086": {
@@ -419366,8 +419404,8 @@
     "workday/ebay": "2026-12-01T01:30:36+00:00",
     "workday/expedia-group": "2026-11-20T08:30:32+00:00",
     "workday/hp": "2026-12-01T02:25:26+00:00",
-    "workday/hpe": "2026-12-01T01:10:29+00:00",
-    "workday/intel": "2026-12-01T01:10:29+00:00",
+    "workday/hpe": "2026-12-01T02:30:28+00:00",
+    "workday/intel": "2026-12-01T02:30:28+00:00",
     "workday/micron": "2026-12-01T01:20:29+00:00",
     "workday/northrop-grumman": "2026-12-01T01:40:35+00:00",
     "workday/nvidia": "2026-12-01T02:25:26+00:00",
