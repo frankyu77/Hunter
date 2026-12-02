@@ -51129,7 +51129,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 266,
+      "consecutive_failures": 267,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -51209,10 +51209,7 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-02T19:23:44+00:00",
-      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51224,7 +51221,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-02T19:34:57+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51494,7 +51494,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 257,
+      "consecutive_failures": 258,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -51793,16 +51793,13 @@
       "zero_since": null
     },
     "workday/salesforce": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-02T18:04:52+00:00",
-      "last_error": "HTTP 429 from salesforce.wd12.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/siemens-healthineers": {
-      "consecutive_failures": 5,
+      "consecutive_failures": 6,
       "failing_since": "2026-12-02T11:44:00+00:00",
       "last_error": "HTTP 429 from onehealthineers.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -52958,8 +52955,6 @@
         1
       ],
       "ashby/openai": [
-        14,
-        40,
         40,
         28,
         3,
@@ -53007,7 +53002,9 @@
         0,
         26,
         36,
-        25
+        25,
+        0,
+        58
       ],
       "ashby/plaid": [
         12,
@@ -54264,7 +54261,9 @@
         20,
         20,
         32,
-        32
+        32,
+        28,
+        28
       ],
       "greenhouse/duolingo": [
         2,
@@ -84203,6 +84202,15 @@
     "amazon:amazon:10619368": {
       "seen_at": "2026-12-02T19:05:07+00:00"
     },
+    "amazon:amazon:10619372": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
+    "amazon:amazon:10619374": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
+    "amazon:amazon:10619377": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
     "amazon:amazon:10619378": {
       "seen_at": "2026-12-02T19:14:49+00:00"
     },
@@ -92665,7 +92673,7 @@
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "ashby:openai:e96c039a-0ecb-4aad-8e45-caa11524644c": {
-      "missing": "2026-12-02T13:34:35+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-12-02T00:33:51+00:00"
     },
     "ashby:openai:e99105f1-0a15-4f25-9538-60312568f835": {
@@ -92869,7 +92877,7 @@
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "ashby:openai:f76d120b-7d1b-4e80-aaf8-5d2c6b38a7ca": {
-      "missing": "2026-12-02T13:34:35+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-10-05T04:43:11+00:00"
     },
     "ashby:openai:f772d873-6bfb-4ed1-bfae-af9fafc3e561": {
@@ -116275,6 +116283,9 @@
     "eightfold:microsoft:1970393557109352": {
       "seen_at": "2026-12-02T17:44:18+00:00"
     },
+    "eightfold:microsoft:1970393557109371": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
     "eightfold:microsoft:1970393557109460": {
       "seen_at": "2026-12-01T00:13:59+00:00"
     },
@@ -119142,6 +119153,7 @@
       "seen_at": "2026-11-03T22:36:13+00:00"
     },
     "eightfold:qualcomm:446716320059": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-01T18:34:24+00:00"
     },
     "eightfold:qualcomm:446716514751": {
@@ -120342,7 +120354,6 @@
       "seen_at": "2026-11-16T05:26:19+00:00"
     },
     "eightfold:qualcomm:446720857909": {
-      "missing": "2026-12-02T19:23:44+00:00",
       "seen_at": "2026-12-02T17:05:35+00:00"
     },
     "eightfold:qualcomm:446720858537": {
@@ -122933,6 +122944,7 @@
       "seen_at": "2026-11-10T18:06:54+00:00"
     },
     "eightfold:qualcomm:446722013918": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-11-30T09:33:41+00:00"
     },
     "eightfold:qualcomm:446722014934": {
@@ -123326,6 +123338,7 @@
       "seen_at": "2026-11-17T22:07:05+00:00"
     },
     "eightfold:qualcomm:446722177362": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-01T16:24:49+00:00"
     },
     "eightfold:qualcomm:446722177363": {
@@ -123648,6 +123661,7 @@
       "seen_at": "2026-11-24T03:04:57+00:00"
     },
     "eightfold:qualcomm:446722316780": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-01T23:35:03+00:00"
     },
     "eightfold:qualcomm:446722317858": {
@@ -123693,9 +123707,11 @@
       "seen_at": "2026-12-01T15:14:01+00:00"
     },
     "eightfold:qualcomm:446722326502": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-01T15:14:01+00:00"
     },
     "eightfold:qualcomm:446722326503": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-01T15:14:01+00:00"
     },
     "eightfold:qualcomm:446722326861": {
@@ -123717,6 +123733,7 @@
       "seen_at": "2026-12-02T01:23:14+00:00"
     },
     "eightfold:qualcomm:446722333243": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-02T01:23:14+00:00"
     },
     "eightfold:qualcomm:446722333580": {
@@ -123750,6 +123767,7 @@
       "seen_at": "2026-11-27T05:53:21+00:00"
     },
     "eightfold:qualcomm:446722338343": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-01T02:24:00+00:00"
     },
     "eightfold:qualcomm:446722344560": {
@@ -123789,7 +123807,6 @@
       "seen_at": "2026-11-30T16:24:02+00:00"
     },
     "eightfold:qualcomm:446722358741": {
-      "missing": "2026-12-02T19:23:44+00:00",
       "seen_at": "2026-12-02T18:35:17+00:00"
     },
     "eightfold:qualcomm:446722358873": {
@@ -123897,12 +123914,14 @@
       "seen_at": "2026-12-01T04:04:03+00:00"
     },
     "eightfold:qualcomm:446722437125": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-01T05:24:00+00:00"
     },
     "eightfold:qualcomm:446722439319": {
       "seen_at": "2026-12-01T08:35:02+00:00"
     },
     "eightfold:qualcomm:446722440994": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-01T10:13:26+00:00"
     },
     "eightfold:qualcomm:446722444291": {
@@ -123924,13 +123943,14 @@
       "seen_at": "2026-12-02T01:23:14+00:00"
     },
     "eightfold:qualcomm:446722452589": {
-      "missing": "2026-12-02T19:23:44+00:00",
       "seen_at": "2026-12-02T18:55:32+00:00"
     },
     "eightfold:qualcomm:446722453405": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-01T22:34:21+00:00"
     },
     "eightfold:qualcomm:446722454088": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-02T01:43:49+00:00"
     },
     "eightfold:qualcomm:446722454800": {
@@ -123952,7 +123972,6 @@
       "seen_at": "2026-12-02T06:54:46+00:00"
     },
     "eightfold:qualcomm:446722458321": {
-      "missing": "2026-12-02T19:23:44+00:00",
       "seen_at": "2026-12-02T10:54:11+00:00"
     },
     "eightfold:qualcomm:446722464423": {
@@ -209612,11 +209631,11 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "greenhouse:dropbox:8177609": {
-      "missing": "2026-12-02T13:34:35+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-03T17:17:18+00:00"
     },
     "greenhouse:dropbox:8177610": {
-      "missing": "2026-12-02T13:34:35+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-03T17:17:18+00:00"
     },
     "greenhouse:dropbox:8208317": {
@@ -210095,6 +210114,9 @@
     },
     "greenhouse:duolingo:8962924002": {
       "seen_at": "2026-11-25T20:04:45+00:00"
+    },
+    "greenhouse:duolingo:8962987002": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
     },
     "greenhouse:duolingo:8967441002": {
       "seen_at": "2026-12-01T19:55:02+00:00"
@@ -226493,6 +226515,9 @@
     "greenhouse:robinhood:8404511": {
       "seen_at": "2026-11-24T19:37:22+00:00"
     },
+    "greenhouse:robinhood:8406591": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
     "greenhouse:robinhood:8406644": {
       "seen_at": "2026-12-01T08:03:56+00:00"
     },
@@ -227588,6 +227613,9 @@
     },
     "greenhouse:roblox:8412794": {
       "seen_at": "2026-11-30T19:23:57+00:00"
+    },
+    "greenhouse:roblox:8412822": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
     },
     "greenhouse:roblox:8414771": {
       "seen_at": "2026-12-01T22:54:28+00:00"
@@ -244084,7 +244112,6 @@
       "seen_at": "2026-10-21T16:36:00+00:00"
     },
     "jibe:careers.docusign.com:30324": {
-      "missing": "2026-12-02T18:04:52+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "jibe:careers.docusign.com:30325": {
@@ -245247,6 +245274,7 @@
       "seen_at": "2026-12-02T15:53:43+00:00"
     },
     "jibe:careers.docusign.com:33003": {
+      "missing": "2026-12-02T19:34:57+00:00",
       "seen_at": "2026-12-02T17:23:26+00:00"
     },
     "jibe:careers.docusign.com:33036": {
@@ -267330,6 +267358,9 @@
       "closed": "2026-11-16",
       "seen_at": "2026-11-14T14:23:02+00:00"
     },
+    "oracle:oracle:350172": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
     "oracle:oracle:350177": {
       "seen_at": "2026-11-10T14:26:37+00:00"
     },
@@ -289355,6 +289386,9 @@
     "smartrecruiters:NBCUniversal3:744000164872729": {
       "seen_at": "2026-12-02T19:23:45+00:00"
     },
+    "smartrecruiters:NBCUniversal3:744000164873409": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
     "smartrecruiters:RenesasElectronics:744000118870517": {
       "closed": "2026-11-20",
       "seen_at": "2026-10-06T03:43:20+00:00"
@@ -299558,8 +299592,14 @@
     "smartrecruiters:SAPITBusinessSysteme:744000164870739": {
       "seen_at": "2026-12-02T19:14:49+00:00"
     },
+    "smartrecruiters:SAPITBusinessSysteme:744000164871349": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
     "smartrecruiters:SAPITBusinessSysteme:744000164872389": {
       "seen_at": "2026-12-02T19:23:45+00:00"
+    },
+    "smartrecruiters:SAPITBusinessSysteme:744000164872669": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
     },
     "smartrecruiters:ServiceNow:744000107369741": {
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -401569,6 +401609,9 @@
     "workday:salesforce:JR340414": {
       "seen_at": "2026-11-17T08:46:23+00:00"
     },
+    "workday:salesforce:JR340479": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
     "workday:salesforce:JR340650": {
       "seen_at": "2026-10-06T16:53:54+00:00"
     },
@@ -403057,6 +403100,9 @@
     "workday:salesforce:JR361908": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
+    "workday:salesforce:JR361969": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
     "workday:salesforce:JR362005": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
@@ -403229,6 +403275,9 @@
     },
     "workday:salesforce:JR362487": {
       "seen_at": "2026-10-20T02:15:53+00:00"
+    },
+    "workday:salesforce:JR362489": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
     },
     "workday:salesforce:JR362507": {
       "seen_at": "2026-10-06T09:33:48+00:00"
@@ -406032,6 +406081,9 @@
     "workday:salesforce:JR366816": {
       "seen_at": "2026-11-03T23:06:30+00:00"
     },
+    "workday:salesforce:JR366826": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
     "workday:salesforce:JR366828": {
       "seen_at": "2026-11-13T20:29:16+00:00"
     },
@@ -407071,6 +407123,9 @@
     "workday:salesforce:JR368586": {
       "seen_at": "2026-11-21T03:04:40+00:00"
     },
+    "workday:salesforce:JR368587": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
     "workday:salesforce:JR368588": {
       "seen_at": "2026-11-17T07:36:37+00:00"
     },
@@ -407752,11 +407807,17 @@
     "workday:salesforce:JR369946": {
       "seen_at": "2026-12-01T14:34:28+00:00"
     },
+    "workday:salesforce:JR369992": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
+    },
     "workday:salesforce:JR369993": {
       "seen_at": "2026-12-01T19:24:11+00:00"
     },
     "workday:salesforce:JR370061": {
       "seen_at": "2026-12-02T06:26:31+00:00"
+    },
+    "workday:salesforce:JR370070": {
+      "seen_at": "2026-12-02T19:34:57+00:00"
     },
     "workday:salesforce:JR370073": {
       "seen_at": "2026-12-02T16:44:49+00:00"
@@ -423130,8 +423191,8 @@
     "workday/nvidia": "2026-12-02T18:50:28+00:00",
     "workday/paypal": "2026-12-02T18:40:31+00:00",
     "workday/rbc": "2026-12-02T18:20:29+00:00",
-    "workday/salesforce": "2026-12-02T18:00:44+00:00",
-    "workday/siemens-healthineers": "2026-12-02T17:50:28+00:00",
+    "workday/salesforce": "2026-12-02T19:30:32+00:00",
+    "workday/siemens-healthineers": "2026-12-02T19:30:32+00:00",
     "workday/snap": "2026-12-02T18:40:31+00:00",
     "workday/td": "2026-12-02T18:10:28+00:00",
     "workday/workday": "2026-12-02T17:10:30+00:00",
