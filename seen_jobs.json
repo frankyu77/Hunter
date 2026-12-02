@@ -51041,7 +51041,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 216,
+      "consecutive_failures": 217,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -51121,10 +51121,7 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-02T11:13:48+00:00",
-      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51136,7 +51133,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-02T11:23:46+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51406,7 +51406,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 207,
+      "consecutive_failures": 208,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -51564,7 +51564,10 @@
       "zero_since": null
     },
     "workday/autodesk": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-02T11:23:46+00:00",
+      "last_error": "HTTP 429 from autodesk.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51684,7 +51687,10 @@
       "zero_since": null
     },
     "workday/paypal": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-02T11:23:46+00:00",
+      "last_error": "HTTP 429 from paypal.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52198,9 +52204,17 @@
       }
     },
     "auto_sources_checked": "2026-12-02T04:04:16+00:00",
-    "dashboard_built_at": "2026-12-02T10:23:43+00:00",
+    "dashboard_built_at": "2026-12-02T11:23:47+00:00",
     "discovery": {
       "candidates": {
+        "ashby/blp-digital": {
+          "boards": {
+            "{\"company\": \"blp-digital\", \"type\": \"ashby\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "Blp"
+        },
         "ashby/rivet": {
           "boards": {
             "{\"company\": \"rivet\", \"type\": \"ashby\"}": 1
@@ -165417,6 +165431,9 @@
     "github:SimplifyJobs/Summer2026-Internships:bf6dce82-938f-4cf9-a139-4fa75655059d": {
       "seen_at": "2026-12-01T16:15:12+00:00"
     },
+    "github:SimplifyJobs/Summer2026-Internships:bf7072d3-5d46-48e6-951a-18e940c68ebc": {
+      "seen_at": "2026-12-02T11:23:47+00:00"
+    },
     "github:SimplifyJobs/Summer2026-Internships:bf7be755-266e-4016-ad50-096a56afdd42": {
       "seen_at": "2026-11-23T23:43:25+00:00"
     },
@@ -228285,6 +228302,7 @@
       "seen_at": "2026-11-24T08:54:24+00:00"
     },
     "greenhouse:samsara:8395381": {
+      "missing": "2026-12-02T11:23:46+00:00",
       "seen_at": "2026-11-18T11:17:13+00:00"
     },
     "greenhouse:samsara:8395384": {
@@ -259230,6 +259248,9 @@
     "oracle:honeywell:163174": {
       "seen_at": "2026-12-02T03:34:25+00:00"
     },
+    "oracle:honeywell:163176": {
+      "seen_at": "2026-12-02T11:23:47+00:00"
+    },
     "oracle:honeywell:163177": {
       "closed": "2026-11-27",
       "seen_at": "2026-11-27T19:53:26+00:00"
@@ -268352,6 +268373,9 @@
     },
     "oracle:oracle:351974": {
       "seen_at": "2026-12-02T02:53:08+00:00"
+    },
+    "oracle:oracle:351980": {
+      "seen_at": "2026-12-02T11:23:47+00:00"
     },
     "oracle:oracle:352021": {
       "seen_at": "2026-12-02T02:53:08+00:00"
@@ -282109,6 +282133,9 @@
     "smartrecruiters:BoschGroup:744000164767853": {
       "seen_at": "2026-12-02T10:54:11+00:00"
     },
+    "smartrecruiters:BoschGroup:744000164774968": {
+      "seen_at": "2026-12-02T11:23:47+00:00"
+    },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -287082,6 +287109,7 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000162285909": {
+      "missing": "2026-12-02T11:23:46+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000162303644": {
@@ -297705,8 +297733,17 @@
     "smartrecruiters:SAPITBusinessSysteme:744000164769849": {
       "seen_at": "2026-12-02T10:54:11+00:00"
     },
+    "smartrecruiters:SAPITBusinessSysteme:744000164771130": {
+      "seen_at": "2026-12-02T11:23:47+00:00"
+    },
     "smartrecruiters:SAPITBusinessSysteme:744000164771569": {
       "seen_at": "2026-12-02T11:04:41+00:00"
+    },
+    "smartrecruiters:SAPITBusinessSysteme:744000164775269": {
+      "seen_at": "2026-12-02T11:23:47+00:00"
+    },
+    "smartrecruiters:SAPITBusinessSysteme:744000164775369": {
+      "seen_at": "2026-12-02T11:23:47+00:00"
     },
     "smartrecruiters:ServiceNow:744000107369741": {
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -420708,7 +420745,7 @@
   },
   "polling": {
     "workday/adobe": "2026-12-02T10:40:29+00:00",
-    "workday/autodesk": "2026-12-02T09:00:36+00:00",
+    "workday/autodesk": "2026-12-02T11:20:37+00:00",
     "workday/becton-dickinson": "2026-12-02T09:30:32+00:00",
     "workday/boeing": "2026-12-02T09:20:29+00:00",
     "workday/cibc": "2026-12-02T10:20:29+00:00",
@@ -420723,7 +420760,7 @@
     "workday/micron": "2026-12-02T11:10:30+00:00",
     "workday/northrop-grumman": "2026-12-02T09:10:35+00:00",
     "workday/nvidia": "2026-12-02T10:50:27+00:00",
-    "workday/paypal": "2026-12-02T09:00:36+00:00",
+    "workday/paypal": "2026-12-02T11:20:37+00:00",
     "workday/rbc": "2026-12-02T10:30:38+00:00",
     "workday/salesforce": "2026-12-02T09:50:27+00:00",
     "workday/siemens-healthineers": "2026-12-02T09:40:29+00:00",
