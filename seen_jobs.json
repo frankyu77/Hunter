@@ -51195,7 +51195,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 288,
+      "consecutive_failures": 289,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -51287,10 +51287,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-02T23:04:17+00:00",
-      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51560,7 +51557,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 279,
+      "consecutive_failures": 280,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -51784,7 +51781,7 @@
       "zero_since": null
     },
     "workday/hp": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-12-02T20:33:48+00:00",
       "last_error": "HTTP 429 from hp.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -51826,7 +51823,7 @@
       "zero_since": null
     },
     "workday/nvidia": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-12-02T20:24:16+00:00",
       "last_error": "HTTP 429 from nvidia.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -52435,6 +52432,38 @@
           "matched": 0,
           "name": "Astranis"
         },
+        "greenhouse/gingerlabsinc": {
+          "boards": {
+            "{\"company\": \"gingerlabsinc\", \"type\": \"greenhouse\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "Notability"
+        },
+        "greenhouse/innodatainc": {
+          "boards": {
+            "{\"company\": \"innodatainc\", \"type\": \"greenhouse\"}": 2
+          },
+          "jobs": 2,
+          "matched": 0,
+          "name": "Innodata"
+        },
+        "greenhouse/k2spacecorporation": {
+          "boards": {
+            "{\"company\": \"k2spacecorporation\", \"type\": \"greenhouse\"}": 2
+          },
+          "jobs": 2,
+          "matched": 0,
+          "name": "K2 Space"
+        },
+        "greenhouse/kikoff": {
+          "boards": {
+            "{\"company\": \"kikoff\", \"type\": \"greenhouse\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "Kikoff"
+        },
         "greenhouse/neuralink": {
           "boards": {
             "{\"company\": \"neuralink\", \"type\": \"greenhouse\"}": 1
@@ -52442,6 +52471,14 @@
           "jobs": 1,
           "matched": 0,
           "name": "Neuralink"
+        },
+        "greenhouse/nimblerobotics": {
+          "boards": {
+            "{\"company\": \"nimblerobotics\", \"type\": \"greenhouse\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "Nimble Robotics"
         },
         "greenhouse/snorkelai": {
           "boards": {
@@ -52453,9 +52490,9 @@
         },
         "greenhouse/spacex": {
           "boards": {
-            "{\"company\": \"spacex\", \"type\": \"greenhouse\"}": 1
+            "{\"company\": \"spacex\", \"type\": \"greenhouse\"}": 5
           },
-          "jobs": 1,
+          "jobs": 5,
           "matched": 0,
           "name": "SpaceX"
         },
@@ -54062,7 +54099,6 @@
         15
       ],
       "greenhouse/cloudflare": [
-        3,
         19,
         47,
         35,
@@ -54111,7 +54147,8 @@
         8,
         6,
         47,
-        1
+        1,
+        42
       ],
       "greenhouse/coinbase": [
         17,
@@ -54878,7 +54915,6 @@
         55
       ],
       "greenhouse/pinterest": [
-        11,
         12,
         33,
         40,
@@ -54927,7 +54963,8 @@
         18,
         48,
         14,
-        35
+        35,
+        28
       ],
       "greenhouse/reddit": [
         13,
@@ -55235,7 +55272,6 @@
         48
       ],
       "greenhouse/stripe": [
-        16,
         27,
         8,
         42,
@@ -55284,7 +55320,8 @@
         19,
         22,
         49,
-        4
+        4,
+        24
       ],
       "greenhouse/tenstorrentuniversity": [
         11,
@@ -55735,7 +55772,6 @@
         0
       ],
       "lever/spotify": [
-        0,
         13,
         7,
         2,
@@ -55784,7 +55820,8 @@
         41,
         57,
         21,
-        39
+        39,
+        14
       ],
       "lever/tri": [
         5,
@@ -56204,7 +56241,6 @@
         19
       ],
       "smartrecruiters/Intuitive": [
-        32,
         4,
         25,
         19,
@@ -56253,7 +56289,8 @@
         34,
         34,
         34,
-        6
+        6,
+        34
       ],
       "smartrecruiters/NBCUniversal3": [
         10,
@@ -56308,10 +56345,6 @@
         12
       ],
       "smartrecruiters/RenesasElectronics": [
-        41,
-        22,
-        1,
-        2,
         2,
         14,
         35,
@@ -56357,7 +56390,11 @@
         22,
         57,
         42,
-        14
+        14,
+        57,
+        41,
+        28,
+        13
       ],
       "smartrecruiters/SAPITBusinessSysteme": [
         3,
@@ -62990,11 +63027,6 @@
         "first": "2026-10-06T02:43:26+00:00",
         "id": "github:SimplifyJobs/New-Grad-Positions:8eaeeea9-e989-429e-afc9-1418dcb4545c",
         "last": "2026-10-06T06:43:35+00:00"
-      },
-      "jump trading|campus quantitative researcher intern - trading team phd/postdoc": {
-        "first": "2026-10-03T23:13:28+00:00",
-        "id": "github:SimplifyJobs/Summer2026-Internships:95b7110e-12cf-466a-8c11-28c72de75408",
-        "last": "2026-10-03T23:13:28+00:00"
       },
       "justworks|associate software engineer - frontend": {
         "first": "2026-10-14T00:15:59+00:00",
@@ -118897,6 +118929,7 @@
       "seen_at": "2026-11-09T18:56:08+00:00"
     },
     "eightfold:netflix:790319425212": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-11-10T01:46:05+00:00"
     },
     "eightfold:netflix:790319425242": {
@@ -118915,6 +118948,7 @@
       "seen_at": "2026-11-12T17:36:27+00:00"
     },
     "eightfold:netflix:790319429186": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-11-10T05:25:58+00:00"
     },
     "eightfold:netflix:790319431097": {
@@ -119276,6 +119310,7 @@
       "seen_at": "2026-12-01T21:34:13+00:00"
     },
     "eightfold:netflix:790319823140": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-12-01T08:35:02+00:00"
     },
     "eightfold:netflix:790319826076": {
@@ -125128,6 +125163,9 @@
     "github:SimplifyJobs/New-Grad-Positions:09bc78f8-3e98-40cf-a2da-ff01543d1c8d": {
       "seen_at": "2026-10-06T07:03:52+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:09d603c7-e482-4043-9064-d02624ab5b71": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:09da3dd8-927e-4026-9b1d-ef76a8121304": {
       "seen_at": "2026-11-20T07:44:17+00:00"
     },
@@ -125935,6 +125973,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:145cba92-b894-4834-b67b-334347a2ba4f": {
       "seen_at": "2026-11-05T18:17:06+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:146bae8c-834e-463d-8c6d-3a9dd02ff10c": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:1472f212-1adb-4860-b7a7-a1a4d65c790d": {
       "seen_at": "2026-10-07T23:13:49+00:00"
@@ -128349,6 +128390,9 @@
     "github:SimplifyJobs/New-Grad-Positions:33bf8d04-5439-4fc4-b50f-5393b810e9a0": {
       "seen_at": "2026-10-23T14:07:54+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:33c29f4d-ba3e-4b4e-8d7f-ba31f0fe0e0b": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:33c556a0-fa16-4b9c-8048-8d7a864d8293": {
       "closed": "2026-10-23",
       "seen_at": "2026-10-04T10:03:36+00:00"
@@ -128408,6 +128452,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:345a57b5-fae1-45c1-8deb-5bbec4479e03": {
       "seen_at": "2026-11-03T00:45:59+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:347ad34c-98ce-4245-9703-f274852392e9": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:347cf6c9-b286-4371-a27a-3aea305408c5": {
       "closed": "2026-11-17",
@@ -130184,6 +130231,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:4b9dae50-6a90-4019-8f00-d915174e9fd2": {
       "seen_at": "2026-11-15T07:06:38+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:4b9ddebc-2055-4985-b5fc-dda6a3c768c8": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:4ba11b3a-4425-4949-8164-3be8151e4d10": {
       "seen_at": "2026-11-18T23:37:55+00:00"
@@ -132676,6 +132726,9 @@
       "closed": "2026-11-10",
       "seen_at": "2026-10-06T07:03:52+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:6b3d77c8-af47-4a6c-968a-904c67d2026e": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:6b403ecb-e347-4da1-909a-4874e69f0c32": {
       "seen_at": "2026-10-22T22:36:43+00:00"
     },
@@ -135160,6 +135213,9 @@
       "closed": "2026-12-02",
       "seen_at": "2026-11-17T03:07:24+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:89febf4d-f2d8-4447-9ee9-00af04d5c6b4": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:89ffca95-8a6d-435a-af27-a4191a2f7da8": {
       "seen_at": "2026-10-05T23:03:58+00:00"
     },
@@ -135507,6 +135563,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:8e0d5348-1daa-4067-bb02-d5f4da33e06a": {
       "seen_at": "2026-12-02T08:06:27+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:8e4af5eb-1169-42d9-b552-ba119fb9f0a0": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:8e6742f5-59af-451b-a4fd-f5eeb9f88ceb": {
       "seen_at": "2026-11-10T08:06:43+00:00"
@@ -137580,6 +137639,9 @@
       "closed": "2026-11-28",
       "seen_at": "2026-10-19T23:06:25+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:a840420b-b4ca-4303-905a-df709dbd8929": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:a846565d-fdd0-45cd-b579-965ac8a8b883": {
       "seen_at": "2026-11-02T14:47:03+00:00"
     },
@@ -137645,6 +137707,9 @@
     "github:SimplifyJobs/New-Grad-Positions:a8e4e44b-ba83-4836-a64a-8e2f97e258a5": {
       "closed": "2026-11-20",
       "seen_at": "2026-11-16T00:55:46+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:a8e70c86-3344-423b-a2e2-82220206389b": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:a90ed36b-6768-4c6a-9eca-82b729cc55ac": {
       "seen_at": "2026-11-24T08:14:04+00:00"
@@ -139655,6 +139720,7 @@
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:c3b507d6-58b1-4621-92cc-d91cf21603d6": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-11-06T16:16:06+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:c3b7997d-0ab9-42f3-86db-44b9f3918937": {
@@ -140238,6 +140304,7 @@
       "seen_at": "2026-11-18T23:37:55+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:cae61d2f-04b5-43ee-a03b-5b8b983c1b88": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-10-17T12:05:32+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:caed4dae-1871-4dfa-b062-58a5944c98e0": {
@@ -140522,6 +140589,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:cf068b34-e6f4-476f-b1bb-d855b35190e3": {
       "seen_at": "2026-11-13T19:08:01+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:cf1e6f61-de4a-4aaf-ade0-09962cc13b33": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:cf3d6857-35cb-4e94-b358-8031e72a48a2": {
       "seen_at": "2026-11-02T10:25:36+00:00"
@@ -143510,6 +143580,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:f4a0e7b4-0a60-40cf-8d97-93dd0fff6645": {
       "seen_at": "2026-10-04T12:03:24+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:f4a1644a-9004-40ea-81a6-7d0272c9d007": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:f4abd014-83a4-4f62-b404-1fe28a2f422a": {
       "seen_at": "2026-10-04T14:13:03+00:00"
@@ -161596,9 +161669,6 @@
     "github:SimplifyJobs/Summer2026-Internships:95ac7ea5-a87e-4891-99ec-b1b4f27a24d0": {
       "seen_at": "2026-11-21T01:12:58+00:00"
     },
-    "github:SimplifyJobs/Summer2026-Internships:95b7110e-12cf-466a-8c11-28c72de75408": {
-      "seen_at": "2026-10-03T23:13:28+00:00"
-    },
     "github:SimplifyJobs/Summer2026-Internships:95c1d1a0-3fe5-4666-a8b9-fd45c3237c63": {
       "seen_at": "2026-10-05T06:43:11+00:00"
     },
@@ -166556,6 +166626,7 @@
       "seen_at": "2026-10-31T19:46:00+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:bfd1f082-b3b1-42ef-991a-a02e70be9982": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-11-02T23:35:46+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:bfd3e5c6-0630-477a-a77e-5849e825fd81": {
@@ -166885,9 +166956,6 @@
     "github:SimplifyJobs/Summer2026-Internships:c2915142-c10f-4cf7-8de6-cfd5d54e9026": {
       "seen_at": "2026-10-30T23:36:35+00:00"
     },
-    "github:SimplifyJobs/Summer2026-Internships:c2a0262e-8fac-4306-9c0f-0ef0424bb16a": {
-      "seen_at": "2026-10-03T23:13:28+00:00"
-    },
     "github:SimplifyJobs/Summer2026-Internships:c2ad7d6e-7477-4f43-adc5-f46fbdd5ecd3": {
       "closed": "2026-11-16",
       "seen_at": "2026-10-20T01:36:03+00:00"
@@ -167164,6 +167232,7 @@
       "seen_at": "2026-10-26T22:36:15+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:c4d18418-d4a9-4c9d-900d-4ffe42c1b1c6": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-11-16T00:55:46+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:c4d25552-826d-4682-8edd-264a1371ee4b": {
@@ -170236,6 +170305,7 @@
       "seen_at": "2026-11-02T20:45:57+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:e007086a-e6c6-4095-b3c3-b3dc2d230048": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-11-28T02:04:07+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:e007b472-502b-4768-aacc-1dc8fef84704": {
@@ -170392,6 +170462,7 @@
       "seen_at": "2026-11-20T02:34:12+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:e0e5d06c-0e78-494a-afaf-e7444283378c": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-11-09T23:36:11+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:e0eaa7f8-aae0-4a96-b1f6-10ad994f4751": {
@@ -170607,6 +170678,7 @@
       "seen_at": "2026-12-01T12:05:05+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:e309c30e-cbaa-46b5-9168-aab10b6460f7": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-11-10T00:32:14+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:e30c1cc5-e220-4fd3-acc3-db8af1dcd0f5": {
@@ -179909,6 +179981,7 @@
       "seen_at": "2026-12-02T21:44:45+00:00"
     },
     "github:vanshb03/Summer2027-Internships:63da295f-7622-409b-9823-09cb5b444a7e": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-10-26T16:46:46+00:00"
     },
     "github:vanshb03/Summer2027-Internships:63eef297-2a42-4181-a625-a13edd0b2066": {
@@ -180027,7 +180100,7 @@
       "seen_at": "2026-11-20T10:24:30+00:00"
     },
     "github:vanshb03/Summer2027-Internships:664a8467-f059-4e26-910a-2be0c0cd8f12": {
-      "missing": "2026-12-02T17:14:11+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-12-02T00:14:08+00:00"
     },
     "github:vanshb03/Summer2027-Internships:664c456f-0e7e-4fea-b482-3eee6c7d2dd6": {
@@ -182222,6 +182295,7 @@
       "seen_at": "2026-10-19T00:25:46+00:00"
     },
     "github:vanshb03/Summer2027-Internships:8ab2ef6e-9941-44a4-84b2-660951ccd8d7": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-11-12T20:07:24+00:00"
     },
     "github:vanshb03/Summer2027-Internships:8abcbbb2-49a3-4405-b1a7-39fd0ff44a69": {
@@ -183970,7 +184044,7 @@
       "seen_at": "2026-10-25T08:55:12+00:00"
     },
     "github:vanshb03/Summer2027-Internships:a9a1c0c3-2b6a-4ca9-aaf2-c5e6005b9a34": {
-      "missing": "2026-12-02T17:14:11+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-27T21:53:07+00:00"
     },
     "github:vanshb03/Summer2027-Internships:a9a431f2-ef7a-4cc4-a5ff-7aa27b84143a": {
@@ -185388,6 +185462,7 @@
       "seen_at": "2026-11-06T02:26:46+00:00"
     },
     "github:vanshb03/Summer2027-Internships:c2d5cbc2-e9cb-4cd4-907e-787dca33e84c": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-10-26T16:46:46+00:00"
     },
     "github:vanshb03/Summer2027-Internships:c300519a-9f1d-4a9b-8631-d8e0d6a3c30d": {
@@ -189159,6 +189234,9 @@
     },
     "greenhouse:adyen:7960790": {
       "seen_at": "2026-11-03T00:45:59+00:00"
+    },
+    "greenhouse:adyen:7985496": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
     },
     "greenhouse:adyen:7985544": {
       "closed": "2026-10-26",
@@ -199932,7 +200010,7 @@
       "seen_at": "2026-10-20T21:17:13+00:00"
     },
     "greenhouse:cloudflare:8304060": {
-      "missing": "2026-12-02T17:05:35+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-10-20T21:17:13+00:00"
     },
     "greenhouse:cloudflare:8304122": {
@@ -207116,6 +207194,7 @@
       "seen_at": "2026-11-28T04:23:46+00:00"
     },
     "greenhouse:datadog:8429524": {
+      "missing": "2026-12-02T23:14:49+00:00",
       "seen_at": "2026-12-02T23:04:17+00:00"
     },
     "greenhouse:datadog:8429592": {
@@ -224440,7 +224519,7 @@
       "seen_at": "2026-10-22T09:06:44+00:00"
     },
     "greenhouse:pinterest:8268342": {
-      "missing": "2026-12-02T17:14:11+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-03T19:07:04+00:00"
     },
     "greenhouse:pinterest:8268344": {
@@ -231804,7 +231883,7 @@
       "seen_at": "2026-10-26T09:46:23+00:00"
     },
     "greenhouse:stripe:8144264": {
-      "missing": "2026-12-02T17:14:11+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-08T11:24:57+00:00"
     },
     "greenhouse:stripe:8145117": {
@@ -239568,6 +239647,9 @@
     },
     "jibe:careers.amd.com:102761": {
       "seen_at": "2026-11-30T14:34:11+00:00"
+    },
+    "jibe:careers.amd.com:102762": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
     },
     "jibe:careers.amd.com:102957": {
       "seen_at": "2026-11-30T07:34:47+00:00"
@@ -250393,7 +250475,7 @@
       "seen_at": "2026-10-19T14:36:08+00:00"
     },
     "lever:spotify:6ddd19d7-b4ed-4a1f-b8e9-3e6e55066d4b": {
-      "missing": "2026-12-02T17:05:35+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-18T09:46:10+00:00"
     },
     "lever:spotify:6eb9ce0e-5372-4a4f-b2fa-d005f9426750": {
@@ -270517,6 +270599,9 @@
     "oracle:oracle:352462": {
       "seen_at": "2026-12-02T20:33:48+00:00"
     },
+    "oracle:oracle:352492": {
+      "seen_at": "2026-12-02T23:14:49+00:00"
+    },
     "oracle:oracle:352508": {
       "seen_at": "2026-12-02T21:53:02+00:00"
     },
@@ -285909,7 +285994,7 @@
       "seen_at": "2026-10-29T01:16:24+00:00"
     },
     "smartrecruiters:Intuitive:744000157168311": {
-      "missing": "2026-12-02T17:14:11+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-10-29T01:16:24+00:00"
     },
     "smartrecruiters:Intuitive:744000157184359": {
@@ -290213,7 +290298,7 @@
       "seen_at": "2026-10-06T03:43:20+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000147598929": {
-      "missing": "2026-12-02T17:05:35+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-10-06T03:43:20+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000147602339": {
@@ -291457,7 +291542,7 @@
       "seen_at": "2026-10-22T14:26:04+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000157154292": {
-      "missing": "2026-12-02T17:05:35+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-10-22T14:47:21+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000157184278": {
@@ -291856,7 +291941,7 @@
       "seen_at": "2026-11-03T22:56:11+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000159512034": {
-      "missing": "2026-12-02T17:05:35+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-03T23:06:30+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000159540279": {
@@ -292343,7 +292428,7 @@
       "seen_at": "2026-11-19T14:13:51+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000162532310": {
-      "missing": "2026-12-02T17:05:35+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-19T14:53:35+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000162532420": {
@@ -424155,12 +424240,12 @@
     "workday/crowdstrike": "2026-11-27T17:50:25+00:00",
     "workday/ebay": "2026-12-01T14:00:46+00:00",
     "workday/expedia-group": "2026-11-20T08:30:32+00:00",
-    "workday/hp": "2026-12-02T20:30:36+00:00",
+    "workday/hp": "2026-12-02T23:10:26+00:00",
     "workday/hpe": "2026-12-02T20:40:34+00:00",
     "workday/intel": "2026-12-02T20:50:29+00:00",
     "workday/micron": "2026-12-02T21:10:28+00:00",
     "workday/northrop-grumman": "2026-12-02T21:00:40+00:00",
-    "workday/nvidia": "2026-12-02T20:20:28+00:00",
+    "workday/nvidia": "2026-12-02T23:10:26+00:00",
     "workday/paypal": "2026-12-02T23:00:36+00:00",
     "workday/rbc": "2026-12-02T22:30:34+00:00",
     "workday/salesforce": "2026-12-02T21:50:43+00:00",
