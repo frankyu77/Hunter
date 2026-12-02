@@ -51041,7 +51041,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 221,
+      "consecutive_failures": 222,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -51121,7 +51121,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-02T12:14:28+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51133,10 +51136,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-02T12:04:06+00:00",
-      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51406,7 +51406,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 212,
+      "consecutive_failures": 213,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -51696,10 +51696,7 @@
       "zero_since": null
     },
     "workday/rbc": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-02T10:34:25+00:00",
-      "last_error": "HTTP 429 from rbc.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52225,6 +52222,14 @@
           "jobs": 1,
           "matched": 0,
           "name": "Nooks"
+        },
+        "ashby/ollama": {
+          "boards": {
+            "{\"company\": \"ollama\", \"type\": \"ashby\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "Ollama"
         },
         "ashby/rivet": {
           "boards": {
@@ -54859,7 +54864,6 @@
         48
       ],
       "greenhouse/stripe": [
-        37,
         18,
         28,
         16,
@@ -54908,7 +54912,8 @@
         21,
         15,
         2,
-        19
+        19,
+        22
       ],
       "greenhouse/tenstorrentuniversity": [
         11,
@@ -55472,7 +55477,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         1,
@@ -55515,7 +55519,8 @@
         4,
         4,
         4,
-        1
+        1,
+        0
       ],
       "oracle/oracle": [
         0,
@@ -117673,12 +117678,14 @@
       "seen_at": "2026-10-28T12:16:20+00:00"
     },
     "eightfold:netflix:790319203470": {
+      "missing": "2026-12-02T12:14:28+00:00",
       "seen_at": "2026-10-28T13:36:45+00:00"
     },
     "eightfold:netflix:790319210998": {
       "seen_at": "2026-10-28T17:56:57+00:00"
     },
     "eightfold:netflix:790319212246": {
+      "missing": "2026-12-02T12:14:28+00:00",
       "seen_at": "2026-10-28T18:57:10+00:00"
     },
     "eightfold:netflix:790319214370": {
@@ -128130,7 +128137,7 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:3f299d79-fee6-4acb-b603-bf37c56333f3": {
-      "missing": "2026-12-02T06:13:46+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-28T01:43:26+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:3f41f4ba-396e-475d-9a5c-3a7ee8e5470f": {
@@ -143111,6 +143118,9 @@
     "github:SimplifyJobs/New-Grad-Positions:fd648041-8487-410e-92e0-0bd40514590b": {
       "seen_at": "2026-11-28T01:14:04+00:00"
     },
+    "github:SimplifyJobs/New-Grad-Positions:fd73ec70-fa63-48f7-a53b-5a109caf7582": {
+      "seen_at": "2026-12-02T12:14:29+00:00"
+    },
     "github:SimplifyJobs/New-Grad-Positions:fd7ab8ef-51eb-4509-94ee-5b644a84cf76": {
       "seen_at": "2026-11-19T00:58:55+00:00"
     },
@@ -152024,7 +152034,7 @@
       "seen_at": "2026-11-28T01:04:41+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:4ccf9764-a0d1-4496-ac93-21fe9ea38a0f": {
-      "missing": "2026-12-02T06:13:46+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-22T00:04:06+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:4cd76500-7d63-48dc-9ff5-b91776a3390f": {
@@ -152059,7 +152069,7 @@
       "seen_at": "2026-11-29T01:54:03+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:4cfcbda9-a456-478d-b056-40194e240ac7": {
-      "missing": "2026-12-02T06:13:46+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-20T23:34:22+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:4d0ce369-45ff-46bb-96d8-544aba88d73a": {
@@ -183473,7 +183483,7 @@
       "seen_at": "2026-11-10T16:56:32+00:00"
     },
     "github:vanshb03/Summer2027-Internships:b50fb2fe-35ae-48a2-997f-797f40540031": {
-      "missing": "2026-12-02T06:13:46+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-13T00:48:16+00:00"
     },
     "github:vanshb03/Summer2027-Internships:b52289a5-1845-40ac-a804-d5022fd68479": {
@@ -230360,7 +230370,7 @@
       "seen_at": "2026-11-10T08:35:53+00:00"
     },
     "greenhouse:stripe:8159355": {
-      "missing": "2026-12-02T06:04:42+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-09T18:08:12+00:00"
     },
     "greenhouse:stripe:8160699": {
@@ -259264,7 +259274,7 @@
       "seen_at": "2026-12-01T05:24:00+00:00"
     },
     "oracle:honeywell:163198": {
-      "missing": "2026-12-02T06:13:46+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-12-01T06:15:20+00:00"
     },
     "oracle:honeywell:163211": {
@@ -282152,6 +282162,9 @@
     },
     "smartrecruiters:BoschGroup:744000164781159": {
       "seen_at": "2026-12-02T12:04:07+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000164782524": {
+      "seen_at": "2026-12-02T12:14:29+00:00"
     },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
@@ -420794,7 +420807,7 @@
     }
   },
   "polling": {
-    "workday/adobe": "2026-12-02T10:40:29+00:00",
+    "workday/adobe": "2026-12-02T12:10:28+00:00",
     "workday/autodesk": "2026-12-02T11:20:37+00:00",
     "workday/becton-dickinson": "2026-12-02T11:40:29+00:00",
     "workday/boeing": "2026-12-02T11:30:33+00:00",
@@ -420811,7 +420824,7 @@
     "workday/northrop-grumman": "2026-12-02T11:30:33+00:00",
     "workday/nvidia": "2026-12-02T10:50:27+00:00",
     "workday/paypal": "2026-12-02T11:20:37+00:00",
-    "workday/rbc": "2026-12-02T10:30:38+00:00",
+    "workday/rbc": "2026-12-02T12:10:28+00:00",
     "workday/salesforce": "2026-12-02T11:50:30+00:00",
     "workday/siemens-healthineers": "2026-12-02T11:40:29+00:00",
     "workday/snap": "2026-12-02T10:40:29+00:00",
