@@ -50964,7 +50964,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 172,
+      "consecutive_failures": 173,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -51056,10 +51056,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-02T03:54:59+00:00",
-      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51329,7 +51326,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 163,
+      "consecutive_failures": 164,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -51532,7 +51529,10 @@
       "zero_since": null
     },
     "workday/clio": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-02T04:04:15+00:00",
+      "last_error": "HTTP 429 from clio.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52120,7 +52120,7 @@
         "status": "paused"
       }
     },
-    "auto_sources_checked": "2026-12-01T04:04:03+00:00",
+    "auto_sources_checked": "2026-12-02T04:04:16+00:00",
     "dashboard_built_at": "2026-12-02T03:55:00+00:00",
     "discovery": {
       "candidates": {
@@ -52981,8 +52981,6 @@
       ],
       "eightfold_v2/netflix": [
         42,
-        36,
-        42,
         42,
         42,
         2,
@@ -53029,7 +53027,9 @@
         4,
         7,
         38,
-        20
+        20,
+        54,
+        36
       ],
       "greenhouse/adyen": [
         20,
@@ -83417,6 +83417,9 @@
     "amazon:amazon:10618522": {
       "seen_at": "2026-12-02T01:23:14+00:00"
     },
+    "amazon:amazon:10618573": {
+      "seen_at": "2026-12-02T04:04:16+00:00"
+    },
     "ashby:brainco:01260568-d527-4fa7-a1e8-ce842f8d720d": {
       "seen_at": "2026-10-26T04:06:13+00:00"
     },
@@ -101753,6 +101756,7 @@
       "seen_at": "2026-12-02T03:44:53+00:00"
     },
     "atlassian:atlassian:30674": {
+      "missing": "2026-12-02T04:04:16+00:00",
       "seen_at": "2026-12-02T03:44:53+00:00"
     },
     "eightfold:microsoft:1970393556619666": {
@@ -115622,7 +115626,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790315673635": {
-      "missing": "2026-12-01T21:54:27+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790315702145": {
@@ -117342,7 +117346,7 @@
       "seen_at": "2026-11-11T20:15:59+00:00"
     },
     "eightfold:netflix:790319138525": {
-      "missing": "2026-12-01T21:54:27+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-26T18:36:20+00:00"
     },
     "eightfold:netflix:790319143063": {
@@ -117982,6 +117986,9 @@
     },
     "eightfold:netflix:790319836457": {
       "seen_at": "2026-12-01T20:43:29+00:00"
+    },
+    "eightfold:netflix:790319839467": {
+      "seen_at": "2026-12-02T04:04:16+00:00"
     },
     "eightfold:qualcomm:446704809279": {
       "seen_at": "2026-11-14T03:03:21+00:00"
@@ -122851,9 +122858,11 @@
       "seen_at": "2026-12-01T08:35:02+00:00"
     },
     "eightfold:qualcomm:446722440994": {
+      "missing": "2026-12-02T04:04:16+00:00",
       "seen_at": "2026-12-01T10:13:26+00:00"
     },
     "eightfold:qualcomm:446722444291": {
+      "missing": "2026-12-02T04:04:16+00:00",
       "seen_at": "2026-12-01T14:05:10+00:00"
     },
     "eightfold:qualcomm:446722445743": {
@@ -122866,6 +122875,7 @@
       "seen_at": "2026-12-02T01:23:14+00:00"
     },
     "eightfold:qualcomm:446722453405": {
+      "missing": "2026-12-02T04:04:16+00:00",
       "seen_at": "2026-12-01T22:34:21+00:00"
     },
     "eightfold:qualcomm:446722454088": {
@@ -202826,6 +202836,7 @@
       "seen_at": "2026-11-10T12:46:12+00:00"
     },
     "greenhouse:databricks:8856932002": {
+      "missing": "2026-12-02T04:04:16+00:00",
       "seen_at": "2026-11-29T17:23:35+00:00"
     },
     "greenhouse:databricks:8857696002": {
@@ -203103,6 +203114,7 @@
       "seen_at": "2026-10-20T13:56:15+00:00"
     },
     "greenhouse:databricks:8885067002": {
+      "missing": "2026-12-02T04:04:16+00:00",
       "seen_at": "2026-12-01T13:34:13+00:00"
     },
     "greenhouse:databricks:8885069002": {
@@ -237360,6 +237372,9 @@
     },
     "jibe:careers.amd.com:101406": {
       "seen_at": "2026-11-30T21:14:03+00:00"
+    },
+    "jibe:careers.amd.com:101440": {
+      "seen_at": "2026-12-02T04:04:16+00:00"
     },
     "jibe:careers.amd.com:101474": {
       "seen_at": "2026-11-30T04:13:53+00:00"
@@ -281369,8 +281384,14 @@
     "smartrecruiters:BoschGroup:744000164718928": {
       "seen_at": "2026-12-02T03:44:53+00:00"
     },
+    "smartrecruiters:BoschGroup:744000164719225": {
+      "seen_at": "2026-12-02T04:04:16+00:00"
+    },
     "smartrecruiters:BoschGroup:744000164719450": {
       "seen_at": "2026-12-02T03:55:00+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000164719778": {
+      "seen_at": "2026-12-02T04:04:16+00:00"
     },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
@@ -372552,9 +372573,6 @@
     "workday:ngc:R10252287": {
       "seen_at": "2026-10-05T04:03:33+00:00"
     },
-    "workday:ngc:R10252336": {
-      "seen_at": "2026-10-03T04:03:46+00:00"
-    },
     "workday:ngc:R10252344": {
       "seen_at": "2026-11-02T14:37:02+00:00"
     },
@@ -393594,9 +393612,6 @@
     },
     "workday:onehealthineers:R-31233": {
       "seen_at": "2026-10-14T00:15:59+00:00"
-    },
-    "workday:onehealthineers:R-31237": {
-      "seen_at": "2026-10-03T04:03:46+00:00"
     },
     "workday:onehealthineers:R-31239": {
       "seen_at": "2026-10-26T14:46:51+00:00"
@@ -419494,7 +419509,7 @@
     "workday/boeing": "2026-12-02T03:20:34+00:00",
     "workday/cibc": "2026-12-02T01:40:28+00:00",
     "workday/cisco": "2026-12-02T03:00:36+00:00",
-    "workday/clio": "2026-12-02T01:20:29+00:00",
+    "workday/clio": "2026-12-02T04:00:37+00:00",
     "workday/crowdstrike": "2026-11-27T17:50:25+00:00",
     "workday/ebay": "2026-12-01T14:00:46+00:00",
     "workday/expedia-group": "2026-11-20T08:30:32+00:00",
