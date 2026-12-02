@@ -50964,7 +50964,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 184,
+      "consecutive_failures": 185,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -51056,7 +51056,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "failing_since": "2026-12-02T05:44:11+00:00",
       "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
       "throttled": true,
@@ -51329,7 +51329,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 175,
+      "consecutive_failures": 176,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -51475,7 +51475,10 @@
       "zero_since": null
     },
     "workable/bask-health-1": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-02T06:04:41+00:00",
+      "last_error": "HTTP 429 from apply.workable.com: Too many requests. Access is temporarily blocked. Please try again later.",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51508,7 +51511,7 @@
       "zero_since": null
     },
     "workday/boeing": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-12-02T03:23:52+00:00",
       "last_error": "HTTP 429 from boeing.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -51592,7 +51595,10 @@
       "zero_since": null
     },
     "workday/northrop-grumman": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-02T06:04:41+00:00",
+      "last_error": "HTTP 429 from ngc.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52130,7 +52136,7 @@
       }
     },
     "auto_sources_checked": "2026-12-02T04:04:16+00:00",
-    "dashboard_built_at": "2026-12-02T05:03:45+00:00",
+    "dashboard_built_at": "2026-12-02T06:04:42+00:00",
     "discovery": {
       "candidates": {
         "greenhouse/@x.company": {
@@ -53150,7 +53156,6 @@
         34
       ],
       "greenhouse/airbnb": [
-        0,
         27,
         19,
         23,
@@ -53199,11 +53204,10 @@
         34,
         34,
         56,
-        8
+        8,
+        56
       ],
       "greenhouse/anthropic": [
-        50,
-        2,
         8,
         33,
         32,
@@ -53251,7 +53255,9 @@
         44,
         20,
         38,
-        7
+        7,
+        28,
+        39
       ],
       "greenhouse/asana": [
         19,
@@ -53342,7 +53348,6 @@
       ],
       "greenhouse/block": [
         9,
-        9,
         30,
         3,
         7,
@@ -53390,7 +53395,8 @@
         42,
         4,
         6,
-        6
+        6,
+        25
       ],
       "greenhouse/brex": [
         9,
@@ -53724,10 +53730,6 @@
       ],
       "greenhouse/doordashusa": [
         42,
-        36,
-        29,
-        16,
-        42,
         43,
         27,
         43,
@@ -53772,6 +53774,10 @@
         48,
         54,
         46,
+        54,
+        54,
+        54,
+        54,
         54
       ],
       "greenhouse/dropbox": [
@@ -54966,7 +54972,6 @@
       "jibe/docusign": [
         48,
         48,
-        48,
         6,
         48,
         12,
@@ -55013,7 +55018,8 @@
         54,
         54,
         41,
-        42
+        42,
+        54
       ],
       "lever/cfsenergy": [
         2,
@@ -55208,7 +55214,6 @@
         20
       ],
       "oracle/dell": [
-        1,
         0,
         0,
         0,
@@ -55257,7 +55262,8 @@
         1,
         1,
         0,
-        4
+        4,
+        0
       ],
       "oracle/honeywell": [
         0,
@@ -115366,6 +115372,9 @@
     "eightfold:microsoft:1970393557113294": {
       "seen_at": "2026-12-02T00:33:51+00:00"
     },
+    "eightfold:microsoft:1970393557113306": {
+      "seen_at": "2026-12-02T06:04:42+00:00"
+    },
     "eightfold:microsoft:1970393557113309": {
       "seen_at": "2026-12-02T02:23:44+00:00"
     },
@@ -119444,6 +119453,7 @@
       "seen_at": "2026-11-05T14:37:10+00:00"
     },
     "eightfold:qualcomm:446720967347": {
+      "missing": "2026-12-02T06:04:42+00:00",
       "seen_at": "2026-12-01T04:53:26+00:00"
     },
     "eightfold:qualcomm:446720980282": {
@@ -122627,7 +122637,6 @@
       "seen_at": "2026-12-01T01:04:48+00:00"
     },
     "eightfold:qualcomm:446722318011": {
-      "missing": "2026-12-02T05:53:44+00:00",
       "seen_at": "2026-11-30T19:05:05+00:00"
     },
     "eightfold:qualcomm:446722320189": {
@@ -190052,7 +190061,7 @@
       "seen_at": "2026-10-07T19:14:14+00:00"
     },
     "greenhouse:airbnb:8258957": {
-      "missing": "2026-12-01T23:53:46+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-06T21:17:06+00:00"
     },
     "greenhouse:airbnb:8259185": {
@@ -191166,7 +191175,7 @@
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "greenhouse:anthropic:5161402008": {
-      "missing": "2026-12-01T23:53:46+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "greenhouse:anthropic:5163060008": {
@@ -191196,7 +191205,7 @@
       "seen_at": "2026-11-05T01:07:28+00:00"
     },
     "greenhouse:anthropic:5182605008": {
-      "missing": "2026-12-01T23:53:46+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-23T23:46:07+00:00"
     },
     "greenhouse:anthropic:5182887008": {
@@ -195280,7 +195289,7 @@
       "seen_at": "2026-11-05T16:56:35+00:00"
     },
     "greenhouse:block:5476097008": {
-      "missing": "2026-12-01T23:53:46+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-11-06T23:26:02+00:00"
     },
     "greenhouse:block:5476641008": {
@@ -205972,7 +205981,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "greenhouse:doordashusa:7491310": {
-      "missing": "2026-12-01T23:53:46+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "greenhouse:doordashusa:7492146": {
@@ -206191,7 +206200,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "greenhouse:doordashusa:7891543": {
-      "missing": "2026-12-01T23:53:46+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "greenhouse:doordashusa:7891795": {
@@ -206199,7 +206208,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "greenhouse:doordashusa:7894957": {
-      "missing": "2026-12-01T23:53:46+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "greenhouse:doordashusa:7895617": {
@@ -206238,7 +206247,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "greenhouse:doordashusa:7948401": {
-      "missing": "2026-12-01T23:53:46+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "greenhouse:doordashusa:7951406": {
@@ -229931,6 +229940,7 @@
       "seen_at": "2026-11-10T08:35:53+00:00"
     },
     "greenhouse:stripe:8159355": {
+      "missing": "2026-12-02T06:04:42+00:00",
       "seen_at": "2026-11-09T18:08:12+00:00"
     },
     "greenhouse:stripe:8160699": {
@@ -242429,7 +242439,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "jibe:careers.docusign.com:30326": {
-      "missing": "2026-12-01T23:53:46+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "jibe:careers.docusign.com:30327": {
@@ -251099,7 +251109,7 @@
       "seen_at": "2026-11-02T12:15:48+00:00"
     },
     "oracle:dell:301801": {
-      "missing": "2026-12-01T23:53:46+00:00",
+      "closed": "2026-12-01",
       "seen_at": "2026-12-01T23:14:31+00:00"
     },
     "oracle:dell:301810": {
@@ -419729,7 +419739,7 @@
     "workday/adobe": "2026-12-02T04:40:27+00:00",
     "workday/autodesk": "2026-12-02T05:40:29+00:00",
     "workday/becton-dickinson": "2026-12-02T03:30:32+00:00",
-    "workday/boeing": "2026-12-02T03:20:34+00:00",
+    "workday/boeing": "2026-12-02T06:00:51+00:00",
     "workday/cibc": "2026-12-02T04:20:29+00:00",
     "workday/cisco": "2026-12-02T05:50:35+00:00",
     "workday/clio": "2026-12-02T04:00:37+00:00",
@@ -419740,7 +419750,7 @@
     "workday/hpe": "2026-12-02T05:10:26+00:00",
     "workday/intel": "2026-12-02T05:20:26+00:00",
     "workday/micron": "2026-12-02T05:30:33+00:00",
-    "workday/northrop-grumman": "2026-12-02T03:10:30+00:00",
+    "workday/northrop-grumman": "2026-12-02T06:00:51+00:00",
     "workday/nvidia": "2026-12-02T04:50:27+00:00",
     "workday/paypal": "2026-12-02T05:40:29+00:00",
     "workday/rbc": "2026-12-02T04:30:35+00:00",
