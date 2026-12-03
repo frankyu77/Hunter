@@ -51569,7 +51569,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 329,
+      "consecutive_failures": 330,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -51661,7 +51661,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-03T06:03:38+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51931,7 +51934,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 320,
+      "consecutive_failures": 321,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -52167,7 +52170,10 @@
       "zero_since": null
     },
     "workday/hpe": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-03T06:03:38+00:00",
+      "last_error": "HTTP 429 from hpe.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -55258,7 +55264,6 @@
         29
       ],
       "greenhouse/databricks": [
-        22,
         0,
         12,
         24,
@@ -55307,7 +55312,8 @@
         1,
         56,
         48,
-        29
+        29,
+        2
       ],
       "greenhouse/datadog": [
         13,
@@ -56331,7 +56337,6 @@
         48
       ],
       "greenhouse/stripe": [
-        34,
         4,
         23,
         23,
@@ -56380,7 +56385,8 @@
         33,
         20,
         49,
-        29
+        29,
+        49
       ],
       "greenhouse/tenstorrentuniversity": [
         11,
@@ -117492,6 +117498,9 @@
     "eightfold:microsoft:1970393557079277": {
       "seen_at": "2026-11-24T19:46:40+00:00"
     },
+    "eightfold:microsoft:1970393557079282": {
+      "seen_at": "2026-12-03T06:03:38+00:00"
+    },
     "eightfold:microsoft:1970393557079289": {
       "seen_at": "2026-12-01T23:35:03+00:00"
     },
@@ -125653,6 +125662,9 @@
     "eightfold:qualcomm:446722445743": {
       "seen_at": "2026-12-02T00:24:19+00:00"
     },
+    "eightfold:qualcomm:446722449458": {
+      "seen_at": "2026-12-03T06:03:38+00:00"
+    },
     "eightfold:qualcomm:446722449905": {
       "seen_at": "2026-12-02T02:53:08+00:00"
     },
@@ -125718,6 +125730,9 @@
     },
     "eightfold:qualcomm:446722472946": {
       "seen_at": "2026-12-02T21:53:02+00:00"
+    },
+    "eightfold:qualcomm:446722477352": {
+      "seen_at": "2026-12-03T06:03:38+00:00"
     },
     "eightfold:qualcomm:446722477792": {
       "seen_at": "2026-12-03T05:23:35+00:00"
@@ -150674,6 +150689,7 @@
       "seen_at": "2026-10-28T09:06:20+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:27c63eb2-f606-4f11-bf9a-3392a2d765f1": {
+      "missing": "2026-12-03T06:03:38+00:00",
       "seen_at": "2026-11-18T08:07:17+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:27c7b2da-9496-41b2-9789-0dbc38114638": {
@@ -151851,6 +151867,7 @@
       "seen_at": "2026-10-06T07:03:52+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:32c50724-f6fc-4017-90f7-6d760a94adec": {
+      "missing": "2026-12-03T06:03:38+00:00",
       "seen_at": "2026-11-23T02:34:08+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:32cfc08b-e4d3-4ca0-94e6-ce2057a6006a": {
@@ -152894,6 +152911,7 @@
       "seen_at": "2026-11-13T00:07:03+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:3c7a8890-4a68-4d74-aea1-3cf42ad70826": {
+      "missing": "2026-12-03T06:03:38+00:00",
       "seen_at": "2026-11-30T15:44:11+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:3c8619b7-10fa-46c2-aa69-0864a5118fd5": {
@@ -206278,7 +206296,7 @@
       "seen_at": "2026-10-28T16:08:10+00:00"
     },
     "greenhouse:databricks:8788190002": {
-      "missing": "2026-12-02T23:54:13+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-11-30T00:43:51+00:00"
     },
     "greenhouse:databricks:8789428002": {
@@ -227546,6 +227564,7 @@
       "seen_at": "2026-11-13T02:36:12+00:00"
     },
     "greenhouse:riotgames:7981543": {
+      "missing": "2026-12-03T06:03:38+00:00",
       "seen_at": "2026-11-13T02:36:12+00:00"
     },
     "greenhouse:riotgames:7981585": {
@@ -235074,7 +235093,7 @@
       "seen_at": "2026-10-14T17:38:47+00:00"
     },
     "greenhouse:stripe:8274580": {
-      "missing": "2026-12-02T23:54:13+00:00",
+      "closed": "2026-12-02",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "greenhouse:stripe:8274582": {
@@ -241700,8 +241719,14 @@
     "jibe:careers.amd.com:103663": {
       "seen_at": "2026-12-01T03:14:20+00:00"
     },
+    "jibe:careers.amd.com:103664": {
+      "seen_at": "2026-12-03T06:03:38+00:00"
+    },
     "jibe:careers.amd.com:103665": {
       "seen_at": "2026-12-01T03:14:20+00:00"
+    },
+    "jibe:careers.amd.com:103667": {
+      "seen_at": "2026-12-03T06:03:38+00:00"
     },
     "jibe:careers.amd.com:103673": {
       "seen_at": "2026-11-25T08:53:56+00:00"
@@ -286642,6 +286667,9 @@
     },
     "smartrecruiters:BoschGroup:744000164955345": {
       "seen_at": "2026-12-03T05:53:33+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000164955539": {
+      "seen_at": "2026-12-03T06:03:38+00:00"
     },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
@@ -427091,7 +427119,7 @@
     "workday/ebay": "2026-12-03T02:20:25+00:00",
     "workday/expedia-group": "2026-11-20T08:30:32+00:00",
     "workday/hp": "2026-12-03T04:30:47+00:00",
-    "workday/hpe": "2026-12-03T03:30:31+00:00",
+    "workday/hpe": "2026-12-03T06:00:39+00:00",
     "workday/intel": "2026-12-03T03:30:31+00:00",
     "workday/micron": "2026-12-03T03:40:32+00:00",
     "workday/northrop-grumman": "2026-12-03T04:00:41+00:00",
