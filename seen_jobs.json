@@ -51657,7 +51657,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 362,
+      "consecutive_failures": 363,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -51737,7 +51737,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-03T11:34:11+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51749,7 +51752,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-03T11:34:11+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52019,7 +52025,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 353,
+      "consecutive_failures": 354,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -52192,7 +52198,7 @@
       "zero_since": null
     },
     "workday/boeing": {
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "failing_since": "2026-12-03T01:23:48+00:00",
       "last_error": "HTTP 429 from boeing.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -54031,6 +54037,13 @@
           ],
           "jobs": 1,
           "matched": 1
+        },
+        "fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com": {
+          "companies": [
+            "Computershare"
+          ],
+          "jobs": 1,
+          "matched": 0
         },
         "fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com": {
           "companies": [
@@ -128890,7 +128903,6 @@
       "seen_at": "2026-10-28T00:36:04+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:240c8b54-b581-4a55-8ff5-c992035db71d": {
-      "closed": "2026-11-25",
       "seen_at": "2026-11-17T00:07:10+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:24153815-0d45-4038-a5c6-505641180482": {
@@ -130671,6 +130683,9 @@
     "github:SimplifyJobs/New-Grad-Positions:3ac23f64-3bc0-4c25-b393-ae5479c685a1": {
       "closed": "2026-11-01",
       "seen_at": "2026-11-01T01:45:34+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:3ac54557-d559-44ee-b3df-0994a8c5f5ca": {
+      "seen_at": "2026-12-03T11:34:12+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:3ace8680-5997-4467-ad7e-82ecc656e241": {
       "seen_at": "2026-11-12T10:35:38+00:00"
@@ -136216,6 +136231,7 @@
       "seen_at": "2026-10-27T14:37:29+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:801a0fec-7d1e-45f3-a931-4662054b8039": {
+      "missing": "2026-12-03T11:34:12+00:00",
       "seen_at": "2026-11-28T01:14:04+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:802f609a-c9d2-4c79-9c01-31ba2acab753": {
@@ -171269,6 +171285,7 @@
       "seen_at": "2026-11-03T05:06:00+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:d6c24595-0dd3-449f-b0ae-d13e256fc740": {
+      "missing": "2026-12-03T11:34:12+00:00",
       "seen_at": "2026-11-21T06:04:42+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:d6ca856b-0995-4908-bbcf-0308626b7bff": {
@@ -175459,6 +175476,7 @@
       "seen_at": "2026-11-23T08:13:55+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:f998d09f-9c9c-49be-93b6-49b526534bc4": {
+      "missing": "2026-12-03T11:34:12+00:00",
       "seen_at": "2026-11-13T00:07:03+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:f9a08de0-d633-4b19-b444-8002689fc795": {
@@ -175540,7 +175558,6 @@
       "seen_at": "2026-10-06T23:04:09+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:fa621e40-4b60-4912-8246-670d0d5554a6": {
-      "missing": "2026-12-03T11:13:48+00:00",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "github:SimplifyJobs/Summer2026-Internships:fa6b1c85-77ab-4c0f-abf9-2175172bb65b": {
@@ -207588,6 +207605,7 @@
       "seen_at": "2026-10-26T18:16:21+00:00"
     },
     "greenhouse:databricks:8917482002": {
+      "missing": "2026-12-03T11:34:12+00:00",
       "seen_at": "2026-10-30T08:45:52+00:00"
     },
     "greenhouse:databricks:8917711002": {
@@ -232589,6 +232607,9 @@
     "greenhouse:scaleai:4565768005": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
+    "greenhouse:scaleai:4565769005": {
+      "seen_at": "2026-12-03T11:34:12+00:00"
+    },
     "greenhouse:scaleai:4565834005": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
@@ -234584,6 +234605,7 @@
       "seen_at": "2026-11-02T17:57:14+00:00"
     },
     "greenhouse:stripe:8167558": {
+      "missing": "2026-12-03T11:34:12+00:00",
       "seen_at": "2026-11-28T13:04:39+00:00"
     },
     "greenhouse:stripe:8168550": {
@@ -288156,6 +288178,15 @@
     },
     "smartrecruiters:BoschGroup:744000165010920": {
       "seen_at": "2026-12-03T11:23:40+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000165013588": {
+      "seen_at": "2026-12-03T11:34:12+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000165013774": {
+      "seen_at": "2026-12-03T11:34:12+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000165014769": {
+      "seen_at": "2026-12-03T11:34:12+00:00"
     },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
@@ -396221,9 +396252,6 @@
     "workday:nvidia:JR2018371": {
       "seen_at": "2026-10-08T23:35:50+00:00"
     },
-    "workday:nvidia:JR2018381": {
-      "seen_at": "2026-10-04T11:33:21+00:00"
-    },
     "workday:nvidia:JR2018422": {
       "seen_at": "2026-10-30T23:56:28+00:00"
     },
@@ -428889,7 +428917,7 @@
     "workday/adobe": "2026-12-03T10:50:27+00:00",
     "workday/autodesk": "2026-12-03T11:10:34+00:00",
     "workday/becton-dickinson": "2026-12-03T10:10:27+00:00",
-    "workday/boeing": "2026-12-03T10:00:40+00:00",
+    "workday/boeing": "2026-12-03T11:30:35+00:00",
     "workday/cibc": "2026-12-03T10:40:30+00:00",
     "workday/cisco": "2026-12-03T11:10:34+00:00",
     "workday/clio": "2026-12-03T10:30:34+00:00",
