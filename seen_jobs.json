@@ -51525,7 +51525,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 302,
+      "consecutive_failures": 303,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -51887,7 +51887,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 293,
+      "consecutive_failures": 294,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -52180,13 +52180,16 @@
       "zero_since": null
     },
     "workday/salesforce": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-03T01:33:40+00:00",
+      "last_error": "HTTP 429 from salesforce.wd12.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/siemens-healthineers": {
-      "consecutive_failures": 8,
+      "consecutive_failures": 9,
       "failing_since": "2026-12-02T11:44:00+00:00",
       "last_error": "HTTP 429 from onehealthineers.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -93249,9 +93252,6 @@
     "ashby:openai:ba2ead69-d118-4a91-a4d7-c880d17fa7f9": {
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
-    "ashby:openai:ba36fd95-2474-4986-98a6-5280c4e41bd3": {
-      "seen_at": "2026-10-04T01:23:57+00:00"
-    },
     "ashby:openai:badafdf8-116b-4849-b848-2f20a3ff2732": {
       "seen_at": "2026-10-17T17:05:35+00:00"
     },
@@ -103980,6 +103980,7 @@
       "seen_at": "2026-11-26T04:24:21+00:00"
     },
     "atlassian:atlassian:30210": {
+      "missing": "2026-12-03T01:33:41+00:00",
       "seen_at": "2026-12-01T00:23:59+00:00"
     },
     "atlassian:atlassian:30441": {
@@ -119161,6 +119162,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318351030": {
+      "missing": "2026-12-03T01:33:41+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318358916": {
@@ -120111,6 +120113,7 @@
       "seen_at": "2026-11-10T07:42:40+00:00"
     },
     "eightfold:netflix:790319434423": {
+      "missing": "2026-12-03T01:33:41+00:00",
       "seen_at": "2026-11-18T10:57:06+00:00"
     },
     "eightfold:netflix:790319435305": {
@@ -120154,6 +120157,7 @@
       "seen_at": "2026-11-11T07:36:42+00:00"
     },
     "eightfold:netflix:790319453247": {
+      "missing": "2026-12-03T01:33:41+00:00",
       "seen_at": "2026-11-13T11:25:46+00:00"
     },
     "eightfold:netflix:790319453248": {
@@ -120248,6 +120252,7 @@
       "seen_at": "2026-11-14T00:38:31+00:00"
     },
     "eightfold:netflix:790319529702": {
+      "missing": "2026-12-03T01:33:41+00:00",
       "seen_at": "2026-11-16T05:06:17+00:00"
     },
     "eightfold:netflix:790319531762": {
@@ -120316,6 +120321,7 @@
       "seen_at": "2026-11-24T12:24:42+00:00"
     },
     "eightfold:netflix:790319599628": {
+      "missing": "2026-12-03T01:33:41+00:00",
       "seen_at": "2026-11-19T13:53:40+00:00"
     },
     "eightfold:netflix:790319600799": {
@@ -233141,9 +233147,6 @@
     "greenhouse:stripe:8083966": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
-    "greenhouse:stripe:8089353": {
-      "seen_at": "2026-10-04T01:23:57+00:00"
-    },
     "greenhouse:stripe:8089358": {
       "closed": "2026-10-08",
       "seen_at": "2026-10-04T22:53:06+00:00"
@@ -271141,6 +271144,9 @@
     "oracle:oracle:351373": {
       "seen_at": "2026-11-30T21:34:40+00:00"
     },
+    "oracle:oracle:351374": {
+      "seen_at": "2026-12-03T01:33:41+00:00"
+    },
     "oracle:oracle:351375": {
       "seen_at": "2026-11-25T02:24:55+00:00"
     },
@@ -289508,6 +289514,7 @@
       "seen_at": "2026-12-02T00:24:19+00:00"
     },
     "smartrecruiters:Intuitive:744000164669567": {
+      "missing": "2026-12-03T01:33:41+00:00",
       "seen_at": "2026-12-02T00:24:19+00:00"
     },
     "smartrecruiters:Intuitive:744000164670119": {
@@ -289567,6 +289574,9 @@
     },
     "smartrecruiters:Intuitive:744000164917829": {
       "seen_at": "2026-12-03T00:34:57+00:00"
+    },
+    "smartrecruiters:Intuitive:744000164940388": {
+      "seen_at": "2026-12-03T01:33:41+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000120009098": {
       "seen_at": "2026-11-19T20:03:44+00:00"
@@ -323340,9 +323350,6 @@
     },
     "workday:boeing:JR2026519991": {
       "seen_at": "2026-11-19T03:58:13+00:00"
-    },
-    "workday:boeing:JR2026520026": {
-      "seen_at": "2026-10-04T01:23:57+00:00"
     },
     "workday:boeing:JR2026520072": {
       "seen_at": "2026-10-05T17:04:21+00:00"
@@ -426250,8 +426257,8 @@
     "workday/nvidia": "2026-12-03T00:50:28+00:00",
     "workday/paypal": "2026-12-03T00:40:26+00:00",
     "workday/rbc": "2026-12-03T00:10:29+00:00",
-    "workday/salesforce": "2026-12-02T23:50:25+00:00",
-    "workday/siemens-healthineers": "2026-12-02T23:50:25+00:00",
+    "workday/salesforce": "2026-12-03T01:30:30+00:00",
+    "workday/siemens-healthineers": "2026-12-03T01:30:30+00:00",
     "workday/snap": "2026-12-03T00:30:42+00:00",
     "workday/td": "2026-12-03T00:00:38+00:00",
     "workday/workday": "2026-12-02T20:10:30+00:00",
