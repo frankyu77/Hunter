@@ -51778,7 +51778,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 414,
+      "consecutive_failures": 415,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -51858,10 +51858,7 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-03T19:54:08+00:00",
-      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51873,7 +51870,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-03T20:04:18+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52143,7 +52143,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 405,
+      "consecutive_failures": 406,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -52382,7 +52382,7 @@
       "zero_since": null
     },
     "workday/hpe": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "failing_since": "2026-12-03T16:53:55+00:00",
       "last_error": "HTTP 429 from hpe.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -52391,7 +52391,7 @@
       "zero_since": null
     },
     "workday/intel": {
-      "consecutive_failures": 5,
+      "consecutive_failures": 6,
       "failing_since": "2026-12-03T10:53:39+00:00",
       "last_error": "HTTP 429 from intel.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -86377,6 +86377,12 @@
     "amazon:amazon:10620391": {
       "seen_at": "2026-12-03T19:43:57+00:00"
     },
+    "amazon:amazon:10620407": {
+      "seen_at": "2026-12-03T20:04:18+00:00"
+    },
+    "amazon:amazon:10620408": {
+      "seen_at": "2026-12-03T20:04:18+00:00"
+    },
     "ashby:brainco:01260568-d527-4fa7-a1e8-ce842f8d720d": {
       "seen_at": "2026-10-26T04:06:13+00:00"
     },
@@ -91846,6 +91852,7 @@
       "seen_at": "2026-11-10T06:26:13+00:00"
     },
     "ashby:openai:1dc05fc7-ceb7-4827-a905-9d1beb77a4a0": {
+      "missing": "2026-12-03T20:04:18+00:00",
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "ashby:openai:1dcee8e6-4543-4d01-bc0e-a230bd54b263": {
@@ -94151,6 +94158,7 @@
       "seen_at": "2026-12-01T01:14:11+00:00"
     },
     "ashby:openai:bb214940-46ad-4441-9d8d-d8df894a6c49": {
+      "missing": "2026-12-03T20:04:18+00:00",
       "seen_at": "2026-12-03T18:43:42+00:00"
     },
     "ashby:openai:bb4e2d58-d481-4e81-ac69-0d99bbf5808e": {
@@ -108303,9 +108311,6 @@
     "eightfold:microsoft:1970393557022455": {
       "seen_at": "2026-10-06T19:44:04+00:00"
     },
-    "eightfold:microsoft:1970393557022469": {
-      "seen_at": "2026-10-04T20:03:46+00:00"
-    },
     "eightfold:microsoft:1970393557022475": {
       "seen_at": "2026-10-22T17:27:01+00:00"
     },
@@ -119031,11 +119036,17 @@
     "eightfold:microsoft:1970393557114449": {
       "seen_at": "2026-12-03T15:34:11+00:00"
     },
+    "eightfold:microsoft:1970393557114471": {
+      "seen_at": "2026-12-03T20:04:18+00:00"
+    },
     "eightfold:microsoft:1970393557114538": {
       "seen_at": "2026-12-03T18:53:20+00:00"
     },
     "eightfold:microsoft:1970393557114541": {
       "seen_at": "2026-12-03T18:53:20+00:00"
+    },
+    "eightfold:microsoft:1970393557114589": {
+      "seen_at": "2026-12-03T20:04:18+00:00"
     },
     "eightfold:netflix:790298013499": {
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -202896,7 +202907,6 @@
       "seen_at": "2026-10-19T13:25:58+00:00"
     },
     "greenhouse:cloudflare:8288769": {
-      "missing": "2026-12-03T19:43:56+00:00",
       "seen_at": "2026-10-20T19:07:10+00:00"
     },
     "greenhouse:cloudflare:8288902": {
@@ -204131,6 +204141,7 @@
       "seen_at": "2026-11-07T23:35:02+00:00"
     },
     "greenhouse:coinbase:8175369": {
+      "missing": "2026-12-03T20:04:18+00:00",
       "seen_at": "2026-11-08T01:35:33+00:00"
     },
     "greenhouse:coinbase:8175429": {
@@ -220046,6 +220057,7 @@
       "seen_at": "2026-11-20T03:23:43+00:00"
     },
     "greenhouse:lucidmotors:5214138007": {
+      "missing": "2026-12-03T20:04:18+00:00",
       "seen_at": "2026-11-20T03:23:43+00:00"
     },
     "greenhouse:lucidmotors:5214141007": {
@@ -248165,6 +248177,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "jibe:careers.docusign.com:30386": {
+      "missing": "2026-12-03T20:04:18+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "jibe:careers.docusign.com:30390": {
@@ -248237,7 +248250,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "jibe:careers.docusign.com:30419": {
-      "closed": "2026-10-27",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "jibe:careers.docusign.com:30420": {
@@ -249381,6 +249393,9 @@
     },
     "lever:cfsenergy:57fd380f-3505-4887-bef5-cf2f6af7ed29": {
       "seen_at": "2026-11-23T20:14:48+00:00"
+    },
+    "lever:cfsenergy:58a85f60-d12e-4b51-86f8-b793979786b2": {
+      "seen_at": "2026-12-03T20:04:18+00:00"
     },
     "lever:cfsenergy:5ac8751c-418f-4c0b-8179-23672a206554": {
       "seen_at": "2026-12-03T16:35:26+00:00"
@@ -306394,11 +306409,20 @@
     "smartrecruiters:SAPITBusinessSysteme:744000165112399": {
       "seen_at": "2026-12-03T19:04:58+00:00"
     },
+    "smartrecruiters:SAPITBusinessSysteme:744000165119577": {
+      "seen_at": "2026-12-03T20:04:18+00:00"
+    },
     "smartrecruiters:SAPITBusinessSysteme:744000165119688": {
       "seen_at": "2026-12-03T19:54:09+00:00"
     },
     "smartrecruiters:SAPITBusinessSysteme:744000165120098": {
       "seen_at": "2026-12-03T19:54:09+00:00"
+    },
+    "smartrecruiters:SAPITBusinessSysteme:744000165121309": {
+      "seen_at": "2026-12-03T20:04:18+00:00"
+    },
+    "smartrecruiters:SAPITBusinessSysteme:744000165121459": {
+      "seen_at": "2026-12-03T20:04:18+00:00"
     },
     "smartrecruiters:ServiceNow:744000107369741": {
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -431401,8 +431425,8 @@
     "workday/ebay": "2026-12-03T09:50:27+00:00",
     "workday/expedia-group": "2026-11-20T08:30:32+00:00",
     "workday/hp": "2026-12-03T19:30:35+00:00",
-    "workday/hpe": "2026-12-03T18:20:29+00:00",
-    "workday/intel": "2026-12-03T18:20:29+00:00",
+    "workday/hpe": "2026-12-03T20:00:48+00:00",
+    "workday/intel": "2026-12-03T20:00:48+00:00",
     "workday/micron": "2026-12-03T18:30:46+00:00",
     "workday/northrop-grumman": "2026-12-03T19:00:42+00:00",
     "workday/nvidia": "2026-12-03T19:10:28+00:00",
