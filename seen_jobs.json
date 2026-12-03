@@ -51778,7 +51778,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 410,
+      "consecutive_failures": 411,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -51858,7 +51858,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-03T19:24:05+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -51870,7 +51873,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-03T19:24:05+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52140,7 +52146,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 401,
+      "consecutive_failures": 402,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -52442,20 +52448,14 @@
       "zero_since": null
     },
     "workday/salesforce": {
-      "consecutive_failures": 2,
-      "failing_since": "2026-12-03T16:14:46+00:00",
-      "last_error": "HTTP 429 from salesforce.wd12.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/siemens-healthineers": {
-      "consecutive_failures": 18,
-      "failing_since": "2026-12-02T11:44:00+00:00",
-      "last_error": "HTTP 429 from onehealthineers.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
-      "throttled": true,
-      "warned_failures": true,
+      "consecutive_failures": 0,
+      "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
     },
@@ -54496,8 +54496,8 @@
             "Peripheral",
             "GIRO"
           ],
-          "jobs": 202,
-          "matched": 93
+          "jobs": 203,
+          "matched": 94
         },
         "helcim.careers.hibob.com": {
           "companies": [
@@ -56288,7 +56288,6 @@
         16
       ],
       "greenhouse/gitlab": [
-        36,
         11,
         12,
         50,
@@ -56337,7 +56336,8 @@
         56,
         11,
         33,
-        1
+        1,
+        48
       ],
       "greenhouse/hootsuite": [
         3,
@@ -56999,7 +56999,6 @@
         44
       ],
       "greenhouse/stripe": [
-        4,
         31,
         35,
         5,
@@ -57048,7 +57047,8 @@
         16,
         23,
         58,
-        4
+        4,
+        20
       ],
       "greenhouse/tenstorrentuniversity": [
         11,
@@ -57507,7 +57507,6 @@
         0
       ],
       "lever/spotify": [
-        13,
         6,
         20,
         8,
@@ -57556,7 +57555,8 @@
         14,
         22,
         57,
-        40
+        40,
+        43
       ],
       "lever/tri": [
         5,
@@ -86162,6 +86162,9 @@
     "amazon:amazon:10619469": {
       "seen_at": "2026-12-02T20:33:48+00:00"
     },
+    "amazon:amazon:10619478": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "amazon:amazon:10619480": {
       "seen_at": "2026-12-02T21:06:57+00:00"
     },
@@ -86338,6 +86341,12 @@
     },
     "amazon:amazon:10620357": {
       "seen_at": "2026-12-03T19:14:03+00:00"
+    },
+    "amazon:amazon:10620361": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
+    "amazon:amazon:10620364": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "ashby:brainco:01260568-d527-4fa7-a1e8-ce842f8d720d": {
       "seen_at": "2026-10-26T04:06:13+00:00"
@@ -125832,6 +125841,9 @@
     },
     "eightfold:qualcomm:446722079654": {
       "seen_at": "2026-11-11T22:40:54+00:00"
+    },
+    "eightfold:qualcomm:446722080048": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "eightfold:qualcomm:446722080106": {
       "seen_at": "2026-11-17T09:06:35+00:00"
@@ -176676,6 +176688,7 @@
       "seen_at": "2026-12-01T00:53:45+00:00"
     },
     "github:vanshb03/Summer2027-Internships:02f4e59a-2b01-4795-b089-f130201b9407": {
+      "missing": "2026-12-03T19:24:06+00:00",
       "seen_at": "2026-11-05T09:16:09+00:00"
     },
     "github:vanshb03/Summer2027-Internships:0303d036-6ab0-4527-9783-90d7129930a7": {
@@ -179576,6 +179589,7 @@
       "seen_at": "2026-10-24T05:06:40+00:00"
     },
     "github:vanshb03/Summer2027-Internships:32f421e7-3a40-40a9-b990-f1e8fdf5d53e": {
+      "missing": "2026-12-03T19:24:06+00:00",
       "seen_at": "2026-11-11T05:55:44+00:00"
     },
     "github:vanshb03/Summer2027-Internships:3309ab7b-8c36-41af-92df-e0d053ebfc13": {
@@ -183740,6 +183754,9 @@
     "github:vanshb03/Summer2027-Internships:79062060-ff12-4f34-ab20-2732d63e8530": {
       "closed": "2026-11-09",
       "seen_at": "2026-10-21T19:36:49+00:00"
+    },
+    "github:vanshb03/Summer2027-Internships:790c126a-57b1-414e-bacf-f586089a9a43": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "github:vanshb03/Summer2027-Internships:792d00e7-fb85-4608-927a-695eb8ecfa2e": {
       "seen_at": "2026-11-04T00:16:44+00:00"
@@ -190109,6 +190126,7 @@
       "seen_at": "2026-10-26T17:07:13+00:00"
     },
     "github:vanshb03/Summer2027-Internships:e5b00713-78b1-4b64-ba8c-3768752e452e": {
+      "missing": "2026-12-03T19:24:06+00:00",
       "seen_at": "2026-11-06T15:16:05+00:00"
     },
     "github:vanshb03/Summer2027-Internships:e5c5246d-90c6-4621-9373-85a2907c27af": {
@@ -190777,6 +190795,7 @@
       "seen_at": "2026-11-05T16:17:19+00:00"
     },
     "github:vanshb03/Summer2027-Internships:f053d167-f4f4-4737-98e1-90a5dda77fc5": {
+      "missing": "2026-12-03T19:24:06+00:00",
       "seen_at": "2026-11-26T19:54:07+00:00"
     },
     "github:vanshb03/Summer2027-Internships:f063515f-f8d3-4852-861f-1b10df350fd2": {
@@ -200217,6 +200236,7 @@
       "seen_at": "2026-10-29T20:26:01+00:00"
     },
     "greenhouse:brex:8688112002": {
+      "missing": "2026-12-03T19:24:06+00:00",
       "seen_at": "2026-10-29T20:26:01+00:00"
     },
     "greenhouse:brex:8697069002": {
@@ -200722,6 +200742,7 @@
       "seen_at": "2026-10-28T17:27:18+00:00"
     },
     "greenhouse:brex:8923923002": {
+      "missing": "2026-12-03T19:24:06+00:00",
       "seen_at": "2026-10-29T20:46:45+00:00"
     },
     "greenhouse:brex:8924533002": {
@@ -216115,6 +216136,9 @@
     "greenhouse:elastic:8438487": {
       "seen_at": "2026-12-02T18:04:52+00:00"
     },
+    "greenhouse:elastic:8439174": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "greenhouse:figma:5364702004": {
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
@@ -217380,7 +217404,7 @@
       "seen_at": "2026-10-16T07:25:54+00:00"
     },
     "greenhouse:gitlab:8887265002": {
-      "missing": "2026-12-03T13:14:43+00:00",
+      "closed": "2026-12-03",
       "seen_at": "2026-10-16T07:15:43+00:00"
     },
     "greenhouse:gitlab:8887322002": {
@@ -221495,6 +221519,7 @@
       "seen_at": "2026-10-19T20:16:42+00:00"
     },
     "greenhouse:lyft:8743132002": {
+      "missing": "2026-12-03T19:24:06+00:00",
       "seen_at": "2026-10-23T20:46:11+00:00"
     },
     "greenhouse:lyft:8743231002": {
@@ -221577,6 +221602,7 @@
       "seen_at": "2026-11-01T11:24:58+00:00"
     },
     "greenhouse:lyft:8777403002": {
+      "missing": "2026-12-03T19:24:06+00:00",
       "seen_at": "2026-11-01T18:55:15+00:00"
     },
     "greenhouse:lyft:8779945002": {
@@ -234450,7 +234476,7 @@
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "greenhouse:stripe:7962437": {
-      "missing": "2026-12-03T13:14:43+00:00",
+      "closed": "2026-12-03",
       "seen_at": "2026-11-12T14:46:12+00:00"
     },
     "greenhouse:stripe:7964568": {
@@ -243087,6 +243113,9 @@
     },
     "jibe:careers.amd.com:106984": {
       "seen_at": "2026-12-03T19:14:03+00:00"
+    },
+    "jibe:careers.amd.com:106988": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "jibe:careers.amd.com:107148": {
       "seen_at": "2026-12-02T23:04:17+00:00"
@@ -253872,7 +253901,7 @@
       "seen_at": "2026-10-06T13:04:53+00:00"
     },
     "lever:spotify:73a83f73-2f59-4c82-bac3-7dfc5d3355ad": {
-      "missing": "2026-12-03T13:23:06+00:00",
+      "closed": "2026-12-03",
       "seen_at": "2026-10-21T08:06:10+00:00"
     },
     "lever:spotify:77d3435e-569e-4644-876d-afc960da8d0a": {
@@ -263642,6 +263671,9 @@
     "oracle:honeywell:162319": {
       "seen_at": "2026-11-25T13:34:10+00:00"
     },
+    "oracle:honeywell:162323": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "oracle:honeywell:162324": {
       "seen_at": "2026-11-24T16:54:54+00:00"
     },
@@ -264187,6 +264219,9 @@
     },
     "oracle:honeywell:162716": {
       "seen_at": "2026-12-03T17:24:31+00:00"
+    },
+    "oracle:honeywell:162717": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "oracle:honeywell:162722": {
       "seen_at": "2026-11-20T16:04:46+00:00"
@@ -291686,6 +291721,7 @@
       "seen_at": "2026-11-09T14:56:45+00:00"
     },
     "smartrecruiters:Intuitive:744000160658928": {
+      "missing": "2026-12-03T19:24:06+00:00",
       "seen_at": "2026-11-09T16:18:20+00:00"
     },
     "smartrecruiters:Intuitive:744000160661109": {
@@ -291760,6 +291796,7 @@
       "seen_at": "2026-11-09T21:26:35+00:00"
     },
     "smartrecruiters:Intuitive:744000160733537": {
+      "missing": "2026-12-03T19:24:06+00:00",
       "seen_at": "2026-11-09T21:55:45+00:00"
     },
     "smartrecruiters:Intuitive:744000160737230": {
@@ -405674,6 +405711,9 @@
     "workday:onehealthineers:R-31835": {
       "seen_at": "2026-11-10T20:46:44+00:00"
     },
+    "workday:onehealthineers:R-31836": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "workday:onehealthineers:R-31845": {
       "seen_at": "2026-11-06T13:46:15+00:00"
     },
@@ -405905,6 +405945,9 @@
     "workday:onehealthineers:R-32225": {
       "seen_at": "2026-11-25T05:13:55+00:00"
     },
+    "workday:onehealthineers:R-32232": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "workday:onehealthineers:R-32236": {
       "seen_at": "2026-12-01T10:13:26+00:00"
     },
@@ -405946,6 +405989,9 @@
     },
     "workday:onehealthineers:R-32329": {
       "seen_at": "2026-12-02T03:44:53+00:00"
+    },
+    "workday:onehealthineers:R-32409": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "workday:paypal:R0134048": {
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -410541,6 +410587,9 @@
     "workday:salesforce:JR358577": {
       "seen_at": "2026-10-06T20:14:42+00:00"
     },
+    "workday:salesforce:JR358659": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "workday:salesforce:JR358664": {
       "seen_at": "2026-12-02T23:54:13+00:00"
     },
@@ -410970,6 +411019,9 @@
     },
     "workday:salesforce:JR362015": {
       "seen_at": "2026-11-30T21:04:32+00:00"
+    },
+    "workday:salesforce:JR362025": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "workday:salesforce:JR362026": {
       "seen_at": "2026-11-12T16:36:28+00:00"
@@ -413870,6 +413922,9 @@
     "workday:salesforce:JR366726": {
       "seen_at": "2026-11-03T12:35:52+00:00"
     },
+    "workday:salesforce:JR366732": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "workday:salesforce:JR366733": {
       "seen_at": "2026-11-12T13:56:20+00:00"
     },
@@ -414276,6 +414331,12 @@
     "workday:salesforce:JR367495": {
       "seen_at": "2026-11-23T21:23:38+00:00"
     },
+    "workday:salesforce:JR367505": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
+    "workday:salesforce:JR367506": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "workday:salesforce:JR367508": {
       "seen_at": "2026-11-05T20:16:07+00:00"
     },
@@ -414362,6 +414423,9 @@
     },
     "workday:salesforce:JR367650": {
       "seen_at": "2026-11-10T21:34:49+00:00"
+    },
+    "workday:salesforce:JR367651": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "workday:salesforce:JR367653": {
       "seen_at": "2026-11-10T05:25:58+00:00"
@@ -414844,6 +414908,9 @@
     "workday:salesforce:JR368405": {
       "seen_at": "2026-12-02T01:13:22+00:00"
     },
+    "workday:salesforce:JR368431": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "workday:salesforce:JR368433": {
       "seen_at": "2026-11-19T17:04:44+00:00"
     },
@@ -415291,6 +415358,9 @@
     "workday:salesforce:JR369106": {
       "seen_at": "2026-11-27T10:33:34+00:00"
     },
+    "workday:salesforce:JR369119": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "workday:salesforce:JR369122": {
       "seen_at": "2026-11-25T20:23:59+00:00"
     },
@@ -415305,6 +415375,9 @@
     },
     "workday:salesforce:JR369134": {
       "seen_at": "2026-11-27T18:09:57+00:00"
+    },
+    "workday:salesforce:JR369136": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "workday:salesforce:JR369137": {
       "seen_at": "2026-12-01T04:04:03+00:00"
@@ -415402,6 +415475,9 @@
     "workday:salesforce:JR369363": {
       "seen_at": "2026-11-25T20:23:59+00:00"
     },
+    "workday:salesforce:JR369366": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "workday:salesforce:JR369370": {
       "seen_at": "2026-11-30T18:53:35+00:00"
     },
@@ -415482,6 +415558,9 @@
     },
     "workday:salesforce:JR369472": {
       "seen_at": "2026-11-24T19:05:00+00:00"
+    },
+    "workday:salesforce:JR369486": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "workday:salesforce:JR369501": {
       "seen_at": "2026-11-25T10:42:46+00:00"
@@ -415593,6 +415672,9 @@
     },
     "workday:salesforce:JR369715": {
       "seen_at": "2026-11-27T10:33:34+00:00"
+    },
+    "workday:salesforce:JR369721": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "workday:salesforce:JR369729": {
       "seen_at": "2026-12-02T09:52:42+00:00"
@@ -415708,6 +415790,12 @@
     "workday:salesforce:JR369946": {
       "seen_at": "2026-12-01T14:34:28+00:00"
     },
+    "workday:salesforce:JR369961": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
+    "workday:salesforce:JR369976": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "workday:salesforce:JR369978": {
       "seen_at": "2026-12-02T23:54:13+00:00"
     },
@@ -415716,6 +415804,9 @@
     },
     "workday:salesforce:JR369993": {
       "seen_at": "2026-12-01T19:24:11+00:00"
+    },
+    "workday:salesforce:JR370059": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "workday:salesforce:JR370061": {
       "seen_at": "2026-12-02T06:26:31+00:00"
@@ -415732,11 +415823,23 @@
     "workday:salesforce:JR370101": {
       "seen_at": "2026-12-02T16:44:49+00:00"
     },
+    "workday:salesforce:JR370107": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "workday:salesforce:JR370166": {
       "seen_at": "2026-12-02T21:53:02+00:00"
     },
+    "workday:salesforce:JR370346": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
     "workday:salesforce:JR370358": {
       "seen_at": "2026-12-03T12:14:52+00:00"
+    },
+    "workday:salesforce:JR370362": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
+    },
+    "workday:salesforce:JR370364": {
+      "seen_at": "2026-12-03T19:24:06+00:00"
     },
     "workday:snapchat:H126SWEE3": {
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -431143,8 +431246,8 @@
     "workday/nvidia": "2026-12-03T19:10:28+00:00",
     "workday/paypal": "2026-12-03T18:40:28+00:00",
     "workday/rbc": "2026-12-03T18:10:27+00:00",
-    "workday/salesforce": "2026-12-03T17:40:51+00:00",
-    "workday/siemens-healthineers": "2026-12-03T17:40:51+00:00",
+    "workday/salesforce": "2026-12-03T19:20:28+00:00",
+    "workday/siemens-healthineers": "2026-12-03T19:20:28+00:00",
     "workday/snap": "2026-12-03T18:50:26+00:00",
     "workday/td": "2026-12-03T18:00:53+00:00",
     "workday/workday": "2026-12-03T09:50:27+00:00",
