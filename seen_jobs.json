@@ -52064,7 +52064,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 463,
+      "consecutive_failures": 464,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -52144,7 +52144,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-04T04:13:45+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52156,10 +52159,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-04T04:04:14+00:00",
-      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52429,7 +52429,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 454,
+      "consecutive_failures": 455,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -52599,7 +52599,7 @@
       "zero_since": null
     },
     "workday/becton-dickinson": {
-      "consecutive_failures": 4,
+      "consecutive_failures": 5,
       "failing_since": "2026-12-03T20:53:22+00:00",
       "last_error": "HTTP 429 from bdx.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -52734,7 +52734,7 @@
       "zero_since": null
     },
     "workday/siemens-healthineers": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-12-04T02:33:37+00:00",
       "last_error": "HTTP 429 from onehealthineers.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -53223,7 +53223,7 @@
         "status": "paused"
       }
     },
-    "auto_sources_checked": "2026-12-03T04:04:32+00:00",
+    "auto_sources_checked": "2026-12-04T04:13:45+00:00",
     "dashboard_built_at": "2026-12-04T04:04:14+00:00",
     "discovery": {
       "candidates": {
@@ -56429,10 +56429,6 @@
         58
       ],
       "greenhouse/brex": [
-        51,
-        51,
-        51,
-        51,
         11,
         1,
         1,
@@ -56478,7 +56474,11 @@
         1,
         8,
         1,
-        18
+        18,
+        30,
+        30,
+        30,
+        30
       ],
       "greenhouse/chime": [
         15,
@@ -57350,7 +57350,6 @@
         3
       ],
       "greenhouse/pinterest": [
-        25,
         0,
         19,
         48,
@@ -57399,7 +57398,8 @@
         3,
         50,
         10,
-        10
+        10,
+        3
       ],
       "greenhouse/reddit": [
         7,
@@ -58805,8 +58805,6 @@
         0
       ],
       "smartrecruiters/RenesasElectronics": [
-        20,
-        0,
         36,
         56,
         33,
@@ -58854,7 +58852,9 @@
         8,
         35,
         20,
-        35
+        35,
+        50,
+        23
       ],
       "smartrecruiters/SAPITBusinessSysteme": [
         6,
@@ -120172,7 +120172,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790301384078": {
-      "missing": "2026-12-04T03:53:22+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790301385075": {
@@ -121998,7 +121997,6 @@
       "seen_at": "2026-10-16T01:46:30+00:00"
     },
     "eightfold:netflix:790318993870": {
-      "missing": "2026-12-04T03:53:22+00:00",
       "seen_at": "2026-10-16T14:16:10+00:00"
     },
     "eightfold:netflix:790318993874": {
@@ -122215,11 +122213,9 @@
       "seen_at": "2026-10-29T17:26:26+00:00"
     },
     "eightfold:netflix:790319216322": {
-      "missing": "2026-12-04T03:53:22+00:00",
       "seen_at": "2026-10-29T17:26:26+00:00"
     },
     "eightfold:netflix:790319216323": {
-      "missing": "2026-12-04T03:53:22+00:00",
       "seen_at": "2026-10-29T17:26:26+00:00"
     },
     "eightfold:netflix:790319229344": {
@@ -122241,7 +122237,6 @@
       "seen_at": "2026-11-19T18:13:37+00:00"
     },
     "eightfold:netflix:790319242363": {
-      "missing": "2026-12-04T03:53:22+00:00",
       "seen_at": "2026-10-29T18:07:53+00:00"
     },
     "eightfold:netflix:790319246162": {
@@ -122423,7 +122418,6 @@
       "seen_at": "2026-11-10T05:25:58+00:00"
     },
     "eightfold:netflix:790319431097": {
-      "missing": "2026-12-04T03:53:22+00:00",
       "seen_at": "2026-11-10T07:36:18+00:00"
     },
     "eightfold:netflix:790319431251": {
@@ -122609,6 +122603,7 @@
       "seen_at": "2026-11-18T01:26:39+00:00"
     },
     "eightfold:netflix:790319564319": {
+      "missing": "2026-12-04T04:13:45+00:00",
       "seen_at": "2026-11-18T02:56:06+00:00"
     },
     "eightfold:netflix:790319566987": {
@@ -192350,6 +192345,7 @@
       "seen_at": "2026-10-26T12:16:26+00:00"
     },
     "github:vanshb03/Summer2027-Internships:ee2fc443-9ed2-4774-82bd-b152a8bd2a9f": {
+      "missing": "2026-12-04T04:13:45+00:00",
       "seen_at": "2026-11-12T08:25:52+00:00"
     },
     "github:vanshb03/Summer2027-Internships:ee33aca1-6cec-4acb-bc73-432c3e40b353": {
@@ -195914,6 +195910,7 @@
       "seen_at": "2026-10-18T06:35:39+00:00"
     },
     "greenhouse:airbnb:8141266": {
+      "missing": "2026-12-04T04:13:45+00:00",
       "seen_at": "2026-10-18T13:25:51+00:00"
     },
     "greenhouse:airbnb:8141377": {
@@ -201787,19 +201784,19 @@
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "greenhouse:brex:8477485002": {
-      "missing": "2026-12-03T22:04:43+00:00",
+      "closed": "2026-12-03",
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "greenhouse:brex:8477492002": {
-      "missing": "2026-12-03T22:04:43+00:00",
+      "closed": "2026-12-03",
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "greenhouse:brex:8477507002": {
-      "missing": "2026-12-03T22:04:43+00:00",
+      "closed": "2026-12-03",
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "greenhouse:brex:8477508002": {
-      "missing": "2026-12-03T22:04:43+00:00",
+      "closed": "2026-12-03",
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "greenhouse:brex:8502529002": {
@@ -229126,7 +229123,7 @@
       "seen_at": "2026-10-30T18:57:54+00:00"
     },
     "greenhouse:pinterest:7838577": {
-      "missing": "2026-12-03T22:04:43+00:00",
+      "closed": "2026-12-03",
       "seen_at": "2026-11-30T17:34:05+00:00"
     },
     "greenhouse:pinterest:7838591": {
@@ -229204,6 +229201,7 @@
       "seen_at": "2026-11-23T01:33:15+00:00"
     },
     "greenhouse:pinterest:8016642": {
+      "missing": "2026-12-04T04:13:45+00:00",
       "seen_at": "2026-11-21T10:42:36+00:00"
     },
     "greenhouse:pinterest:8016646": {
@@ -248821,6 +248819,9 @@
     },
     "jibe:careers.amd.com:97473": {
       "seen_at": "2026-11-16T18:18:18+00:00"
+    },
+    "jibe:careers.amd.com:97474": {
+      "seen_at": "2026-12-04T04:13:45+00:00"
     },
     "jibe:careers.amd.com:97477": {
       "seen_at": "2026-11-16T16:56:56+00:00"
@@ -291573,6 +291574,12 @@
     "smartrecruiters:BoschGroup:744000165163529": {
       "seen_at": "2026-12-04T03:34:06+00:00"
     },
+    "smartrecruiters:BoschGroup:744000165165199": {
+      "seen_at": "2026-12-04T04:13:45+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000165165269": {
+      "seen_at": "2026-12-04T04:13:45+00:00"
+    },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -298441,7 +298448,7 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000155338899": {
-      "missing": "2026-12-03T22:04:43+00:00",
+      "closed": "2026-12-03",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000155341119": {
@@ -299428,7 +299435,7 @@
       "seen_at": "2026-11-10T14:36:27+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000160934489": {
-      "missing": "2026-12-03T22:04:43+00:00",
+      "closed": "2026-12-03",
       "seen_at": "2026-11-10T17:27:56+00:00"
     },
     "smartrecruiters:RenesasElectronics:744000160944459": {
@@ -414128,9 +414135,6 @@
     "workday:salesforce:JR361408": {
       "seen_at": "2026-11-05T21:16:43+00:00"
     },
-    "workday:salesforce:JR361417": {
-      "seen_at": "2026-10-05T04:13:24+00:00"
-    },
     "workday:salesforce:JR361423": {
       "seen_at": "2026-10-06T17:34:57+00:00"
     },
@@ -434511,7 +434515,7 @@
   "polling": {
     "workday/adobe": "2026-12-04T03:10:25+00:00",
     "workday/autodesk": "2026-12-04T03:40:26+00:00",
-    "workday/becton-dickinson": "2026-12-04T02:30:35+00:00",
+    "workday/becton-dickinson": "2026-12-04T04:10:36+00:00",
     "workday/boeing": "2026-12-04T04:00:48+00:00",
     "workday/cibc": "2026-12-04T03:00:36+00:00",
     "workday/cisco": "2026-12-04T03:40:26+00:00",
@@ -434528,7 +434532,7 @@
     "workday/paypal": "2026-12-04T03:50:25+00:00",
     "workday/rbc": "2026-12-04T03:00:36+00:00",
     "workday/salesforce": "2026-12-04T02:40:30+00:00",
-    "workday/siemens-healthineers": "2026-12-04T02:30:35+00:00",
+    "workday/siemens-healthineers": "2026-12-04T04:10:36+00:00",
     "workday/snap": "2026-12-04T03:50:25+00:00",
     "workday/td": "2026-12-04T02:50:28+00:00",
     "workday/workday": "2026-12-04T00:40:35+00:00",
