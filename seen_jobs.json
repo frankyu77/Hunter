@@ -52053,7 +52053,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 459,
+      "consecutive_failures": 460,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -52133,7 +52133,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-04T03:34:06+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52415,7 +52418,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 450,
+      "consecutive_failures": 451,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -52561,7 +52564,10 @@
       "zero_since": null
     },
     "workable/bask-health-1": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-04T03:34:06+00:00",
+      "last_error": "HTTP 429 from apply.workable.com: Too many requests. Access is temporarily blocked. Please try again later.",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52678,10 +52684,7 @@
       "zero_since": null
     },
     "workday/micron": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-04T01:53:35+00:00",
-      "last_error": "HTTP 429 from micron.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -121480,7 +121483,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318412767": {
-      "missing": "2026-12-04T03:24:04+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318418736": {
@@ -194938,9 +194940,11 @@
       "seen_at": "2026-11-01T00:06:48+00:00"
     },
     "greenhouse:affirm:7981723003": {
+      "missing": "2026-12-04T03:34:06+00:00",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "greenhouse:affirm:7981725003": {
+      "missing": "2026-12-04T03:34:06+00:00",
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "greenhouse:affirm:7984707003": {
@@ -257786,10 +257790,6 @@
     "oracle:dell:300195": {
       "seen_at": "2026-10-16T04:55:58+00:00"
     },
-    "oracle:dell:300198": {
-      "missing": "2026-10-20T21:26:36+00:00",
-      "seen_at": "2026-10-05T03:33:25+00:00"
-    },
     "oracle:dell:300202": {
       "seen_at": "2026-11-05T12:06:36+00:00"
     },
@@ -291505,6 +291505,9 @@
     },
     "smartrecruiters:BoschGroup:744000165162629": {
       "seen_at": "2026-12-04T03:13:48+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000165163529": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
     },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
@@ -377590,9 +377593,6 @@
     "workday:micron:JR106394": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
-    "workday:micron:JR106405": {
-      "seen_at": "2026-10-05T03:33:25+00:00"
-    },
     "workday:micron:JR106408": {
       "seen_at": "2026-10-23T06:46:16+00:00"
     },
@@ -378314,6 +378314,9 @@
     "workday:micron:JR110012": {
       "seen_at": "2026-11-25T01:54:09+00:00"
     },
+    "workday:micron:JR110069": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
+    },
     "workday:micron:JR110080": {
       "seen_at": "2026-10-25T04:45:34+00:00"
     },
@@ -378486,6 +378489,9 @@
     "workday:micron:JR111175": {
       "seen_at": "2026-11-16T13:16:57+00:00"
     },
+    "workday:micron:JR111189": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
+    },
     "workday:micron:JR111197": {
       "seen_at": "2026-10-06T05:04:12+00:00"
     },
@@ -378580,6 +378586,9 @@
     "workday:micron:JR111901": {
       "seen_at": "2026-10-21T10:07:02+00:00"
     },
+    "workday:micron:JR111925": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
+    },
     "workday:micron:JR111940": {
       "closed": "2026-10-14",
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -378622,6 +378631,9 @@
     },
     "workday:micron:JR112185": {
       "seen_at": "2026-10-05T16:13:59+00:00"
+    },
+    "workday:micron:JR112190": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
     },
     "workday:micron:JR112197": {
       "seen_at": "2026-10-07T08:14:15+00:00"
@@ -379245,6 +379257,9 @@
     },
     "workday:micron:JR113646": {
       "seen_at": "2026-10-14T03:36:21+00:00"
+    },
+    "workday:micron:JR113651": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
     },
     "workday:micron:JR113654": {
       "seen_at": "2026-11-13T05:26:02+00:00"
@@ -380933,8 +380948,14 @@
     "workday:micron:JR115262": {
       "seen_at": "2026-10-19T06:06:17+00:00"
     },
+    "workday:micron:JR115269": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
+    },
     "workday:micron:JR115271": {
       "seen_at": "2026-11-02T07:25:35+00:00"
+    },
+    "workday:micron:JR115272": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
     },
     "workday:micron:JR115273": {
       "seen_at": "2026-10-19T07:25:32+00:00"
@@ -382584,6 +382605,9 @@
     "workday:micron:JR117359": {
       "seen_at": "2026-11-11T05:35:22+00:00"
     },
+    "workday:micron:JR117360": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
+    },
     "workday:micron:JR117361": {
       "seen_at": "2026-11-12T15:26:54+00:00"
     },
@@ -382980,6 +383004,9 @@
     "workday:micron:JR117956": {
       "seen_at": "2026-11-23T13:44:23+00:00"
     },
+    "workday:micron:JR117962": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
+    },
     "workday:micron:JR117964": {
       "seen_at": "2026-12-01T01:23:40+00:00"
     },
@@ -383046,6 +383073,12 @@
     "workday:micron:JR118068": {
       "seen_at": "2026-11-24T10:53:54+00:00"
     },
+    "workday:micron:JR118073": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
+    },
+    "workday:micron:JR118074": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
+    },
     "workday:micron:JR118081": {
       "seen_at": "2026-11-20T00:14:06+00:00"
     },
@@ -383057,6 +383090,9 @@
     },
     "workday:micron:JR118100": {
       "seen_at": "2026-11-24T09:14:13+00:00"
+    },
+    "workday:micron:JR118101": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
     },
     "workday:micron:JR118102": {
       "seen_at": "2026-11-20T00:14:06+00:00"
@@ -383117,6 +383153,9 @@
     },
     "workday:micron:JR118172": {
       "seen_at": "2026-11-24T10:53:54+00:00"
+    },
+    "workday:micron:JR118176": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
     },
     "workday:micron:JR118194": {
       "seen_at": "2026-11-25T21:13:33+00:00"
@@ -383463,6 +383502,9 @@
     "workday:micron:JR118785": {
       "seen_at": "2026-12-01T19:55:02+00:00"
     },
+    "workday:micron:JR118788": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
+    },
     "workday:micron:JR118793": {
       "seen_at": "2026-11-30T22:05:18+00:00"
     },
@@ -383633,6 +383675,9 @@
     },
     "workday:micron:JR119587": {
       "seen_at": "2026-12-03T22:53:54+00:00"
+    },
+    "workday:micron:JR119592": {
+      "seen_at": "2026-12-04T03:34:06+00:00"
     },
     "workday:micron:JR57804": {
       "seen_at": "2026-11-05T00:45:52+00:00"
@@ -386556,10 +386601,6 @@
     },
     "workday:ngc:R10254273": {
       "seen_at": "2026-10-16T16:36:41+00:00"
-    },
-    "workday:ngc:R10254275": {
-      "closed": "2026-10-06",
-      "seen_at": "2026-10-05T03:33:25+00:00"
     },
     "workday:ngc:R10254278": {
       "seen_at": "2026-10-05T03:52:57+00:00"
@@ -434436,7 +434477,7 @@
     "workday/hp": "2026-12-04T03:10:25+00:00",
     "workday/hpe": "2026-12-04T03:20:25+00:00",
     "workday/intel": "2026-12-04T03:20:25+00:00",
-    "workday/micron": "2026-12-04T01:50:26+00:00",
+    "workday/micron": "2026-12-04T03:30:39+00:00",
     "workday/northrop-grumman": "2026-12-04T02:20:26+00:00",
     "workday/nvidia": "2026-12-04T02:50:28+00:00",
     "workday/paypal": "2026-12-04T02:10:26+00:00",
