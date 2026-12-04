@@ -52108,7 +52108,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 502,
+      "consecutive_failures": 503,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -52194,7 +52194,10 @@
       "zero_since": null
     },
     "eightfold/qualcomm": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-04T10:33:52+00:00",
+      "last_error": "HTTP 429 from qualcomm.eightfold.ai: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52470,7 +52473,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 493,
+      "consecutive_failures": 494,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -52718,7 +52721,7 @@
       "zero_since": null
     },
     "workday/intel": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-12-04T09:21:16+00:00",
       "last_error": "HTTP 429 from intel.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -107576,9 +107579,6 @@
     "eightfold:microsoft:1970393556982045": {
       "seen_at": "2026-10-07T22:04:38+00:00"
     },
-    "eightfold:microsoft:1970393556982049": {
-      "seen_at": "2026-10-05T10:23:22+00:00"
-    },
     "eightfold:microsoft:1970393556982059": {
       "seen_at": "2026-10-22T04:16:18+00:00"
     },
@@ -108476,9 +108476,6 @@
     "eightfold:microsoft:1970393557001463": {
       "seen_at": "2026-10-06T15:34:14+00:00"
     },
-    "eightfold:microsoft:1970393557001497": {
-      "seen_at": "2026-10-05T10:23:22+00:00"
-    },
     "eightfold:microsoft:1970393557001498": {
       "seen_at": "2026-10-08T21:56:05+00:00"
     },
@@ -109204,9 +109201,6 @@
     },
     "eightfold:microsoft:1970393557019519": {
       "seen_at": "2026-10-05T17:13:32+00:00"
-    },
-    "eightfold:microsoft:1970393557020510": {
-      "seen_at": "2026-10-05T10:23:22+00:00"
     },
     "eightfold:microsoft:1970393557020751": {
       "seen_at": "2026-10-07T07:43:56+00:00"
@@ -121580,7 +121574,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790318405856": {
-      "missing": "2026-12-04T10:23:16+00:00",
       "seen_at": "2026-11-17T17:57:53+00:00"
     },
     "eightfold:netflix:790318406760": {
@@ -122030,7 +122023,6 @@
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
     "eightfold:netflix:790318922379": {
-      "missing": "2026-12-04T10:23:16+00:00",
       "seen_at": "2026-10-15T12:46:15+00:00"
     },
     "eightfold:netflix:790318927263": {
@@ -122091,7 +122083,6 @@
       "seen_at": "2026-10-16T20:36:36+00:00"
     },
     "eightfold:netflix:790318998945": {
-      "missing": "2026-12-04T10:23:16+00:00",
       "seen_at": "2026-11-13T21:38:47+00:00"
     },
     "eightfold:netflix:790318999845": {
@@ -122372,7 +122363,6 @@
       "seen_at": "2026-11-18T17:37:22+00:00"
     },
     "eightfold:netflix:790319295260": {
-      "missing": "2026-12-04T10:23:16+00:00",
       "seen_at": "2026-11-10T22:16:26+00:00"
     },
     "eightfold:netflix:790319298863": {
@@ -122515,7 +122505,6 @@
       "seen_at": "2026-11-10T12:25:52+00:00"
     },
     "eightfold:netflix:790319438097": {
-      "missing": "2026-12-04T10:23:16+00:00",
       "seen_at": "2026-11-18T12:46:43+00:00"
     },
     "eightfold:netflix:790319438107": {
@@ -207100,6 +207089,7 @@
       "seen_at": "2026-11-24T00:24:59+00:00"
     },
     "greenhouse:coinbase:8414888": {
+      "missing": "2026-12-04T10:33:53+00:00",
       "seen_at": "2026-11-25T21:13:33+00:00"
     },
     "greenhouse:coinbase:8414893": {
@@ -322551,6 +322541,7 @@
       "seen_at": "2026-11-18T15:27:50+00:00"
     },
     "tiktok:tiktok:7709548369753311541": {
+      "missing": "2026-12-04T10:33:53+00:00",
       "seen_at": "2026-11-18T16:49:35+00:00"
     },
     "tiktok:tiktok:7709668540185856261": {
@@ -435312,8 +435303,8 @@
     "workday/ebay": "2026-12-04T00:40:35+00:00",
     "workday/expedia-group": "2026-11-20T08:30:32+00:00",
     "workday/hp": "2026-12-04T10:20:25+00:00",
-    "workday/hpe": "2026-12-04T09:18:08+00:00",
-    "workday/intel": "2026-12-04T09:18:08+00:00",
+    "workday/hpe": "2026-12-04T10:30:30+00:00",
+    "workday/intel": "2026-12-04T10:30:30+00:00",
     "workday/micron": "2026-12-04T09:18:08+00:00",
     "workday/northrop-grumman": "2026-12-04T09:30:39+00:00",
     "workday/nvidia": "2026-12-04T10:20:25+00:00",
