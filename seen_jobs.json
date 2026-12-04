@@ -52185,7 +52185,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 543,
+      "consecutive_failures": 544,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -52265,7 +52265,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-04T17:23:36+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52277,10 +52280,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-04T17:13:42+00:00",
-      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52550,7 +52550,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 534,
+      "consecutive_failures": 535,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -52708,7 +52708,7 @@
       "zero_since": null
     },
     "workday/autodesk": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "failing_since": "2026-12-04T12:24:00+00:00",
       "last_error": "HTTP 429 from autodesk.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -52738,7 +52738,7 @@
       "zero_since": null
     },
     "workday/cisco": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "failing_since": "2026-12-04T12:24:00+00:00",
       "last_error": "HTTP 429 from cisco.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -87824,6 +87824,9 @@
     "amazon:amazon:10620930": {
       "seen_at": "2026-12-04T15:43:36+00:00"
     },
+    "amazon:amazon:10621010": {
+      "seen_at": "2026-12-04T17:23:37+00:00"
+    },
     "amazon:amazon:10621011": {
       "seen_at": "2026-12-04T16:43:24+00:00"
     },
@@ -95267,6 +95270,7 @@
       "seen_at": "2026-11-23T23:04:32+00:00"
     },
     "ashby:openai:9d54a8e7-295c-4827-b1f4-aaeb5abb5476": {
+      "missing": "2026-12-04T17:23:36+00:00",
       "seen_at": "2026-11-29T17:33:39+00:00"
     },
     "ashby:openai:9d9d9fba-e955-4c4d-8e6f-e7fc80d7a919": {
@@ -97742,6 +97746,7 @@
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "ashby:ramp:7c027757-24d8-49f4-90c1-ca3696d244a5": {
+      "missing": "2026-12-04T17:23:36+00:00",
       "seen_at": "2026-10-30T23:36:35+00:00"
     },
     "ashby:ramp:7c26780b-7923-42d5-8111-9825ff996966": {
@@ -98272,6 +98277,9 @@
     },
     "ashby:rivianvw.tech:30c3af69-2dfc-4224-9abc-b2d9c0c41048": {
       "seen_at": "2026-11-05T18:46:08+00:00"
+    },
+    "ashby:rivianvw.tech:313c9d01-8da3-4e23-b588-21095cc50c5c": {
+      "seen_at": "2026-12-04T17:23:37+00:00"
     },
     "ashby:rivianvw.tech:31405a2f-bf4e-427b-89fa-c9018e405d60": {
       "closed": "2026-11-06",
@@ -200750,6 +200758,9 @@
     "greenhouse:anthropic:5499991008": {
       "seen_at": "2026-12-03T09:23:49+00:00"
     },
+    "greenhouse:anthropic:5501861008": {
+      "seen_at": "2026-12-04T17:23:37+00:00"
+    },
     "greenhouse:anthropic:5502013008": {
       "seen_at": "2026-12-04T11:24:00+00:00"
     },
@@ -203063,6 +203074,7 @@
       "seen_at": "2026-11-15T17:05:52+00:00"
     },
     "greenhouse:brex:8814629002": {
+      "missing": "2026-12-04T17:23:36+00:00",
       "seen_at": "2026-11-15T17:05:52+00:00"
     },
     "greenhouse:brex:8815246002": {
@@ -215625,6 +215637,9 @@
     },
     "greenhouse:doordashusa:8444929": {
       "seen_at": "2026-12-04T05:53:21+00:00"
+    },
+    "greenhouse:doordashusa:8447195": {
+      "seen_at": "2026-12-04T17:23:37+00:00"
     },
     "greenhouse:dropbox:6330377": {
       "closed": "2026-11-16",
@@ -229397,7 +229412,6 @@
       "seen_at": "2026-10-16T21:16:27+00:00"
     },
     "greenhouse:okta:8289887": {
-      "closed": "2026-11-30",
       "seen_at": "2026-10-16T19:17:47+00:00"
     },
     "greenhouse:okta:8289910": {
@@ -232358,6 +232372,9 @@
     "greenhouse:riotgames:8412221": {
       "seen_at": "2026-11-24T04:53:53+00:00"
     },
+    "greenhouse:riotgames:8415158": {
+      "seen_at": "2026-12-04T17:23:37+00:00"
+    },
     "greenhouse:riotgames:8415160": {
       "seen_at": "2026-11-30T17:44:00+00:00"
     },
@@ -232774,6 +232791,9 @@
     "greenhouse:robinhood:8245932": {
       "closed": "2026-10-08",
       "seen_at": "2026-10-05T20:58:57+00:00"
+    },
+    "greenhouse:robinhood:8247333": {
+      "seen_at": "2026-12-04T17:23:37+00:00"
     },
     "greenhouse:robinhood:8248165": {
       "closed": "2026-11-16",
@@ -234109,6 +234129,7 @@
       "seen_at": "2026-12-03T17:24:31+00:00"
     },
     "greenhouse:roblox:8350312": {
+      "missing": "2026-12-04T17:23:36+00:00",
       "seen_at": "2026-11-09T22:16:31+00:00"
     },
     "greenhouse:roblox:8350721": {
@@ -237212,6 +237233,7 @@
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "greenhouse:stripe:7554002": {
+      "missing": "2026-12-04T17:23:36+00:00",
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "greenhouse:stripe:7557899": {
@@ -239456,7 +239478,6 @@
       "seen_at": "2026-11-12T22:36:29+00:00"
     },
     "greenhouse:stripe:8293768": {
-      "closed": "2026-11-10",
       "seen_at": "2026-11-10T22:07:04+00:00"
     },
     "greenhouse:stripe:8293770": {
@@ -251238,6 +251259,7 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "jibe:careers.docusign.com:30396": {
+      "missing": "2026-12-04T17:23:36+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "jibe:careers.docusign.com:30397": {
@@ -252031,7 +252053,6 @@
       "seen_at": "2026-12-03T09:53:44+00:00"
     },
     "jibe:careers.docusign.com:31092": {
-      "missing": "2026-12-04T17:13:43+00:00",
       "seen_at": "2026-11-19T17:04:44+00:00"
     },
     "jibe:careers.docusign.com:31093": {
@@ -254034,6 +254055,9 @@
     "lever:palantir:4c13fdb2-308e-4185-bb6b-105d7bf38d92": {
       "seen_at": "2026-10-31T18:46:07+00:00"
     },
+    "lever:palantir:4c956604-f861-4140-a7d2-3e39fc834c1c": {
+      "seen_at": "2026-12-04T17:23:37+00:00"
+    },
     "lever:palantir:4cba9c95-d16f-440d-83e7-2352480f689f": {
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
@@ -254430,6 +254454,9 @@
     "lever:palantir:afea07a8-2721-45e6-a9ca-6580f3f9783c": {
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
+    "lever:palantir:b0ae5f2e-ef97-437b-b2e1-a3098ecc154f": {
+      "seen_at": "2026-12-04T17:23:37+00:00"
+    },
     "lever:palantir:b0e1823a-fbe7-4c9d-a4d3-a1e738db2589": {
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
@@ -254634,7 +254661,6 @@
       "seen_at": "2026-11-03T00:45:59+00:00"
     },
     "lever:palantir:e2a3c133-7964-4e64-ba17-84a8b0b19506": {
-      "closed": "2026-12-03",
       "seen_at": "2026-11-01T21:35:23+00:00"
     },
     "lever:palantir:e47d4410-2542-47d8-b558-b5295fc28821": {
@@ -267902,6 +267928,9 @@
     },
     "oracle:honeywell:163256": {
       "seen_at": "2026-12-04T17:13:43+00:00"
+    },
+    "oracle:honeywell:163257": {
+      "seen_at": "2026-12-04T17:23:37+00:00"
     },
     "oracle:honeywell:163262": {
       "closed": "2026-12-02",
@@ -301546,6 +301575,12 @@
     },
     "smartrecruiters:RenesasElectronics:744000165298458": {
       "seen_at": "2026-12-04T17:13:43+00:00"
+    },
+    "smartrecruiters:RenesasElectronics:744000165299569": {
+      "seen_at": "2026-12-04T17:23:37+00:00"
+    },
+    "smartrecruiters:RenesasElectronics:744000165299999": {
+      "seen_at": "2026-12-04T17:23:37+00:00"
     },
     "smartrecruiters:SAPITBusinessSysteme:744000152628469": {
       "closed": "2026-11-20",
@@ -436015,11 +436050,11 @@
   },
   "polling": {
     "workday/adobe": "2026-12-04T16:40:28+00:00",
-    "workday/autodesk": "2026-12-04T15:40:25+00:00",
+    "workday/autodesk": "2026-12-04T17:20:31+00:00",
     "workday/becton-dickinson": "2026-12-04T16:10:26+00:00",
     "workday/boeing": "2026-12-04T16:00:44+00:00",
     "workday/cibc": "2026-12-04T16:30:35+00:00",
-    "workday/cisco": "2026-12-04T15:40:25+00:00",
+    "workday/cisco": "2026-12-04T17:20:31+00:00",
     "workday/clio": "2026-12-04T16:20:25+00:00",
     "workday/crowdstrike": "2026-11-27T17:50:25+00:00",
     "workday/ebay": "2026-12-04T10:50:24+00:00",
