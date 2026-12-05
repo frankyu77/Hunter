@@ -52735,7 +52735,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 730,
+      "consecutive_failures": 731,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -52815,7 +52815,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T23:54:33+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52827,7 +52830,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T23:54:33+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -53097,7 +53103,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 721,
+      "consecutive_failures": 722,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -53372,7 +53378,7 @@
       "zero_since": null
     },
     "workday/nvidia": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "failing_since": "2026-12-05T18:43:17+00:00",
       "last_error": "HTTP 429 from nvidia.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -54422,6 +54428,14 @@
           "jobs": 1,
           "matched": 0,
           "name": "Constant Contact"
+        },
+        "greenhouse/courierhealth": {
+          "boards": {
+            "{\"company\": \"courierhealth\", \"type\": \"greenhouse\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "Courier Health"
         },
         "greenhouse/cssmerge": {
           "boards": {
@@ -59404,7 +59418,6 @@
         11
       ],
       "greenhouse/samsara": [
-        52,
         53,
         53,
         53,
@@ -59448,6 +59461,7 @@
         44,
         14,
         14,
+        29,
         29,
         29,
         29,
@@ -154588,6 +154602,9 @@
       "closed": "2026-11-11",
       "seen_at": "2026-10-31T12:25:50+00:00"
     },
+    "github:SimplifyJobs/Summer2026-Internships:341ad57c-d6c1-47e3-97ae-3056b177f31e": {
+      "seen_at": "2026-12-05T23:54:34+00:00"
+    },
     "github:SimplifyJobs/Summer2026-Internships:341f7fcc-9bce-4098-8f9b-c5911777a66e": {
       "closed": "2026-11-09",
       "seen_at": "2026-11-03T23:36:06+00:00"
@@ -235224,7 +235241,7 @@
       "seen_at": "2026-11-06T02:16:11+00:00"
     },
     "greenhouse:samsara:8355097": {
-      "missing": "2026-12-05T17:52:34+00:00",
+      "closed": "2026-12-05",
       "seen_at": "2026-11-06T17:16:22+00:00"
     },
     "greenhouse:samsara:8355516": {
@@ -238059,9 +238076,6 @@
     },
     "greenhouse:stripe:8203216": {
       "seen_at": "2026-11-22T00:04:06+00:00"
-    },
-    "greenhouse:stripe:8203220": {
-      "seen_at": "2026-10-06T23:54:15+00:00"
     },
     "greenhouse:stripe:8203649": {
       "seen_at": "2026-11-20T14:55:54+00:00"
@@ -357020,9 +357034,6 @@
     "workday:globalhr:01879433": {
       "seen_at": "2026-10-14T15:17:10+00:00"
     },
-    "workday:globalhr:01879435": {
-      "seen_at": "2026-10-06T23:54:15+00:00"
-    },
     "workday:globalhr:01879437": {
       "seen_at": "2026-10-07T16:05:04+00:00"
     },
@@ -360440,9 +360451,6 @@
     },
     "workday:hp:3165593": {
       "seen_at": "2026-10-20T16:56:50+00:00"
-    },
-    "workday:hp:3165600": {
-      "seen_at": "2026-10-06T23:54:15+00:00"
     },
     "workday:hp:3165639": {
       "seen_at": "2026-11-10T07:48:36+00:00"
@@ -430656,7 +430664,7 @@
     "workday/intel": "2026-12-05T21:50:26+00:00",
     "workday/micron": "2026-12-05T22:00:33+00:00",
     "workday/northrop-grumman": "2026-12-05T22:20:25+00:00",
-    "workday/nvidia": "2026-12-05T21:20:33+00:00",
+    "workday/nvidia": "2026-12-05T23:51:23+00:00",
     "workday/paypal": "2026-12-05T19:30:38+00:00",
     "workday/rbc": "2026-12-05T23:40:26+00:00",
     "workday/salesforce": "2026-12-05T23:00:35+00:00",
