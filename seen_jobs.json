@@ -52702,7 +52702,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 651,
+      "consecutive_failures": 652,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -53064,7 +53064,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 642,
+      "consecutive_failures": 643,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -53354,11 +53354,11 @@
       "zero_since": null
     },
     "workday/rbc": {
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "failing_since": "2026-12-04T10:13:26+00:00",
       "last_error": "HTTP 429 from rbc.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
-      "warned_failures": false,
+      "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
@@ -54857,6 +54857,14 @@
           "jobs": 1,
           "matched": 0,
           "name": "Sympera AI"
+        },
+        "jibe/jobs.zs.com": {
+          "boards": {
+            "{\"company\": \"zs\", \"host\": \"jobs.zs.com\", \"type\": \"jibe\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "ZS"
         },
         "jibe/se.jibeapply.com": {
           "boards": {
@@ -121699,7 +121707,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790301385075": {
-      "missing": "2026-12-05T10:43:01+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790301385076": {
@@ -122013,7 +122020,6 @@
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790315937597": {
-      "missing": "2026-12-05T10:43:01+00:00",
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
     "eightfold:netflix:790315962589": {
@@ -142572,6 +142578,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:a7b87475-1141-4285-a578-2143729a4704": {
       "seen_at": "2026-12-01T16:53:17+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:a7b8ce6f-6ca2-419c-a8b8-4f12b4328d68": {
+      "seen_at": "2026-12-05T10:53:19+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:a7c142e9-aed8-4191-ae81-16bfd8c59d8f": {
       "closed": "2026-10-19",
@@ -310544,6 +310553,9 @@
     "smartrecruiters:SAPITBusinessSysteme:744000165327119": {
       "seen_at": "2026-12-04T20:53:20+00:00"
     },
+    "smartrecruiters:SAPITBusinessSysteme:744000165380118": {
+      "seen_at": "2026-12-05T10:53:19+00:00"
+    },
     "smartrecruiters:ServiceNow:744000107369741": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
@@ -359979,9 +359991,6 @@
     "workday:globalhr:01880091": {
       "seen_at": "2026-10-07T16:25:49+00:00"
     },
-    "workday:globalhr:01880092": {
-      "seen_at": "2026-10-06T10:43:45+00:00"
-    },
     "workday:globalhr:01880095": {
       "seen_at": "2026-10-08T03:04:10+00:00"
     },
@@ -403813,9 +403822,6 @@
     "workday:nvidia:JR2024831": {
       "seen_at": "2026-10-31T16:56:03+00:00"
     },
-    "workday:nvidia:JR2024859": {
-      "seen_at": "2026-10-06T10:43:45+00:00"
-    },
     "workday:nvidia:JR2024865": {
       "seen_at": "2026-12-03T11:54:28+00:00"
     },
@@ -404284,9 +404290,6 @@
     "workday:nvidia:JR2026861": {
       "seen_at": "2026-10-23T07:45:58+00:00"
     },
-    "workday:nvidia:JR2026865": {
-      "seen_at": "2026-10-06T10:43:45+00:00"
-    },
     "workday:nvidia:JR2026869": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
@@ -404502,9 +404505,6 @@
     },
     "workday:nvidia:JR2027235": {
       "seen_at": "2026-10-16T17:07:00+00:00"
-    },
-    "workday:nvidia:JR2027241": {
-      "seen_at": "2026-10-06T10:43:45+00:00"
     },
     "workday:nvidia:JR2027260": {
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -434571,7 +434571,7 @@
     "workday/northrop-grumman": "2026-12-05T09:30:41+00:00",
     "workday/nvidia": "2026-12-05T08:57:03+00:00",
     "workday/paypal": "2026-12-05T08:10:28+00:00",
-    "workday/rbc": "2026-12-05T08:50:27+00:00",
+    "workday/rbc": "2026-12-05T10:50:27+00:00",
     "workday/salesforce": "2026-12-05T10:10:25+00:00",
     "workday/siemens-healthineers": "2026-12-05T10:00:34+00:00",
     "workday/snap": "2026-12-05T09:20:27+00:00",
