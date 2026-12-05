@@ -52702,7 +52702,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 633,
+      "consecutive_failures": 634,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -52782,7 +52782,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T08:03:53+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52794,7 +52797,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T08:03:53+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -53064,7 +53070,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 624,
+      "consecutive_failures": 625,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -53210,10 +53216,7 @@
       "zero_since": null
     },
     "workable/bask-health-1": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-05T07:53:15+00:00",
-      "last_error": "HTTP 429 from apply.workable.com: Too many requests. Access is temporarily blocked. Please try again later.",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -53227,7 +53230,10 @@
       "zero_since": null
     },
     "workday/autodesk": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T08:03:53+00:00",
+      "last_error": "HTTP 429 from autodesk.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -53260,7 +53266,10 @@
       "zero_since": null
     },
     "workday/cisco": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T08:03:53+00:00",
+      "last_error": "HTTP 429 from cisco.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -57017,7 +57026,8 @@
         1,
         34,
         40,
-        21
+        21,
+        28
       ],
       "ashby/notion": [
         2,
@@ -93428,7 +93438,7 @@
       "seen_at": "2026-12-05T01:14:03+00:00"
     },
     "ashby:linear:7ee0355b-85dd-4019-8e7f-8f3f38dc17cb": {
-      "missing": "2026-12-05T01:53:59+00:00",
+      "closed": "2026-12-05",
       "seen_at": "2026-11-06T16:58:39+00:00"
     },
     "ashby:linear:86abcce0-04b2-405c-9a8e-e0ca84813914": {
@@ -105332,10 +105342,6 @@
     "ashby:snowflake:f991db58-6bc1-40b2-a1b9-97d4d2b20a83": {
       "seen_at": "2026-11-23T01:33:15+00:00"
     },
-    "ashby:snowflake:f9adef6e-226a-45b1-9006-79b70ed22c84": {
-      "closed": "2026-11-16",
-      "seen_at": "2026-10-06T07:53:21+00:00"
-    },
     "ashby:snowflake:fa9a28cc-aae8-4604-b92d-c38d9faec89f": {
       "seen_at": "2026-11-18T19:02:06+00:00"
     },
@@ -108834,9 +108840,6 @@
     "eightfold:microsoft:1970393556960545": {
       "seen_at": "2026-12-02T02:23:44+00:00"
     },
-    "eightfold:microsoft:1970393556960691": {
-      "seen_at": "2026-10-06T08:03:45+00:00"
-    },
     "eightfold:microsoft:1970393556960947": {
       "seen_at": "2026-10-28T20:26:27+00:00"
     },
@@ -108944,9 +108947,6 @@
     },
     "eightfold:microsoft:1970393556971419": {
       "seen_at": "2026-10-23T16:47:21+00:00"
-    },
-    "eightfold:microsoft:1970393556971459": {
-      "seen_at": "2026-10-06T08:03:45+00:00"
     },
     "eightfold:microsoft:1970393556971514": {
       "seen_at": "2026-10-15T10:25:38+00:00"
@@ -110904,9 +110904,6 @@
     },
     "eightfold:microsoft:1970393557022963": {
       "seen_at": "2026-10-06T22:53:53+00:00"
-    },
-    "eightfold:microsoft:1970393557023004": {
-      "seen_at": "2026-10-06T07:53:21+00:00"
     },
     "eightfold:microsoft:1970393557023007": {
       "seen_at": "2026-11-12T10:17:12+00:00"
@@ -239710,9 +239707,6 @@
     "greenhouse:stripe:8238731": {
       "seen_at": "2026-12-01T17:14:24+00:00"
     },
-    "greenhouse:stripe:8238733": {
-      "seen_at": "2026-10-06T07:53:21+00:00"
-    },
     "greenhouse:stripe:8239006": {
       "seen_at": "2026-11-28T05:43:52+00:00"
     },
@@ -293674,6 +293668,21 @@
     "smartrecruiters:BoschGroup:744000165377078": {
       "seen_at": "2026-12-05T07:53:16+00:00"
     },
+    "smartrecruiters:BoschGroup:744000165377408": {
+      "seen_at": "2026-12-05T08:03:54+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000165377410": {
+      "seen_at": "2026-12-05T08:03:54+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000165377488": {
+      "seen_at": "2026-12-05T08:03:54+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000165377538": {
+      "seen_at": "2026-12-05T08:03:54+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000165377628": {
+      "seen_at": "2026-12-05T08:03:54+00:00"
+    },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
       "seen_at": "2026-10-08T06:46:23+00:00"
@@ -298352,30 +298361,38 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160643394": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160645039": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160645208": {
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160645359": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160645520": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160646119": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160648109": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160648454": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160648679": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160649385": {
@@ -298387,69 +298404,91 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160649909": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160649935": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160650767": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160651569": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160652254": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160652809": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160653439": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160654878": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160655850": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160656123": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160658984": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160659354": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160659459": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160660549": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160660741": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160660975": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160661249": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160661852": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160661871": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160663160": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160664279": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160664696": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160668730": {
@@ -298465,51 +298504,67 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160677312": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160677459": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160677969": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160678499": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160680290": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160680389": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160680779": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160681069": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160681580": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160681769": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160682711": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160683650": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160684410": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160685002": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160685279": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160686479": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160689930": {
@@ -298517,15 +298572,19 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160691960": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160693610": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160694609": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160695451": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160696244": {
@@ -298603,6 +298662,7 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160960769": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000160960999": {
@@ -298650,6 +298710,7 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000161179529": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000161329469": {
@@ -298703,6 +298764,7 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000161521750": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000161523041": {
@@ -298769,6 +298831,7 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000161877774": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000161878602": {
@@ -298776,6 +298839,7 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000161878709": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000161879279": {
@@ -298791,6 +298855,7 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000161897114": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000161898830": {
@@ -298948,6 +299013,7 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000162337339": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000162364801": {
@@ -298982,9 +299048,11 @@
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000162407064": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000162407819": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-11-19T20:03:44+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000162408928": {
@@ -299721,15 +299789,18 @@
       "seen_at": "2026-12-04T20:53:20+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000165332914": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-12-04T21:33:52+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000165333053": {
       "seen_at": "2026-12-04T21:33:52+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000165333220": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-12-04T21:33:52+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000165334139": {
+      "missing": "2026-12-05T08:03:54+00:00",
       "seen_at": "2026-12-04T21:33:52+00:00"
     },
     "smartrecruiters:NBCUniversal3:744000165338809": {
@@ -332371,9 +332442,6 @@
     "workday:boeing:JR2026522234": {
       "seen_at": "2026-11-10T19:17:04+00:00"
     },
-    "workday:boeing:JR2026522247": {
-      "seen_at": "2026-10-06T08:03:45+00:00"
-    },
     "workday:boeing:JR2026522260": {
       "seen_at": "2026-11-20T10:03:54+00:00"
     },
@@ -358839,12 +358907,6 @@
     "workday:globalhr:01877058": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
-    "workday:globalhr:01877062": {
-      "seen_at": "2026-10-06T08:03:45+00:00"
-    },
-    "workday:globalhr:01877063": {
-      "seen_at": "2026-10-06T08:03:45+00:00"
-    },
     "workday:globalhr:01877067": {
       "seen_at": "2026-10-15T10:16:15+00:00"
     },
@@ -359507,9 +359569,6 @@
     },
     "workday:globalhr:01879568": {
       "seen_at": "2026-10-08T20:57:26+00:00"
-    },
-    "workday:globalhr:01879579": {
-      "seen_at": "2026-10-06T07:53:21+00:00"
     },
     "workday:globalhr:01879587": {
       "seen_at": "2026-10-08T10:06:00+00:00"
@@ -363846,9 +363905,6 @@
     },
     "workday:hp:3168582": {
       "seen_at": "2026-10-21T10:55:37+00:00"
-    },
-    "workday:hp:3168596": {
-      "seen_at": "2026-10-06T08:03:45+00:00"
     },
     "workday:hp:3168598": {
       "seen_at": "2026-11-27T09:33:32+00:00"
@@ -378999,12 +379055,6 @@
     "workday:micron:JR108684": {
       "seen_at": "2026-11-05T08:45:55+00:00"
     },
-    "workday:micron:JR108685": {
-      "seen_at": "2026-10-06T07:53:21+00:00"
-    },
-    "workday:micron:JR108686": {
-      "seen_at": "2026-10-06T07:53:21+00:00"
-    },
     "workday:micron:JR108733": {
       "closed": "2026-10-15",
       "seen_at": "2026-10-14T15:17:10+00:00"
@@ -379386,9 +379436,6 @@
     },
     "workday:micron:JR110629": {
       "seen_at": "2026-11-02T20:45:57+00:00"
-    },
-    "workday:micron:JR110690": {
-      "seen_at": "2026-10-06T08:03:45+00:00"
     },
     "workday:micron:JR110694": {
       "seen_at": "2026-11-05T01:16:10+00:00"
@@ -380610,9 +380657,6 @@
     },
     "workday:micron:JR114125": {
       "seen_at": "2026-10-18T16:05:46+00:00"
-    },
-    "workday:micron:JR114127": {
-      "seen_at": "2026-10-06T07:53:21+00:00"
     },
     "workday:micron:JR114131": {
       "seen_at": "2026-10-14T01:36:24+00:00"
@@ -434670,11 +434714,11 @@
   },
   "polling": {
     "workday/adobe": "2026-12-05T07:30:32+00:00",
-    "workday/autodesk": "2026-12-05T06:40:28+00:00",
+    "workday/autodesk": "2026-12-05T08:00:38+00:00",
     "workday/becton-dickinson": "2026-12-05T07:00:35+00:00",
     "workday/boeing": "2026-12-05T06:50:24+00:00",
     "workday/cibc": "2026-12-05T07:20:28+00:00",
-    "workday/cisco": "2026-12-05T06:40:28+00:00",
+    "workday/cisco": "2026-12-05T08:00:38+00:00",
     "workday/clio": "2026-12-05T07:10:22+00:00",
     "workday/crowdstrike": "2026-11-27T17:50:25+00:00",
     "workday/ebay": "2026-12-05T06:40:28+00:00",
