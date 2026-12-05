@@ -52702,7 +52702,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 683,
+      "consecutive_failures": 684,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -52782,7 +52782,10 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T16:13:59+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52794,7 +52797,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-12-05T16:03:58+00:00",
       "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
       "throttled": true,
@@ -53067,7 +53070,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 674,
+      "consecutive_failures": 675,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -53219,7 +53222,7 @@
       "zero_since": null
     },
     "workday/adobe": {
-      "consecutive_failures": 7,
+      "consecutive_failures": 8,
       "failing_since": "2026-12-05T04:23:40+00:00",
       "last_error": "HTTP 429 from adobe.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -53357,7 +53360,7 @@
       "zero_since": null
     },
     "workday/rbc": {
-      "consecutive_failures": 17,
+      "consecutive_failures": 18,
       "failing_since": "2026-12-04T10:13:26+00:00",
       "last_error": "HTTP 429 from rbc.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -108511,9 +108514,6 @@
     "eightfold:microsoft:1970393556943807": {
       "seen_at": "2026-10-16T17:48:03+00:00"
     },
-    "eightfold:microsoft:1970393556943832": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
     "eightfold:microsoft:1970393556943955": {
       "seen_at": "2026-10-07T07:03:48+00:00"
     },
@@ -110446,9 +110446,6 @@
     },
     "eightfold:microsoft:1970393557016585": {
       "seen_at": "2026-10-15T06:26:19+00:00"
-    },
-    "eightfold:microsoft:1970393557016611": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
     },
     "eightfold:microsoft:1970393557016635": {
       "seen_at": "2026-10-08T08:36:05+00:00"
@@ -196859,6 +196856,9 @@
     "greenhouse:airbnb:7525479": {
       "seen_at": "2026-11-23T01:33:15+00:00"
     },
+    "greenhouse:airbnb:7528577": {
+      "seen_at": "2026-12-05T16:14:00+00:00"
+    },
     "greenhouse:airbnb:7532824": {
       "seen_at": "2026-11-25T20:44:03+00:00"
     },
@@ -197221,14 +197221,6 @@
     "greenhouse:airbnb:8250139": {
       "closed": "2026-10-16",
       "seen_at": "2026-10-07T21:14:24+00:00"
-    },
-    "greenhouse:airbnb:8257826": {
-      "closed": "2026-11-23",
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
-    "greenhouse:airbnb:8257855": {
-      "closed": "2026-10-14",
-      "seen_at": "2026-10-06T16:04:30+00:00"
     },
     "greenhouse:airbnb:8257909": {
       "seen_at": "2026-12-05T01:06:35+00:00"
@@ -233182,10 +233174,6 @@
     "greenhouse:robinhood:8258307": {
       "seen_at": "2026-10-07T08:53:54+00:00"
     },
-    "greenhouse:robinhood:8259035": {
-      "closed": "2026-11-19",
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
     "greenhouse:robinhood:8259431": {
       "closed": "2026-10-21",
       "seen_at": "2026-10-06T18:14:38+00:00"
@@ -233568,6 +233556,7 @@
       "seen_at": "2026-12-02T18:23:49+00:00"
     },
     "greenhouse:robinhood:8447266": {
+      "missing": "2026-12-05T16:14:00+00:00",
       "seen_at": "2026-12-04T22:43:42+00:00"
     },
     "greenhouse:robinhood:8447883": {
@@ -262009,9 +261998,6 @@
     "oracle:honeywell:159244": {
       "closed": "2026-10-15",
       "seen_at": "2026-10-14T00:15:59+00:00"
-    },
-    "oracle:honeywell:159245": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
     },
     "oracle:honeywell:159246": {
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -310121,6 +310107,9 @@
     "smartrecruiters:SAPITBusinessSysteme:744000165388629": {
       "seen_at": "2026-12-05T15:43:42+00:00"
     },
+    "smartrecruiters:SAPITBusinessSysteme:744000165389449": {
+      "seen_at": "2026-12-05T16:14:00+00:00"
+    },
     "smartrecruiters:ServiceNow:744000107369741": {
       "seen_at": "2026-10-08T06:46:23+00:00"
     },
@@ -331339,9 +331328,6 @@
     "workday:boeing:JR2026518588": {
       "seen_at": "2026-12-01T08:44:07+00:00"
     },
-    "workday:boeing:JR2026518589": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
     "workday:boeing:JR2026518596": {
       "seen_at": "2026-11-03T19:46:16+00:00"
     },
@@ -332938,9 +332924,6 @@
     },
     "workday:boeing:JR2026525474": {
       "seen_at": "2026-12-04T16:05:07+00:00"
-    },
-    "workday:boeing:JR2026525476": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
     },
     "workday:boeing:JR2026525484": {
       "seen_at": "2026-10-15T14:36:37+00:00"
@@ -337526,12 +337509,6 @@
     "workday:cibc:2619620": {
       "seen_at": "2026-12-04T14:54:36+00:00"
     },
-    "workday:cibc:2619636": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
-    "workday:cibc:2619637": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
     "workday:cibc:2619641": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
@@ -337665,9 +337642,6 @@
     },
     "workday:cibc:2620220": {
       "seen_at": "2026-10-21T20:46:24+00:00"
-    },
-    "workday:cibc:2620246": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
     },
     "workday:cibc:2620256": {
       "seen_at": "2026-10-07T15:34:00+00:00"
@@ -357653,9 +357627,6 @@
     "workday:globalhr:01872049": {
       "seen_at": "2026-10-06T23:23:48+00:00"
     },
-    "workday:globalhr:01872060": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
     "workday:globalhr:01872077": {
       "seen_at": "2026-10-07T17:53:52+00:00"
     },
@@ -358782,9 +358753,6 @@
     "workday:globalhr:01879473": {
       "seen_at": "2026-10-07T01:54:09+00:00"
     },
-    "workday:globalhr:01879477": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
     "workday:globalhr:01879478": {
       "seen_at": "2026-10-07T20:34:54+00:00"
     },
@@ -358943,9 +358911,6 @@
     },
     "workday:globalhr:01879711": {
       "seen_at": "2026-10-06T16:53:54+00:00"
-    },
-    "workday:globalhr:01879712": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
     },
     "workday:globalhr:01879715": {
       "seen_at": "2026-10-07T17:14:09+00:00"
@@ -362721,9 +362686,6 @@
     },
     "workday:hp:3167415": {
       "seen_at": "2026-12-04T01:34:23+00:00"
-    },
-    "workday:hp:3167418": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
     },
     "workday:hp:3167423": {
       "seen_at": "2026-12-01T19:51:16+00:00"
@@ -379946,9 +379908,6 @@
     "workday:micron:JR114321": {
       "seen_at": "2026-10-28T17:46:54+00:00"
     },
-    "workday:micron:JR114323": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
     "workday:micron:JR114324": {
       "seen_at": "2026-10-28T17:46:54+00:00"
     },
@@ -386418,9 +386377,6 @@
     "workday:ngc:R10254337": {
       "seen_at": "2026-10-07T15:34:00+00:00"
     },
-    "workday:ngc:R10254347": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
     "workday:ngc:R10254360": {
       "seen_at": "2026-10-07T19:44:00+00:00"
     },
@@ -386501,9 +386457,6 @@
     },
     "workday:ngc:R10254484": {
       "seen_at": "2026-10-14T00:15:59+00:00"
-    },
-    "workday:ngc:R10254485": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
     },
     "workday:ngc:R10254487": {
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -403165,9 +403118,6 @@
     "workday:nvidia:JR2025841": {
       "seen_at": "2026-10-14T00:15:59+00:00"
     },
-    "workday:nvidia:JR2025845": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
     "workday:nvidia:JR2025852": {
       "missing": "2026-10-14T02:26:00+00:00",
       "seen_at": "2026-10-14T01:36:24+00:00"
@@ -403312,9 +403262,6 @@
     },
     "workday:nvidia:JR2026568": {
       "seen_at": "2026-10-15T04:38:01+00:00"
-    },
-    "workday:nvidia:JR2026570": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
     },
     "workday:nvidia:JR2026577": {
       "seen_at": "2026-12-01T14:53:55+00:00"
@@ -403495,9 +403442,6 @@
     "workday:nvidia:JR2026972": {
       "seen_at": "2026-10-21T10:45:41+00:00"
     },
-    "workday:nvidia:JR2026973": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
     "workday:nvidia:JR2026984": {
       "seen_at": "2026-10-14T18:18:21+00:00"
     },
@@ -403528,9 +403472,6 @@
     },
     "workday:nvidia:JR2027072": {
       "seen_at": "2026-10-07T22:54:15+00:00"
-    },
-    "workday:nvidia:JR2027076": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
     },
     "workday:nvidia:JR2027082": {
       "seen_at": "2026-10-14T00:15:59+00:00"
@@ -413931,9 +413872,6 @@
     "workday:salesforce:JR363000": {
       "seen_at": "2026-10-07T19:44:00+00:00"
     },
-    "workday:salesforce:JR363002": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
-    },
     "workday:salesforce:JR363005": {
       "closed": "2026-10-26",
       "seen_at": "2026-10-26T18:07:15+00:00"
@@ -421449,9 +421387,6 @@
     },
     "workday:td:R_1513782": {
       "seen_at": "2026-10-06T23:33:39+00:00"
-    },
-    "workday:td:R_1513794": {
-      "seen_at": "2026-10-06T16:04:30+00:00"
     },
     "workday:td:R_1513795": {
       "seen_at": "2026-10-06T16:14:01+00:00"
@@ -433547,7 +433482,7 @@
     }
   },
   "polling": {
-    "workday/adobe": "2026-12-05T14:30:28+00:00",
+    "workday/adobe": "2026-12-05T16:10:30+00:00",
     "workday/autodesk": "2026-12-05T15:10:37+00:00",
     "workday/becton-dickinson": "2026-12-05T15:40:26+00:00",
     "workday/boeing": "2026-12-05T15:30:29+00:00",
@@ -433564,7 +433499,7 @@
     "workday/northrop-grumman": "2026-12-05T15:30:29+00:00",
     "workday/nvidia": "2026-12-05T14:40:27+00:00",
     "workday/paypal": "2026-12-05T15:20:25+00:00",
-    "workday/rbc": "2026-12-05T14:30:28+00:00",
+    "workday/rbc": "2026-12-05T16:10:30+00:00",
     "workday/salesforce": "2026-12-05T15:50:26+00:00",
     "workday/siemens-healthineers": "2026-12-05T15:40:26+00:00",
     "workday/snap": "2026-12-05T15:20:25+00:00",
