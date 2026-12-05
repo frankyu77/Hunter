@@ -52702,7 +52702,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 634,
+      "consecutive_failures": 635,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -52782,10 +52782,7 @@
       "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-05T08:03:53+00:00",
-      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52797,10 +52794,7 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 1,
-      "failing_since": "2026-12-05T08:03:53+00:00",
-      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
-      "throttled": true,
+      "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -53070,7 +53064,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 625,
+      "consecutive_failures": 626,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -53293,7 +53287,7 @@
       "zero_since": null
     },
     "workday/ebay": {
-      "consecutive_failures": 5,
+      "consecutive_failures": 6,
       "failing_since": "2026-12-03T02:24:32+00:00",
       "last_error": "HTTP 429 from ebay.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -53361,7 +53355,7 @@
       "zero_since": null
     },
     "workday/paypal": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "failing_since": "2026-12-05T01:53:59+00:00",
       "last_error": "HTTP 429 from paypal.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -53394,7 +53388,9 @@
       "zero_since": null
     },
     "workday/snap": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T08:13:12+00:00",
+      "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -53409,22 +53405,26 @@
       "zero_since": null
     },
     "workday/workday": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T08:13:12+00:00",
+      "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/zillow": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "failing_since": "2026-12-01T09:53:33+00:00",
       "last_error": "HTTP 429 from zillow.wd5.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
-      "warned_failures": false,
+      "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/zoom": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T08:13:12+00:00",
+      "last_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -53875,7 +53875,7 @@
       }
     },
     "auto_sources_checked": "2026-12-05T04:14:14+00:00",
-    "dashboard_built_at": "2026-12-05T07:04:42+00:00",
+    "dashboard_built_at": "2026-12-05T08:13:12+00:00",
     "discovery": {
       "candidates": {
         "ashby/1x": {
@@ -55221,6 +55221,14 @@
           "jobs": 1,
           "matched": 0,
           "name": "DataVisor"
+        },
+        "workable/dbhh": {
+          "boards": {
+            "{\"company\": \"dbhh\", \"type\": \"workable\"}": 1
+          },
+          "jobs": 1,
+          "matched": 0,
+          "name": "Dallas Behavioral Healthcare Hospital"
         },
         "workable/dsn": {
           "boards": {
@@ -58681,7 +58689,6 @@
       "greenhouse/lucidmotors": [
         9,
         9,
-        9,
         10,
         10,
         10,
@@ -58727,6 +58734,7 @@
         14,
         14,
         0,
+        14,
         14,
         14
       ],
@@ -102833,6 +102841,9 @@
     "ashby:shield:fc6e2c95-262e-41dd-8e80-19e44c37824b": {
       "seen_at": "2026-11-12T02:26:43+00:00"
     },
+    "ashby:shield:fc9026d1-1ef0-4d96-ab60-c1a563d590b8": {
+      "seen_at": "2026-12-05T08:13:12+00:00"
+    },
     "ashby:shield:fcacbd4c-497e-4d66-ad9a-a6afa87671e0": {
       "seen_at": "2026-11-12T02:26:43+00:00"
     },
@@ -108947,6 +108958,9 @@
     },
     "eightfold:microsoft:1970393556971419": {
       "seen_at": "2026-10-23T16:47:21+00:00"
+    },
+    "eightfold:microsoft:1970393556971459": {
+      "seen_at": "2026-12-05T08:13:12+00:00"
     },
     "eightfold:microsoft:1970393556971514": {
       "seen_at": "2026-10-15T10:25:38+00:00"
@@ -124021,7 +124035,6 @@
       "seen_at": "2026-11-13T00:07:03+00:00"
     },
     "eightfold:netflix:790319450010": {
-      "missing": "2026-12-05T07:53:16+00:00",
       "seen_at": "2026-11-11T05:35:22+00:00"
     },
     "eightfold:netflix:790319451294": {
@@ -124052,7 +124065,6 @@
       "seen_at": "2026-11-11T21:19:02+00:00"
     },
     "eightfold:netflix:790319462408": {
-      "missing": "2026-12-05T07:53:16+00:00",
       "seen_at": "2026-11-11T21:19:02+00:00"
     },
     "eightfold:netflix:790319462718": {
@@ -147681,6 +147693,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:e9fbe253-4c0b-4fd1-9213-529c36cc87a4": {
       "seen_at": "2026-11-29T14:23:31+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:ea02a8f4-bc75-4d64-b26d-eb36800bfa2d": {
+      "seen_at": "2026-12-05T08:13:12+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:ea08c6c8-892c-4350-84a7-0e279db538a4": {
       "seen_at": "2026-11-02T14:47:03+00:00"
@@ -223168,7 +223183,7 @@
       "seen_at": "2026-11-20T03:23:43+00:00"
     },
     "greenhouse:lucidmotors:5139139007": {
-      "missing": "2026-12-05T02:04:41+00:00",
+      "closed": "2026-12-05",
       "seen_at": "2026-11-20T03:23:43+00:00"
     },
     "greenhouse:lucidmotors:5140196007": {
@@ -239706,6 +239721,9 @@
     },
     "greenhouse:stripe:8238731": {
       "seen_at": "2026-12-01T17:14:24+00:00"
+    },
+    "greenhouse:stripe:8238733": {
+      "seen_at": "2026-12-05T08:13:12+00:00"
     },
     "greenhouse:stripe:8239006": {
       "seen_at": "2026-11-28T05:43:52+00:00"
@@ -293682,6 +293700,9 @@
     },
     "smartrecruiters:BoschGroup:744000165377628": {
       "seen_at": "2026-12-05T08:03:54+00:00"
+    },
+    "smartrecruiters:BoschGroup:744000165377728": {
+      "seen_at": "2026-12-05T08:13:12+00:00"
     },
     "smartrecruiters:Canva:6000000001292749": {
       "closed": "2026-10-14",
@@ -434721,7 +434742,7 @@
     "workday/cisco": "2026-12-05T08:00:38+00:00",
     "workday/clio": "2026-12-05T07:10:22+00:00",
     "workday/crowdstrike": "2026-11-27T17:50:25+00:00",
-    "workday/ebay": "2026-12-05T06:40:28+00:00",
+    "workday/ebay": "2026-12-05T08:10:28+00:00",
     "workday/expedia-group": "2026-11-20T08:30:32+00:00",
     "workday/hp": "2026-12-05T07:30:32+00:00",
     "workday/hpe": "2026-12-05T07:40:24+00:00",
@@ -434729,14 +434750,14 @@
     "workday/micron": "2026-12-05T07:50:29+00:00",
     "workday/northrop-grumman": "2026-12-05T06:50:24+00:00",
     "workday/nvidia": "2026-12-05T07:30:32+00:00",
-    "workday/paypal": "2026-12-05T05:10:24+00:00",
+    "workday/paypal": "2026-12-05T08:10:28+00:00",
     "workday/rbc": "2026-12-05T07:20:28+00:00",
     "workday/salesforce": "2026-12-05T07:10:22+00:00",
     "workday/siemens-healthineers": "2026-12-05T07:00:35+00:00",
-    "workday/snap": "2026-12-05T05:10:24+00:00",
+    "workday/snap": "2026-12-05T08:10:28+00:00",
     "workday/td": "2026-12-05T07:10:22+00:00",
-    "workday/workday": "2026-12-05T06:40:28+00:00",
-    "workday/zillow": "2026-12-01T09:50:26+00:00",
-    "workday/zoom": "2026-12-05T06:40:28+00:00"
+    "workday/workday": "2026-12-05T08:10:28+00:00",
+    "workday/zillow": "2026-12-05T08:10:28+00:00",
+    "workday/zoom": "2026-12-05T08:10:28+00:00"
   }
 }
