@@ -52702,7 +52702,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 629,
+      "consecutive_failures": 630,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -52794,7 +52794,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T07:24:03+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -53064,7 +53067,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 620,
+      "consecutive_failures": 621,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -53249,7 +53252,10 @@
       "zero_since": null
     },
     "workday/cibc": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T07:24:03+00:00",
+      "last_error": "HTTP 429 from cibc.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -53357,7 +53363,7 @@
       "zero_since": null
     },
     "workday/rbc": {
-      "consecutive_failures": 12,
+      "consecutive_failures": 13,
       "failing_since": "2026-12-04T10:13:26+00:00",
       "last_error": "HTTP 429 from rbc.wd3.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -58657,7 +58663,6 @@
         13
       ],
       "greenhouse/lucidmotors": [
-        5,
         9,
         9,
         9,
@@ -58706,6 +58711,7 @@
         14,
         14,
         0,
+        14,
         14
       ],
       "greenhouse/lyft": [
@@ -97901,9 +97907,6 @@
       "closed": "2026-11-09",
       "seen_at": "2026-10-14T00:37:37+00:00"
     },
-    "ashby:openai:fecac6f9-2b94-454e-95ef-80d9b7abeb5a": {
-      "seen_at": "2026-10-06T07:24:02+00:00"
-    },
     "ashby:openai:ff2490f4-84db-4c2e-b41f-8247e5613601": {
       "seen_at": "2026-11-16T21:35:56+00:00"
     },
@@ -109482,9 +109485,6 @@
     },
     "eightfold:microsoft:1970393556988739": {
       "seen_at": "2026-10-08T23:26:43+00:00"
-    },
-    "eightfold:microsoft:1970393556988781": {
-      "seen_at": "2026-10-06T07:24:02+00:00"
     },
     "eightfold:microsoft:1970393556988914": {
       "seen_at": "2026-10-22T16:47:15+00:00"
@@ -223973,7 +223973,7 @@
       "seen_at": "2026-11-20T20:53:55+00:00"
     },
     "greenhouse:lucidmotors:5261829007": {
-      "missing": "2026-12-05T01:23:38+00:00",
+      "closed": "2026-12-05",
       "seen_at": "2026-11-20T20:53:55+00:00"
     },
     "greenhouse:lucidmotors:5262991007": {
@@ -331798,9 +331798,6 @@
     "workday:boeing:JR2026518652": {
       "seen_at": "2026-11-21T16:54:32+00:00"
     },
-    "workday:boeing:JR2026518655": {
-      "seen_at": "2026-10-06T07:24:02+00:00"
-    },
     "workday:boeing:JR2026518690": {
       "seen_at": "2026-10-08T15:56:56+00:00"
     },
@@ -379198,9 +379195,6 @@
     "workday:micron:JR109678": {
       "seen_at": "2026-11-23T13:44:23+00:00"
     },
-    "workday:micron:JR109684": {
-      "seen_at": "2026-10-06T07:24:02+00:00"
-    },
     "workday:micron:JR109692": {
       "seen_at": "2026-11-12T19:08:58+00:00"
     },
@@ -379658,9 +379652,6 @@
     },
     "workday:micron:JR112477": {
       "seen_at": "2026-10-07T08:43:30+00:00"
-    },
-    "workday:micron:JR112479": {
-      "seen_at": "2026-10-06T07:24:02+00:00"
     },
     "workday:micron:JR112529": {
       "seen_at": "2026-10-16T17:07:00+00:00"
@@ -434684,7 +434675,7 @@
     "workday/autodesk": "2026-12-05T06:40:28+00:00",
     "workday/becton-dickinson": "2026-12-05T07:00:35+00:00",
     "workday/boeing": "2026-12-05T06:50:24+00:00",
-    "workday/cibc": "2026-12-05T05:50:29+00:00",
+    "workday/cibc": "2026-12-05T07:20:28+00:00",
     "workday/cisco": "2026-12-05T06:40:28+00:00",
     "workday/clio": "2026-12-05T07:10:22+00:00",
     "workday/crowdstrike": "2026-11-27T17:50:25+00:00",
@@ -434697,7 +434688,7 @@
     "workday/northrop-grumman": "2026-12-05T06:50:24+00:00",
     "workday/nvidia": "2026-12-05T06:10:24+00:00",
     "workday/paypal": "2026-12-05T05:10:24+00:00",
-    "workday/rbc": "2026-12-05T06:00:36+00:00",
+    "workday/rbc": "2026-12-05T07:20:28+00:00",
     "workday/salesforce": "2026-12-05T07:10:22+00:00",
     "workday/siemens-healthineers": "2026-12-05T07:00:35+00:00",
     "workday/snap": "2026-12-05T05:10:24+00:00",
