@@ -52702,7 +52702,7 @@
       "zero_since": "2026-10-14"
     },
     "ashby/cursor": {
-      "consecutive_failures": 658,
+      "consecutive_failures": 659,
       "failing_since": "2026-11-30T23:43:58+00:00",
       "last_error": "HTTP 404 from api.ashbyhq.com: Not Found",
       "warned_failures": true,
@@ -52779,10 +52779,13 @@
       "consecutive_failures": 0,
       "warned_failures": false,
       "warned_zero": false,
-      "zero_since": "2026-12-05"
+      "zero_since": null
     },
     "eightfold/microsoft": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T12:03:58+00:00",
+      "last_error": "HTTP 429 from apply.careers.microsoft.com: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -52794,7 +52797,10 @@
       "zero_since": null
     },
     "eightfold_v2/netflix": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T12:03:58+00:00",
+      "last_error": "HTTP 429 from explore.jobs.netflix.net: Please try again later",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -53064,7 +53070,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 649,
+      "consecutive_failures": 650,
       "failing_since": "2026-12-01T01:14:10+00:00",
       "last_error": "HTTP 404 from boards-api.greenhouse.io: {\"status\":404,\"error\":\"Job not found\"}",
       "warned_failures": true,
@@ -53225,7 +53231,10 @@
       "zero_since": null
     },
     "workday/autodesk": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
+      "failing_since": "2026-12-05T12:03:58+00:00",
+      "last_error": "HTTP 429 from autodesk.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
+      "throttled": true,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
@@ -53339,7 +53348,7 @@
       "zero_since": null
     },
     "workday/paypal": {
-      "consecutive_failures": 4,
+      "consecutive_failures": 5,
       "failing_since": "2026-12-05T01:53:59+00:00",
       "last_error": "HTTP 429 from paypal.wd1.myworkdayjobs.com: <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0;",
       "throttled": true,
@@ -60275,8 +60284,6 @@
         19
       ],
       "smartrecruiters/Intuitive": [
-        1,
-        0,
         0,
         14,
         29,
@@ -60324,7 +60331,9 @@
         36,
         35,
         35,
-        36
+        36,
+        37,
+        37
       ],
       "smartrecruiters/NBCUniversal3": [
         0,
@@ -143238,6 +143247,7 @@
       "seen_at": "2026-10-19T23:06:25+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:b054e743-1dbe-4b52-ad15-276a07782b39": {
+      "missing": "2026-12-05T12:03:59+00:00",
       "seen_at": "2026-11-13T22:21:37+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:b05649ee-4731-41d9-9b2a-2be57e93cab3": {
@@ -145483,6 +145493,9 @@
     },
     "github:SimplifyJobs/New-Grad-Positions:ce27652d-9914-446a-b8e6-aa685d160ebd": {
       "seen_at": "2026-11-18T13:47:15+00:00"
+    },
+    "github:SimplifyJobs/New-Grad-Positions:ce48ddb5-e8b7-4b5f-a82f-62cc7945f2b7": {
+      "seen_at": "2026-12-05T12:03:59+00:00"
     },
     "github:SimplifyJobs/New-Grad-Positions:ce4b0306-3a42-44c1-8789-44f4d7ba9f45": {
       "seen_at": "2026-11-26T03:14:11+00:00"
@@ -294877,11 +294890,11 @@
       "seen_at": "2026-10-29T01:16:24+00:00"
     },
     "smartrecruiters:Intuitive:744000154819629": {
-      "missing": "2026-12-05T05:54:19+00:00",
+      "closed": "2026-12-05",
       "seen_at": "2026-10-29T01:16:24+00:00"
     },
     "smartrecruiters:Intuitive:744000154819639": {
-      "missing": "2026-12-05T05:54:19+00:00",
+      "closed": "2026-12-05",
       "seen_at": "2026-10-29T01:16:24+00:00"
     },
     "smartrecruiters:Intuitive:744000155108059": {
@@ -434522,7 +434535,7 @@
   },
   "polling": {
     "workday/adobe": "2026-12-05T11:00:40+00:00",
-    "workday/autodesk": "2026-12-05T09:20:27+00:00",
+    "workday/autodesk": "2026-12-05T12:00:35+00:00",
     "workday/becton-dickinson": "2026-12-05T09:50:32+00:00",
     "workday/boeing": "2026-12-05T09:40:27+00:00",
     "workday/cibc": "2026-12-05T10:40:28+00:00",
@@ -434537,7 +434550,7 @@
     "workday/micron": "2026-12-05T11:50:28+00:00",
     "workday/northrop-grumman": "2026-12-05T09:30:41+00:00",
     "workday/nvidia": "2026-12-05T11:10:26+00:00",
-    "workday/paypal": "2026-12-05T08:10:28+00:00",
+    "workday/paypal": "2026-12-05T12:00:35+00:00",
     "workday/rbc": "2026-12-05T10:50:27+00:00",
     "workday/salesforce": "2026-12-05T10:10:25+00:00",
     "workday/siemens-healthineers": "2026-12-05T10:00:34+00:00",
